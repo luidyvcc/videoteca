@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Videoteca</title>
+<meta name="description" content="Catálogo de uma coleção de filmes em mídia física.">
+<meta name="theme-color" content="#FFCE1F">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <h1><a href="./">Videoteca</a></h1>
+  <form class="filtros" role="search">
+    <label class="campo busca"><span>Título nacional ou original</span><input id="busca" type="search" autocomplete="off" placeholder="Buscar filme"></label>
+    <label class="campo"><span>Ano do filme</span><select id="ano"><option value="">Todos os anos</option></select></label>
+    <label class="campo"><span>Tipo de mídia</span><select id="midia"><option value="">Todas</option></select></label>
+  </form>
+</header>
+<main>
+  <p id="contagem" role="status">Carregando a coleção…</p>
+  <div id="grade"></div>
+  <div id="vazio" hidden><p>Nenhum filme corresponde a essa busca.</p><button id="limpar" type="button">Limpar busca</button></div>
+  <noscript><p>Este catálogo precisa de JavaScript para funcionar.</p></noscript>
+</main>
+<footer>
+  <img src="tmdb.svg" alt="TMDB" width="120" height="16">
+  <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+</footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

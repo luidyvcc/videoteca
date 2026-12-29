@@ -1,0 +1,7171 @@
+{
+ "versao": 1,
+ "itens": [
+  {
+   "midia": "VHS",
+   "titulo": "A Ambulância",
+   "original": "The Ambulance",
+   "ano": 1990,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-ambulancia-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Arte de Matar",
+   "original": "The Art of Murder",
+   "ano": 1989,
+   "distribuidoras": [
+    "VIC"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-arte-de-matar-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Beira do Machado",
+   "original": "Edge of the Axe",
+   "ano": 1988,
+   "distribuidoras": [
+    "Paris Vídeo Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-beira-do-machado-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Beira do Machado",
+   "original": "Edge of the Axe",
+   "ano": 1988,
+   "distribuidoras": [
+    "Paris Vídeo Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-beira-do-machado-1988-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Bruxa de Blair",
+   "original": "The Blair Witch Project",
+   "ano": 1999,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-bruxa-de-blair-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Bruxa de Blair 2 - O Livro das Sombras",
+   "original": "Book of Shadows - Blair Witch 2",
+   "ano": 2000,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-bruxa-de-blair-2-o-livro-das-sombras-2000"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Camisinha Assassina",
+   "original": "Kondom des Grauens",
+   "ano": 1996,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-camisinha-assassina-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Casa do Diabo",
+   "original": "Night of the Demons III",
+   "ano": 1997,
+   "distribuidoras": [
+    "Live Home Video"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-casa-do-diabo-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Casa do Espanto",
+   "original": "House",
+   "ano": 1985,
+   "distribuidoras": [
+    "Flashback"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-casa-do-espanto-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Casa do Espanto 2",
+   "original": "House II - The Second Story",
+   "ano": 1987,
+   "distribuidoras": [
+    "Flashback"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-casa-do-espanto-2-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Casa do Espanto 3",
+   "original": "The Horror Show",
+   "ano": 1989,
+   "distribuidoras": [
+    "Flashback"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-casa-do-espanto-3-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Casa do Espanto 4",
+   "original": "House IV",
+   "ano": 1992,
+   "distribuidoras": [
+    "Flashback"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-casa-do-espanto-4-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Casa do Horror",
+   "original": "La casa 3",
+   "ano": 1988,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-casa-do-horror-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Dança dos Bonecos",
+   "original": "",
+   "ano": 1986,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-danca-dos-bonecos-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Estrada do Medo",
+   "original": "High-Ballin'",
+   "ano": 1978,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-estrada-do-medo-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Força Sinistra",
+   "original": "Dead Fall",
+   "ano": 2000,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-forca-sinistra-2000"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Fuga do Terror",
+   "original": "Blood Bath",
+   "ano": 1976,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-fuga-do-terror-1976"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Garota da Motocicleta",
+   "original": "The Girl on a Motorcycle",
+   "ano": 1968,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-garota-da-motocicleta-1968"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Geladeira Diabólica",
+   "original": "The Refrigerator",
+   "ano": 1991,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-geladeira-diabolica-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A História Sem Fim",
+   "original": "The NeverEnding Story",
+   "ano": 1984,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-historia-sem-fim-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A História Sem Fim 2",
+   "original": "The NeverEnding Story II",
+   "ano": 1990,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-historia-sem-fim-2-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A História Sem Fim 2",
+   "original": "The NeverEnding Story II",
+   "ano": 1990,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-historia-sem-fim-2-1990-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A História Sem Fim 2",
+   "original": "The NeverEnding Story II",
+   "ano": 1990,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-historia-sem-fim-2-1990-3"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A História sem Fim 3",
+   "original": "The NeverEnding Story III",
+   "ano": 1994,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-historia-sem-fim-3-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A História sem Fim 3",
+   "original": "The NeverEnding Story III",
+   "ano": 1994,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-historia-sem-fim-3-1994-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Hora do Pesadelo 2 - A Vingança de Freddy",
+   "original": "A Nightmare on Elm Street 2",
+   "ano": 1985,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-hora-do-pesadelo-2-a-vinganca-de-freddy-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Ilha",
+   "original": "The Island",
+   "ano": 1980,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-ilha-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Ilha da Morte",
+   "original": "Island of Death",
+   "ano": 1976,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-ilha-da-morte-1976"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Loucura de Sarah",
+   "original": "The Haunting of Sarah Hardy",
+   "ano": 1989,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-loucura-de-sarah-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Maldição",
+   "original": "Thinner",
+   "ano": 1996,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-maldicao-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Maldição do Demônio",
+   "original": "Demon Keeper",
+   "ano": 1994,
+   "distribuidoras": [
+    "California"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-maldicao-do-demonio-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Maldição dos Brinquedos",
+   "original": "Curse of the Puppet Master",
+   "ano": 1998,
+   "distribuidoras": [
+    "Play Time"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-maldicao-dos-brinquedos-1998"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Metade Negra",
+   "original": "The Dark Half",
+   "ano": 1993,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-metade-negra-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Morte Pede Carona",
+   "original": "The Hitcher",
+   "ano": 1986,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-morte-pede-carona-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Mulher do Açougueiro",
+   "original": "The Butcher's Wife",
+   "ano": 1991,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-mulher-do-acougueiro-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Noite das Brincadeiras Mortais",
+   "original": "April Fool's Day",
+   "ano": 1986,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-noite-das-brincadeiras-mortais-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Noite do Espantalho",
+   "original": "Night of the Scarecrow",
+   "ano": 1995,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-noite-do-espantalho-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Noite dos Mortos Vivos",
+   "original": "Le notti del terrore",
+   "ano": 1981,
+   "distribuidoras": [
+    "Poderosa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-noite-dos-mortos-vivos-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Revanche dos Mortos Vivos - Fases da Morte 6",
+   "original": "La revanche des mortes vivantes",
+   "ano": 1987,
+   "distribuidoras": [
+    "Cine Art"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-revanche-dos-mortos-vivos-fases-da-morte-6-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Sombra do Vampiro",
+   "original": "Shadow of the Vampire",
+   "ano": 2000,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-sombra-do-vampiro-2000"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Sombra do Vampiro",
+   "original": "Shadow of the Vampire",
+   "ano": 2000,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-sombra-do-vampiro-2000-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Vida de Brian",
+   "original": "Life of Brian",
+   "ano": 1979,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-vida-de-brian-1979"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Vida de Brian",
+   "original": "Life of Brian",
+   "ano": 1979,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-vida-de-brian-1979-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Vida É Bela",
+   "original": "La vita è bella",
+   "ano": 1997,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-vida-e-bela-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Vida É Bela",
+   "original": "La vita è bella",
+   "ano": 1997,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-vida-e-bela-1997-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Vingança de Jennifer",
+   "original": "I Spit on Your Grave",
+   "ano": 1978,
+   "distribuidoras": [
+    "Jaguar"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-vinganca-de-jennifer-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Vingança do Espantalho",
+   "original": "Dark Night of the Scarecrow",
+   "ano": 1981,
+   "distribuidoras": [
+    "Herbert Richers"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-vinganca-do-espantalho-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A Volta dos Tomates Assassinos",
+   "original": "Return of the Killer Tomatoes",
+   "ano": 1988,
+   "distribuidoras": [
+    "Canal 3"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-volta-dos-tomates-assassinos-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A.I. - Inteligência Artificial",
+   "original": "A.I. Artificial Intelligence",
+   "ano": 2001,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-i-inteligencia-artificial-2001"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "A.I. - Inteligência Artificial",
+   "original": "A.I. Artificial Intelligence",
+   "ano": 2001,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-i-inteligencia-artificial-2001-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Akira",
+   "original": "",
+   "ano": 1988,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "akira-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Alice no País das Maravilhas",
+   "original": "",
+   "ano": null,
+   "distribuidoras": [
+    "Sonho Encantado"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "alice-no-pais-das-maravilhas"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Alice no País das Maravilhas",
+   "original": "Alice in Wonderland",
+   "ano": 1999,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "alice-no-pais-das-maravilhas-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Alien 3",
+   "original": "Alien³",
+   "ano": 1992,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "alien-3-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Alligator 2 - A Mutação",
+   "original": "Alligator II - The Mutation",
+   "ano": 1991,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "alligator-2-a-mutacao-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Almas Perdidas",
+   "original": "Anima persa",
+   "ano": 1977,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "almas-perdidas-1977"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Amityville 4 - A Fuga do Mal",
+   "original": "Amityville 4 - The Evil Escapes",
+   "ano": 1989,
+   "distribuidoras": [
+    "Poletel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "amityville-4-a-fuga-do-mal-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Amityville 6 - Uma Questão de Hora",
+   "original": "Amityville 1992 - It's About Time",
+   "ano": 1992,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "amityville-6-uma-questao-de-hora-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Amityville 6 - Uma Questão de Hora",
+   "original": "Amityville 1992 - It's About Time",
+   "ano": 1992,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "amityville-6-uma-questao-de-hora-1992-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Amnésia",
+   "original": "Memento",
+   "ano": 2000,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "amnesia-2000"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Ana e os Lobos",
+   "original": "Ana y los lobos",
+   "ano": 1973,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "ana-e-os-lobos-1973"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Anthrax - Attack of the Killer B's",
+   "original": "",
+   "ano": 1991,
+   "distribuidoras": [
+    "Island Visual Arts"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "anthrax-attack-of-the-killer-b-s-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Arcade",
+   "original": "",
+   "ano": 1993,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "arcade-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Armadilha da Morte",
+   "original": "Trapped",
+   "ano": 1989,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "armadilha-da-morte-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "As Aventuras de Erik, o Viking",
+   "original": "Erik the Viking",
+   "ano": 1989,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "as-aventuras-de-erik-o-viking-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "As Aventuras do Barão de Münchausen",
+   "original": "The Adventures of Baron Munchausen",
+   "ano": 1988,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "as-aventuras-do-barao-de-munchausen-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "As Duas Faces de um Crime",
+   "original": "Primal Fear",
+   "ano": 1996,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "as-duas-faces-de-um-crime-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "As Melhores Intenções",
+   "original": "Den goda viljan",
+   "ano": 1992,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "as-melhores-intencoes-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Asilo Sinistro",
+   "original": "Asylum",
+   "ano": 1972,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "asilo-sinistro-1972"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Assalto ao Trem Blindado",
+   "original": "Quel maledetto treno blindato",
+   "ano": 1978,
+   "distribuidoras": [
+    "Pole Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "assalto-ao-trem-blindado-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Asterix e Obelix contra César",
+   "original": "Astérix et Obélix contre César",
+   "ano": 1999,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "asterix-e-obelix-contra-cesar-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Atraiçoados",
+   "original": "Betrayed",
+   "ano": 1988,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "atraicoados-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Ação Mutante",
+   "original": "Acción mutante",
+   "ano": 1993,
+   "distribuidoras": [
+    "Paris Vídeo Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "acao-mutante-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Banana Joe",
+   "original": "",
+   "ano": 1982,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "banana-joe-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Banho de Sangue na Casa da Morte",
+   "original": "Bloodbath at the House of Death",
+   "ano": 1984,
+   "distribuidoras": [
+    "Hunter Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "banho-de-sangue-na-casa-da-morte-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Beavis e Butt-Head Detonam a América",
+   "original": "Beavis and Butt-Head Do America",
+   "ano": 1996,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "beavis-e-butt-head-detonam-a-america-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Beavis e Butt-Head Lá Se Vai a Vizinhança",
+   "original": "Beavis and Butt-Head - There Goes the Neighborhood",
+   "ano": 1996,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "beavis-e-butt-head-la-se-vai-a-vizinhanca-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Beavis e Butt-Head O Julgamento Final",
+   "original": "Beavis and Butt-Head - The Final Judgement",
+   "ano": 1996,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "beavis-e-butt-head-o-julgamento-final-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Beavis e Butt-Head Os Fora-Da-Lei",
+   "original": "Beavis and Butt-Head - Law-Abiding Citizens",
+   "ano": 1997,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "beavis-e-butt-head-os-fora-da-lei-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Beavis e Butt-Head Trabalho é um Saco",
+   "original": "Beavis and Butt-Head - Work Sucks",
+   "ano": 1996,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "beavis-e-butt-head-trabalho-e-um-saco-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Betão Ronca Ferro",
+   "original": "",
+   "ano": 1970,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "betao-ronca-ferro-1970"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Black Cobra 3",
+   "original": "The Black Cobra 3 - Manila Connection",
+   "ano": 1990,
+   "distribuidoras": [
+    "AB Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "black-cobra-3-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Blackout",
+   "original": "",
+   "ano": 1985,
+   "distribuidoras": [
+    "VIC"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "blackout-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Brainscan",
+   "original": "",
+   "ano": 1994,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "brainscan-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Brinquedo Assassino",
+   "original": "Child's Play",
+   "ano": 1988,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "brinquedo-assassino-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Brinquedo Assassino 2",
+   "original": "Child's Play 2",
+   "ano": 1990,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "brinquedo-assassino-2-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Brinquedos Diabólicos",
+   "original": "Demonic Toys",
+   "ano": 1992,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "brinquedos-diabolicos-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Cabaret Mineiro",
+   "original": "",
+   "ano": 1980,
+   "distribuidoras": [
+    "Pole Vídeo"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cabaret-mineiro-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Cadeira Elétrica",
+   "original": "The Chair",
+   "ano": 1988,
+   "distribuidoras": [
+    "Lamy Filmes"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cadeira-eletrica-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Calafrios",
+   "original": "Shivers",
+   "ano": 1975,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "calafrios-1975"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Cannonball - A Corrida do Século",
+   "original": "Cannonball",
+   "ano": 1976,
+   "distribuidoras": [
+    "Zircon"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cannonball-a-corrida-do-seculo-1976"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Capitão América O Filme",
+   "original": "Captain America",
+   "ano": 1990,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "capitao-america-o-filme-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Capitão América O Filme",
+   "original": "Captain America",
+   "ano": 1990,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "capitao-america-o-filme-1990-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Cat City - A Revolta Dos Ratos",
+   "original": "Macskafogó",
+   "ano": 1986,
+   "distribuidoras": [
+    "Videomagia Estadão"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cat-city-a-revolta-dos-ratos-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Catacumbas",
+   "original": "Catacombs",
+   "ano": 1988,
+   "distribuidoras": [
+    "Vídeo Ban"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "catacumbas-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Cavaleiros de Aço",
+   "original": "Knightriders",
+   "ano": 1981,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cavaleiros-de-aco-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Caçador de Almas - Toninho do Diabo",
+   "original": "",
+   "ano": 1990,
+   "distribuidoras": [
+    "TD Vídeo"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cacador-de-almas-toninho-do-diabo-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Caçador de Morte",
+   "original": "The Driver",
+   "ano": 1978,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cacador-de-morte-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Cemitério Macabro",
+   "original": "Grave Secrets - The Legacy of Hilltop Drive",
+   "ano": 1992,
+   "distribuidoras": [
+    "Castle"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "cemiterio-macabro-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Charlie Bravo",
+   "original": "",
+   "ano": 1980,
+   "distribuidoras": [
+    "Videocast"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "charlie-bravo-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Chicken Park",
+   "original": "",
+   "ano": 1994,
+   "distribuidoras": [
+    "Alphaview"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "chicken-park-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Chino",
+   "original": "Valdez, il mezzosangue",
+   "ano": 1973,
+   "distribuidoras": [
+    "Poletel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "chino-1973"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Chumbo Quente",
+   "original": "",
+   "ano": 1977,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "chumbo-quente-1977"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Clube da Luta",
+   "original": "Fight Club",
+   "ano": 1999,
+   "distribuidoras": [
+    "Fox"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "clube-da-luta-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Como Agarrar um Marido",
+   "original": "HouseSitter",
+   "ano": 1992,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "como-agarrar-um-marido-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Como Água para Chocolate",
+   "original": "Como agua para chocolate",
+   "ano": 1992,
+   "distribuidoras": [
+    "Top Tape"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "como-agua-para-chocolate-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Conan, o Bárbaro",
+   "original": "Conan the Barbarian",
+   "ano": 1982,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "conan-o-barbaro-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Contos da Escuridão 2",
+   "original": "Tales from the Darkside",
+   "ano": 1990,
+   "distribuidoras": [
+    "Vídeo Arte"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "contos-da-escuridao-2-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Contos de Terror 1",
+   "original": "Tales from the Crypt",
+   "ano": 1989,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "contos-de-terror-1-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Contos de Terror 3",
+   "original": "Tales from the Crypt III",
+   "ano": 1990,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "contos-de-terror-3-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Correntes do Inferno",
+   "original": "Chained Heat",
+   "ano": 1983,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "correntes-do-inferno-1983"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Correntes do Inferno",
+   "original": "Chained Heat",
+   "ano": 1983,
+   "distribuidoras": [
+    "Vestron"
+   ],
+   "importada": true,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "correntes-do-inferno-1983-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Crash - Estranhos Prazeres",
+   "original": "Crash",
+   "ano": 1996,
+   "distribuidoras": [
+    "Columbia"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "crash-estranhos-prazeres-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Creepshow - Show de Horrores",
+   "original": "Creepshow 2",
+   "ano": 1987,
+   "distribuidoras": [
+    "Hipervídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "creepshow-show-de-horrores-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Curtindo a Vida Adoidado",
+   "original": "Ferris Bueller's Day Off",
+   "ano": 1986,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "curtindo-a-vida-adoidado-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Cães de Aluguel",
+   "original": "Reservoir Dogs",
+   "ano": 1992,
+   "distribuidoras": [
+    "Look Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "caes-de-aluguel-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Daria Inigualável",
+   "original": "Daria - Disenfranchised",
+   "ano": 1999,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "daria-inigualavel-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "De Volta para o Futuro 1",
+   "original": "Back to the Future",
+   "ano": 1985,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "de-volta-para-o-futuro-1-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "De Volta para o Futuro 2",
+   "original": "Back to the Future Part II",
+   "ano": 1989,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "de-volta-para-o-futuro-2-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "De Volta para o Futuro 2",
+   "original": "Back to the Future Part II",
+   "ano": 1989,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "de-volta-para-o-futuro-2-1989-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "De Volta para o Futuro 3",
+   "original": "Back to the Future Part III",
+   "ano": 1990,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "de-volta-para-o-futuro-3-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "De Volta para o Futuro 3",
+   "original": "Back to the Future Part III",
+   "ano": 1990,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "de-volta-para-o-futuro-3-1990-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Delicatessen",
+   "original": "",
+   "ano": 1991,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "delicatessen-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Demons - Filhos das Trevas",
+   "original": "Dèmoni",
+   "ano": 1985,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "demons-filhos-das-trevas-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Demons - Filhos das Trevas",
+   "original": "Dèmoni",
+   "ano": 1985,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "demons-filhos-das-trevas-1985-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Demons 2 - Eles Voltaram",
+   "original": "Dèmoni 2",
+   "ano": 1986,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "demons-2-eles-voltaram-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Desafio Selvagem",
+   "original": "Whitewater Sam",
+   "ano": 1982,
+   "distribuidoras": [
+    "Omni Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "desafio-selvagem-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Desconstruindo Harry",
+   "original": "Deconstructing Harry",
+   "ano": 1997,
+   "distribuidoras": [
+    "Buena Vista"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "desconstruindo-harry-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Despertar do Demônio",
+   "original": "Bay Coven",
+   "ano": 1987,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "despertar-do-demonio-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Despertar dos Mortos",
+   "original": "Dawn of the Dead",
+   "ano": 1978,
+   "distribuidoras": [
+    "Castle"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "despertar-dos-mortos-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Detroit Rock City",
+   "original": "",
+   "ano": 1999,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "detroit-rock-city-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Deu a Louca nos Monstros",
+   "original": "The Monster Squad",
+   "ano": 1987,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "deu-a-louca-nos-monstros-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dia dos Mortos",
+   "original": "Day of the Dead",
+   "ano": 1985,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dia-dos-mortos-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dia dos Mortos",
+   "original": "Day of the Dead",
+   "ano": 1985,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 3,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dia-dos-mortos-1985-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dia dos Mortos",
+   "original": "Day of the Dead",
+   "ano": 1985,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dia-dos-mortos-1985-3"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dia dos Namorados Macabro",
+   "original": "My Bloody Valentine",
+   "ano": 1981,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dia-dos-namorados-macabro-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dia dos Namorados Macabro",
+   "original": "My Bloody Valentine",
+   "ano": 1981,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dia-dos-namorados-macabro-1981-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Django",
+   "original": "",
+   "ano": 1966,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "django-1966"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Django",
+   "original": "",
+   "ano": 1966,
+   "distribuidoras": [
+    "Poletel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "django-1966-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Do Além",
+   "original": "From Beyond",
+   "ano": 1986,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "do-alem-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Do Sussurro ao Grito",
+   "original": "From a Whisper to a Scream",
+   "ano": 1987,
+   "distribuidoras": [
+    "Argovídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "do-sussurro-ao-grito-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dois Olhos Satânicos",
+   "original": "Due occhi diabolici",
+   "ano": 1990,
+   "distribuidoras": [
+    "Look Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dois-olhos-satanicos-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dois Olhos Satânicos",
+   "original": "Due occhi diabolici",
+   "ano": 1990,
+   "distribuidoras": [
+    "Look Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dois-olhos-satanicos-1990-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dragão Vermelho",
+   "original": "Manhunter",
+   "ano": 1986,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dragao-vermelho-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Dragão Vermelho",
+   "original": "Red Dragon",
+   "ano": 2002,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dragao-vermelho-2002"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Drácula",
+   "original": "Dracula",
+   "ano": 1931,
+   "distribuidoras": [
+    "Continental"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "dracula-1931"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Duna",
+   "original": "Dune",
+   "ano": 1984,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "duna-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Durval Discos",
+   "original": "",
+   "ano": 2002,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "durval-discos-2002"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "E.T. O Extraterrestre",
+   "original": "E.T. the Extra-Terrestrial",
+   "ano": 1982,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "e-t-o-extraterrestre-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Edward Mãos de Tesoura",
+   "original": "Edward Scissorhands",
+   "ano": 1990,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "edward-maos-de-tesoura-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Eles Vivem",
+   "original": "They Live",
+   "ano": 1988,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "eles-vivem-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Encurralado",
+   "original": "Duel",
+   "ano": 1971,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "encurralado-1971"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Enigma na Estrada",
+   "original": "Road Games",
+   "ano": 1981,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "enigma-na-estrada-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Enraivecida na Fúria do Sexo",
+   "original": "Rabid",
+   "ano": 1977,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "enraivecida-na-furia-do-sexo-1977"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Entrevista com o Vampiro",
+   "original": "Interview with the Vampire",
+   "ano": 1994,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "entrevista-com-o-vampiro-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Eram os Deuses Astronautas",
+   "original": "Erinnerungen an die Zukunft",
+   "ano": 1970,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "eram-os-deuses-astronautas-1970"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Espantalho",
+   "original": "Scarecrow",
+   "ano": 1973,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "espantalho-1973"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Estranho Poder de Matar",
+   "original": "The Shout",
+   "ano": 1978,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "estranho-poder-de-matar-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Exterminador 1",
+   "original": "The Exterminator",
+   "ano": 1980,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "exterminador-1-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Exterminador 2",
+   "original": "Exterminator 2",
+   "ano": 1984,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "exterminador-2-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Faces da Morte",
+   "original": "Faces of Death",
+   "ano": 1978,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "faces-da-morte-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Faces da Morte - Guerra!",
+   "original": "Faces of War",
+   "ano": 1999,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "faces-da-morte-guerra-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Faces da Morte 2",
+   "original": "Faces of Death II",
+   "ano": 1981,
+   "distribuidoras": [
+    "California"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "faces-da-morte-2-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Faces da Morte 3",
+   "original": "Faces of Death III",
+   "ano": 1985,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "faces-da-morte-3-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Faces da Morte 3",
+   "original": "Faces of Death III",
+   "ano": 1985,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "faces-da-morte-3-1985-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Faces da Morte 4",
+   "original": "Faces of Death IV",
+   "ano": 1990,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "faces-da-morte-4-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Falcão - O Campeão dos Campeões",
+   "original": "Over the Top",
+   "ano": 1987,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "falcao-o-campeao-dos-campeoes-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Fargo Uma Comédia de Erros",
+   "original": "Fargo",
+   "ano": 1996,
+   "distribuidoras": [
+    "Top Tape"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "fargo-uma-comedia-de-erros-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Fargo Uma Comédia de Erros",
+   "original": "Fargo",
+   "ano": 1996,
+   "distribuidoras": [
+    "Videoteca Folha"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "fargo-uma-comedia-de-erros-1996-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Feliz Aniversário Para Mim",
+   "original": "Happy Birthday to Me",
+   "ano": 1981,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "feliz-aniversario-para-mim-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Flashdance Em Ritmo de Embalo",
+   "original": "Flashdance",
+   "ano": 1983,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "flashdance-em-ritmo-de-embalo-1983"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Fome Animal",
+   "original": "Braindead",
+   "ano": 1992,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "fome-animal-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Frankenstein",
+   "original": "",
+   "ano": 1984,
+   "distribuidoras": [
+    "DIF"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "frankenstein-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Frankie & Johnny",
+   "original": "",
+   "ano": 1991,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "frankie-johnny-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Fábula Macabra",
+   "original": "Who Slew Auntie Roo",
+   "ano": 1971,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "fabula-macabra-1971"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Fábulas Fantásticas",
+   "original": "Flipped-Out Fables",
+   "ano": 1989,
+   "distribuidoras": [
+    "Vídeo Arte"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "fabulas-fantasticas-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Fúria Assassina - A Fera da Floresta",
+   "original": "Backwoods",
+   "ano": 1988,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "furia-assassina-a-fera-da-floresta-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Gilbert Grape - Aprendiz de Sonhador",
+   "original": "What's Eating Gilbert Grape",
+   "ano": 1993,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "gilbert-grape-aprendiz-de-sonhador-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Gosto de Sangue",
+   "original": "Blood Simple",
+   "ano": 1984,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "gosto-de-sangue-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Gremlins 1",
+   "original": "Gremlins",
+   "ano": 1984,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "gremlins-1-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Gremlins 2 - A Nova Turma",
+   "original": "Gremlins 2 - The New Batch",
+   "ano": 1990,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "gremlins-2-a-nova-turma-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Grite, Grite Outra Vez!",
+   "original": "Scream and Scream Again",
+   "ano": 1970,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "grite-grite-outra-vez-1970"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Grito de Horror",
+   "original": "The Howling",
+   "ano": 1981,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "grito-de-horror-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Guerreiros de Fogo",
+   "original": "Red Sonja",
+   "ano": 1985,
+   "distribuidoras": [
+    "Flashstar"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "guerreiros-de-fogo-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Gêmeos - Mórbida Semelhança",
+   "original": "Dead Ringers",
+   "ano": 1988,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "gemeos-morbida-semelhanca-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Gêmeos - Mórbida Semelhança",
+   "original": "Dead Ringers",
+   "ano": 1988,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "gemeos-morbida-semelhanca-1988-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Harley Davidson and the Marlboro Man",
+   "original": "",
+   "ano": 1991,
+   "distribuidoras": [
+    "MGM-UA"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "harley-davidson-and-the-marlboro-man-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Heavy Metal - Universo em Fantasia",
+   "original": "Heavy Metal",
+   "ano": 1981,
+   "distribuidoras": [
+    "Columbia"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "heavy-metal-universo-em-fantasia-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Hellraiser II",
+   "original": "Hellbound - Hellraiser II",
+   "ano": 1988,
+   "distribuidoras": [
+    "Paris Vídeo Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "hellraiser-ii-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Hellraiser III",
+   "original": "Hellraiser III - Hell on Earth",
+   "ano": 1992,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "hellraiser-iii-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "História de Fantasmas",
+   "original": "Ghost Story",
+   "ano": 1981,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "historia-de-fantasmas-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Hulk",
+   "original": "",
+   "ano": 2003,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "hulk-2003"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Infiltrator - Em Busca da Verdade",
+   "original": "The Infiltrator",
+   "ano": 1995,
+   "distribuidoras": [
+    "Vídeo Arte"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "infiltrator-em-busca-da-verdade-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Jack - O Estripador",
+   "original": "Jack the Ripper",
+   "ano": 1988,
+   "distribuidoras": [
+    "Herbert Richers"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "jack-o-estripador-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Jackass - Cara-de-Pau - Volume 2",
+   "original": "Jackass - Volume Two",
+   "ano": 2004,
+   "distribuidoras": [
+    "Paramount"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "jackass-cara-de-pau-volume-2-2004"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Jackass - Cara-de-Pau - Volume 3",
+   "original": "Jackass - Volume Three",
+   "ano": 2002,
+   "distribuidoras": [
+    "Paramount"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "jackass-cara-de-pau-volume-3-2002"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Jackass - O Filme",
+   "original": "Jackass - The Movie",
+   "ano": 2002,
+   "distribuidoras": [
+    "Paramount"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "jackass-o-filme-2002"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "João e Maria",
+   "original": "",
+   "ano": null,
+   "distribuidoras": [
+    "NewYork Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "joao-e-maria"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Julieta dos Espíritos",
+   "original": "Giulietta degli spiriti",
+   "ano": 1965,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "julieta-dos-espiritos-1965"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Jurassic Park - O Parque dos Dinossauros",
+   "original": "Jurassic Park",
+   "ano": 1993,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "jurassic-park-o-parque-dos-dinossauros-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Jurassic Park - O Parque dos Dinossauros",
+   "original": "Jurassic Park",
+   "ano": 1993,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "jurassic-park-o-parque-dos-dinossauros-1993-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Keoma",
+   "original": "",
+   "ano": 1976,
+   "distribuidoras": [
+    "Studio T"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "keoma-1976"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Ladrão de Sonhos",
+   "original": "La Cité des enfants perdus",
+   "ano": 1995,
+   "distribuidoras": [
+    "Lumière"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "ladrao-de-sonhos-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Ladrões de Sepultura",
+   "original": "Grave Robbers",
+   "ano": 1988,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "ladroes-de-sepultura-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Lancelot, o Primeiro Cavaleiro",
+   "original": "First Knight",
+   "ano": 1995,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "lancelot-o-primeiro-cavaleiro-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Lendas do Além-Túmulo",
+   "original": "Tales from the Crypt",
+   "ano": 1989,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "lendas-do-alem-tumulo-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Louca Obsessão",
+   "original": "Misery",
+   "ano": 1990,
+   "distribuidoras": [
+    "Videoteca Folha"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "louca-obsessao-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Loucademia Funerária",
+   "original": "Mortuary Academy",
+   "ano": 1988,
+   "distribuidoras": [
+    "Lamy Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "loucademia-funeraria-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Lua Sangrenta",
+   "original": "The Burning Moon",
+   "ano": 1992,
+   "distribuidoras": [
+    "California"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "lua-sangrenta-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Luz da Fama",
+   "original": "Light of Day",
+   "ano": 1987,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "luz-da-fama-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Luzes Distantes",
+   "original": "Luci lontane",
+   "ano": 1987,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "luzes-distantes-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Língua Assassina",
+   "original": "Killer Tongue",
+   "ano": 1996,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "lingua-assassina-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Macunaíma",
+   "original": "",
+   "ano": 1969,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "macunaima-1969"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Marcas do Destino",
+   "original": "Mask",
+   "ano": 1985,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "marcas-do-destino-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Marte Ataca!",
+   "original": "Mars Attacks!",
+   "ano": 1996,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "marte-ataca-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Matadouro",
+   "original": "Slaughterhouse",
+   "ano": 1987,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "matadouro-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mausoléu",
+   "original": "Mausoleum",
+   "ano": 1983,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "mausoleu-1983"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mazzaropi - Jecão... Um Fofoqueiro no Céu",
+   "original": "",
+   "ano": 1977,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "mazzaropi-jecao-um-fofoqueiro-no-ceu-1977"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mazzaropi - O Jeca Macumbeiro",
+   "original": "",
+   "ano": 1974,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "mazzaropi-o-jeca-macumbeiro-1974"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mazzaropi - Tristeza do Jeca",
+   "original": "",
+   "ano": 1961,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "mazzaropi-tristeza-do-jeca-1961"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mazzaropi - Uma Pistola para Djeca",
+   "original": "",
+   "ano": 1970,
+   "distribuidoras": [
+    "InterMovies"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "mazzaropi-uma-pistola-para-djeca-1970"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Medo e Delírio",
+   "original": "Fear and Loathing in Las Vegas",
+   "ano": 1998,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "medo-e-delirio-1998"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Medo em Cherry Falls",
+   "original": "Cherry Falls",
+   "ano": 1999,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "medo-em-cherry-falls-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Meia-Noite - A Hora Exata da Morte",
+   "original": "Tales from the Darkside 5",
+   "ano": 1996,
+   "distribuidoras": [
+    "Live Home Video"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "meia-noite-a-hora-exata-da-morte-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Meninos Não Choram",
+   "original": "Boys Don't Cry",
+   "ano": 1999,
+   "distribuidoras": [
+    "Fox"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "meninos-nao-choram-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Metrópolis",
+   "original": "Metropolis",
+   "ano": 1927,
+   "distribuidoras": [
+    "Continental"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "metropolis-1927"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Meu Pai, uma Lição de Vida",
+   "original": "Dad",
+   "ano": 1989,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "meu-pai-uma-licao-de-vida-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mickey e Seus Amigos",
+   "original": "",
+   "ano": null,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "mickey-e-seus-amigos"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Missão Vingança",
+   "original": "Royal Warriors",
+   "ano": 1986,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "missao-vinganca-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mistérios da Mente",
+   "original": "Mindbender",
+   "ano": 1996,
+   "distribuidoras": [
+    "Top Tape"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "misterios-da-mente-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Monty Python em Busca do Cálice Sagrado",
+   "original": "Monty Python and the Holy Grail",
+   "ano": 1975,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "monty-python-em-busca-do-calice-sagrado-1975"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Morcegos",
+   "original": "Bats",
+   "ano": 1999,
+   "distribuidoras": [
+    "Columbia"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "morcegos-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Mortuary",
+   "original": "",
+   "ano": 1982,
+   "distribuidoras": [
+    "Everest Vídeo do Brasil"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "mortuary-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Museu de Horrores",
+   "original": "Wax Mask",
+   "ano": 1997,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "museu-de-horrores-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Na Rota do Perigo",
+   "original": "Thunder Run",
+   "ano": 1986,
+   "distribuidoras": [
+    "Tec Home Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "na-rota-do-perigo-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Nascido do Inferno",
+   "original": "Cradle of Fear",
+   "ano": 2001,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "nascido-do-inferno-2001"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Necronomicon - O Livro Proibido dos Mortos",
+   "original": "Necronomicon",
+   "ano": 1993,
+   "distribuidoras": [
+    "HVC"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "necronomicon-o-livro-proibido-dos-mortos-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Nimitz - De Volta ao Inferno",
+   "original": "The Final Countdown",
+   "ano": 1980,
+   "distribuidoras": [
+    "New Line"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "nimitz-de-volta-ao-inferno-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "No Silêncio do Espaço",
+   "original": "Dead Space",
+   "ano": 1991,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "no-silencio-do-espaco-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Noite de Agonia",
+   "original": "Curfew",
+   "ano": 1989,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "noite-de-agonia-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Noite Infernal",
+   "original": "Hell Night",
+   "ano": 1981,
+   "distribuidoras": [
+    "Nacional Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "noite-infernal-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Noite Infernal",
+   "original": "Hell Night",
+   "ano": 1981,
+   "distribuidoras": [
+    "Nacional Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "noite-infernal-1981-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Noites de Cabíria",
+   "original": "Le notti di Cabiria",
+   "ano": 1957,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "noites-de-cabiria-1957"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Nosferatu",
+   "original": "Nosferatu, eine Symphonie des Grauens",
+   "ano": 1922,
+   "distribuidoras": [
+    "Continental"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "nosferatu-1922"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Nunca Chame o Demônio",
+   "original": "Never Cry Devil",
+   "ano": 1989,
+   "distribuidoras": [
+    "Argovídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "nunca-chame-o-demonio-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Abominável Homem das Neves",
+   "original": "The Abominable Snowman",
+   "ano": 1996,
+   "distribuidoras": [
+    "Alphaview"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-abominavel-homem-das-neves-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Aniquilador",
+   "original": "Annihilator",
+   "ano": 1986,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-aniquilador-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Anticristo",
+   "original": "L'anticristo",
+   "ano": 1974,
+   "distribuidoras": [
+    "DIF"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-anticristo-1974"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Ataque dos Tomates Assassinos",
+   "original": "Attack of the Killer Tomatoes!",
+   "ano": 1978,
+   "distribuidoras": [
+    "HVC",
+    "Alliance"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-ataque-dos-tomates-assassinos-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Ataque dos Tomates Assassinos",
+   "original": "Attack of the Killer Tomatoes!",
+   "ano": 1978,
+   "distribuidoras": [
+    "HVC",
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-ataque-dos-tomates-assassinos-1978-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Bandido da Luz Vermelha",
+   "original": "",
+   "ano": 1968,
+   "distribuidoras": [
+    "Sagres"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-bandido-da-luz-vermelha-1968"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Bordel de Sangue",
+   "original": "Bordello of Blood",
+   "ano": 1996,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-bordel-de-sangue-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Corvo",
+   "original": "The Crow",
+   "ano": 1994,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-corvo-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Elevador Assassino",
+   "original": "De lift",
+   "ano": 1983,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-elevador-assassino-1983"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Enigma de Outro Mundo",
+   "original": "The Thing",
+   "ano": 1982,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-enigma-de-outro-mundo-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Espelho",
+   "original": "Zerkalo",
+   "ano": 1975,
+   "distribuidoras": [
+    "Taipan Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-espelho-1975"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Exorcista II - O Herege",
+   "original": "Exorcist II - The Heretic",
+   "ano": 1977,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-exorcista-ii-o-herege-1977"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Exterminador do Futuro 1",
+   "original": "The Terminator",
+   "ano": 1984,
+   "distribuidoras": [
+    "Flashstar"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-exterminador-do-futuro-1-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Exterminador do Futuro 2 - O Julgamento Final",
+   "original": "Terminator 2 - Judgment Day",
+   "ano": 1991,
+   "distribuidoras": [
+    "Cine Collection"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-exterminador-do-futuro-2-o-julgamento-final-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Exterminador do Futuro 3 - A Rebelião das Máquinas",
+   "original": "Terminator 3 - Rise of the Machines",
+   "ano": 2003,
+   "distribuidoras": [
+    "Columbia"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-exterminador-do-futuro-3-a-rebeliao-das-maquinas-2003"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Homem da Califórnia",
+   "original": "Encino Man",
+   "ano": 1992,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-homem-da-california-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Homem Que Virou Suco",
+   "original": "",
+   "ano": 1980,
+   "distribuidoras": [
+    "Vídeo Cassete do Brasil"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-homem-que-virou-suco-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Horror Faz Ronda Na Noite",
+   "original": "Tales from the Crypt",
+   "ano": 1994,
+   "distribuidoras": [
+    "Mundial Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-horror-faz-ronda-na-noite-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Horror Nosso de Cada Dia",
+   "original": "Tales from the Crypt III",
+   "ano": 1994,
+   "distribuidoras": [
+    "Mundial Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-horror-nosso-de-cada-dia-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Incrível Homem Que Derreteu",
+   "original": "The Incredible Melting Man",
+   "ano": 1977,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-incrivel-homem-que-derreteu-1977"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Massacre da Serra Elétrica 1",
+   "original": "The Texas Chain Saw Massacre",
+   "ano": 1974,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-massacre-da-serra-eletrica-1-1974"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Massacre da Serra Elétrica 2",
+   "original": "The Texas Chainsaw Massacre 2",
+   "ano": 1986,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-massacre-da-serra-eletrica-2-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Massacre da Serra Elétrica 2",
+   "original": "The Texas Chainsaw Massacre 2",
+   "ano": 1986,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-massacre-da-serra-eletrica-2-1986-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Massacre da Serra Elétrica 3",
+   "original": "Leatherface - Texas Chainsaw Massacre III",
+   "ano": 1990,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-massacre-da-serra-eletrica-3-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Massacre da Serra Elétrica 4",
+   "original": "The Return of the Texas Chainsaw Massacre",
+   "ano": 1994,
+   "distribuidoras": [
+    "Cannes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-massacre-da-serra-eletrica-4-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Massacre da Serra Elétrica 5",
+   "original": "The Texas Chainsaw Massacre",
+   "ano": 2003,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-massacre-da-serra-eletrica-5-2003"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Matador de Dragões",
+   "original": "Dragonslayer",
+   "ano": 1981,
+   "distribuidoras": [
+    "Walt Disney Home Video"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-matador-de-dragoes-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Mistério de Robin Hood",
+   "original": "",
+   "ano": 1990,
+   "distribuidoras": [
+    "Globo Vídeo"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-misterio-de-robin-hood-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Mutilador",
+   "original": "The Mutilator",
+   "ano": 1984,
+   "distribuidoras": [
+    "Lamy Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-mutilador-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Outro Lado de Lisa Brandon",
+   "original": "Twenty Dollar Star",
+   "ano": 1990,
+   "distribuidoras": [
+    "Lamy Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-outro-lado-de-lisa-brandon-1990"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Padrasto",
+   "original": "The Stepfather",
+   "ano": 1987,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-padrasto-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Pior de Faces da Morte",
+   "original": "The Worst of Faces of Death",
+   "ano": 1987,
+   "distribuidoras": [
+    "Play Filmes"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-pior-de-faces-da-morte-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Proscrito e a Dama",
+   "original": "From Noon Till Three",
+   "ano": 1976,
+   "distribuidoras": [
+    "Opção"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-proscrito-e-a-dama-1976"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Pássaro Sangrento",
+   "original": "Deliria",
+   "ano": 1987,
+   "distribuidoras": [
+    "Hipervídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-passaro-sangrento-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Quatrilho",
+   "original": "",
+   "ano": 1995,
+   "distribuidoras": [
+    "Cannes"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-quatrilho-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Que Há Para Jantar",
+   "original": "Parents",
+   "ano": 1989,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-que-ha-para-jantar-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Retorno a Salem's Lot",
+   "original": "A Return to Salem's Lot",
+   "ano": 1987,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-retorno-a-salem-s-lot-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Salário do Medo",
+   "original": "Le Salaire de la peur",
+   "ano": 1953,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-salario-do-medo-1953"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Selvagem da Motocicleta",
+   "original": "Rumble Fish",
+   "ano": 1983,
+   "distribuidoras": [
+    "Tocantins"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-selvagem-da-motocicleta-1983"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Senhor dos Anéis",
+   "original": "The Lord of the Rings",
+   "ano": 1978,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-senhor-dos-aneis-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Senhor dos Anéis",
+   "original": "The Lord of the Rings",
+   "ano": 1978,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 3,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-senhor-dos-aneis-1978-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Senhor dos Anéis",
+   "original": "The Lord of the Rings",
+   "ano": 1978,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-senhor-dos-aneis-1978-3"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Sombra",
+   "original": "The Shadow",
+   "ano": 1994,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-sombra-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Sétimo Selo",
+   "original": "Det sjunde inseglet",
+   "ano": 1957,
+   "distribuidoras": [
+    "Continental"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-setimo-selo-1957"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Sétimo Selo",
+   "original": "Det sjunde inseglet",
+   "ano": 1957,
+   "distribuidoras": [
+    "Cult Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-setimo-selo-1957-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Terror da Serra Elétrica",
+   "original": "Mil gritos tiene la noche",
+   "ano": 1982,
+   "distribuidoras": [
+    "Screen Life"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-terror-da-serra-eletrica-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Terror Não Tira Férias",
+   "original": "La casa dell'orco",
+   "ano": 1988,
+   "distribuidoras": [
+    "Sagres"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-terror-nao-tira-ferias-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "O Viajante",
+   "original": "Homo Faber",
+   "ano": 1991,
+   "distribuidoras": [
+    "Paris Vídeo Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "o-viajante-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os 12 Macacos",
+   "original": "12 Monkeys",
+   "ano": 1995,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-12-macacos-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Abutres Têm Fome",
+   "original": "Two Mules for Sister Sara",
+   "ano": 1970,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-abutres-tem-fome-1970"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Anfitriões",
+   "original": "American Gothic",
+   "ano": 1987,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-anfitrioes-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Bárbaros",
+   "original": "The Barbarians",
+   "ano": 1987,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-barbaros-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Bárbaros",
+   "original": "The Barbarians",
+   "ano": 1987,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-barbaros-1987-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Deuses Devem Estar Loucos",
+   "original": "The Gods Must Be Crazy",
+   "ano": 1980,
+   "distribuidoras": [
+    "Argovídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-deuses-devem-estar-loucos-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Eliminadores",
+   "original": "Eliminators",
+   "ano": 1986,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-eliminadores-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Olhos de Laura Mars",
+   "original": "Eyes of Laura Mars",
+   "ano": 1978,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-olhos-de-laura-mars-1978"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Os Tomates Assassinos Atacam a França",
+   "original": "Killer Tomatoes Eat France",
+   "ano": 1992,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "os-tomates-assassinos-atacam-a-franca-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Pateta - O Filme",
+   "original": "A Goofy Movie",
+   "ano": 1995,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "pateta-o-filme-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Pequeno Grande Homem",
+   "original": "Little Big Man",
+   "ano": 1970,
+   "distribuidoras": [
+    "Opção"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "pequeno-grande-homem-1970"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Perdidos na Noite",
+   "original": "Midnight Cowboy",
+   "ano": 1969,
+   "distribuidoras": [
+    "MGM-UA"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "perdidos-na-noite-1969"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Perdidos na Noite",
+   "original": "Midnight Cowboy",
+   "ano": 1969,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "perdidos-na-noite-1969-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Poltergeist - O Legado",
+   "original": "Poltergeist - The Legacy",
+   "ano": 1995,
+   "distribuidoras": [
+    "MGM-UA"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "poltergeist-o-legado-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Popcorn - O Pesadelo Está de Volta",
+   "original": "Popcorn",
+   "ano": 1991,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "popcorn-o-pesadelo-esta-de-volta-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Popcorn - O Pesadelo Está de Volta",
+   "original": "Popcorn",
+   "ano": 1991,
+   "distribuidoras": [
+    "Europa"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "popcorn-o-pesadelo-esta-de-volta-1991-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Presentes",
+   "original": "Offerings",
+   "ano": 1989,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "presentes-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Puro Como um Anjo, Meu Pai Me Fez Monge",
+   "original": "Puro siccome un angelo papà mi fece monaco... di Monza",
+   "ano": 1969,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "puro-como-um-anjo-meu-pai-me-fez-monge-1969"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Purple Rain",
+   "original": "",
+   "ano": 1984,
+   "distribuidoras": [
+    "Tocantins"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "purple-rain-1984"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Pânico",
+   "original": "Scream",
+   "ano": 1996,
+   "distribuidoras": [
+    "Vídeo Arte"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "panico-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Pânico 2",
+   "original": "Scream 2",
+   "ano": 1997,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "panico-2-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Pânico 3",
+   "original": "Scream 3",
+   "ano": 2000,
+   "distribuidoras": [
+    "Paris Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "panico-3-2000"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Pé Grande - O Encontro Inesquecível",
+   "original": "Bigfoot - The Unforgettable Encounter",
+   "ano": 1995,
+   "distribuidoras": [
+    "Alpha Filmes",
+    "Betta"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "pe-grande-o-encontro-inesquecivel-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Quando as Mulheres Tinham Rabo",
+   "original": "Quando le donne avevano la coda",
+   "ano": 1970,
+   "distribuidoras": [
+    "DIF"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "quando-as-mulheres-tinham-rabo-1970"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Quando Tudo Começa",
+   "original": "Ça commence aujourd'hui",
+   "ano": 1999,
+   "distribuidoras": [
+    "Cult Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "quando-tudo-comeca-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Quicksilver - O Prazer de Ganhar",
+   "original": "Quicksilver",
+   "ano": 1986,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "quicksilver-o-prazer-de-ganhar-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Rambo 3",
+   "original": "Rambo III",
+   "ano": 1988,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "rambo-3-1988"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Ratos",
+   "original": "Rats",
+   "ano": 2002,
+   "distribuidoras": [
+    "California"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "ratos-2002"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Re-Animator",
+   "original": "",
+   "ano": 1985,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "re-animator-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Reação Mortal",
+   "original": "Motorcycle Gang",
+   "ano": 1994,
+   "distribuidoras": [
+    "América Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "reacao-mortal-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Segredos Mortais",
+   "original": "L'arcano incantatore",
+   "ano": 1996,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "segredos-mortais-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Segredos Mortais",
+   "original": "L'arcano incantatore",
+   "ano": 1996,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "segredos-mortais-1996-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Segredos Mortais",
+   "original": "Mortal Sins",
+   "ano": 1992,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "segredos-mortais-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Sem Destino",
+   "original": "Easy Rider",
+   "ano": 1969,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "sem-destino-1969"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Serenata Macabra",
+   "original": "",
+   "ano": 1968,
+   "distribuidoras": [
+    "Partner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "serenata-macabra-1968"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Signo de Escorpião",
+   "original": "Moon in Scorpio",
+   "ano": 1987,
+   "distribuidoras": [
+    "Tec Home Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "signo-de-escorpiao-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Sonho Fatal",
+   "original": "Dream Lover",
+   "ano": 1986,
+   "distribuidoras": [
+    "Vídeo Arte"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "sonho-fatal-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Stigmata",
+   "original": "",
+   "ano": 1999,
+   "distribuidoras": [
+    "MGM"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "stigmata-1999"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Surf Nazis Must Die",
+   "original": "",
+   "ano": 1987,
+   "distribuidoras": [
+    "Troma"
+   ],
+   "importada": true,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "surf-nazis-must-die-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Tai Pan - A Conquista de um Império",
+   "original": "Tai-Pan",
+   "ano": 1986,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tai-pan-a-conquista-de-um-imperio-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Tank Girl",
+   "original": "",
+   "ano": 1995,
+   "distribuidoras": [
+    "MGM-UA"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tank-girl-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Tedeum - Um Pistoleiro em Apuros",
+   "original": "Tedeum",
+   "ano": 1972,
+   "distribuidoras": [
+    "Sagres"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tedeum-um-pistoleiro-em-apuros-1972"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Tempo de Massacre",
+   "original": "Tempo di massacro",
+   "ano": 1966,
+   "distribuidoras": [
+    "Century Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tempo-de-massacre-1966"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Terror Cego",
+   "original": "Blind Terror",
+   "ano": 1971,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "terror-cego-1971"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Terror em Love City",
+   "original": "Ai Shiti",
+   "ano": 1986,
+   "distribuidoras": [
+    "WR Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "terror-em-love-city-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Terror na Noite",
+   "original": "Trick or Treats",
+   "ano": 1982,
+   "distribuidoras": [
+    "Hits Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "terror-na-noite-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Texas Adios",
+   "original": "Texas, addio",
+   "ano": 1966,
+   "distribuidoras": [
+    "Tocantins"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "texas-adios-1966"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "The Rocky Horror Picture Show",
+   "original": "",
+   "ano": 1975,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "the-rocky-horror-picture-show-1975"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "The Ugly - O Maníaco",
+   "original": "The Ugly",
+   "ano": 1997,
+   "distribuidoras": [
+    "California"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "the-ugly-o-maniaco-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "The Zero Boys",
+   "original": "",
+   "ano": 1986,
+   "distribuidoras": [
+    "Transvídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "the-zero-boys-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Thunder - Um Homem Chamado Trovão",
+   "original": "Thunder",
+   "ano": 1983,
+   "distribuidoras": [
+    "Jota Home Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "thunder-um-homem-chamado-trovao-1983"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Time Walker - O Viajante do Tempo",
+   "original": "Time Walker",
+   "ano": 1982,
+   "distribuidoras": [
+    "Omni Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "time-walker-o-viajante-do-tempo-1982"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Toltecs - A Maldição",
+   "original": "The Dark Power",
+   "ano": 1985,
+   "distribuidoras": [
+    "Poletel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "toltecs-a-maldicao-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Tongs, a Gangue da Morte",
+   "original": "Tongs - A New York Chinatown Story",
+   "ano": 1986,
+   "distribuidoras": [
+    "F.J. Lucas"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tongs-a-gangue-da-morte-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Trainspotting - Sem Limites",
+   "original": "Trainspotting",
+   "ano": 1996,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "trainspotting-sem-limites-1996"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Trash - Náusea Total",
+   "original": "Bad Taste",
+   "ano": 1987,
+   "distribuidoras": [
+    "Castle"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "trash-nausea-total-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Trauma",
+   "original": "",
+   "ano": 1993,
+   "distribuidoras": [
+    "Vídeo Arte"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "trauma-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Traços da Morte 2",
+   "original": "Traces of Death II",
+   "ano": 1994,
+   "distribuidoras": [
+    "Live Home Video"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tracos-da-morte-2-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Tubarão",
+   "original": "Jaws",
+   "ano": 1975,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tubarao-1975"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Tubarão 3",
+   "original": "Jaws 3",
+   "ano": 1983,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "tubarao-3-1983"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Um Estranho no Ninho",
+   "original": "One Flew Over the Cuckoo's Nest",
+   "ano": 1975,
+   "distribuidoras": [
+    "Condor Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "um-estranho-no-ninho-1975"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Mente Brilhante",
+   "original": "A Beautiful Mind",
+   "ano": 2001,
+   "distribuidoras": [
+    "Universal"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-mente-brilhante-2001"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite Alucinante 1 - A Morte do Demônio",
+   "original": "The Evil Dead",
+   "ano": 1981,
+   "distribuidoras": [
+    "Look Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-alucinante-1-a-morte-do-demonio-1981"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite Alucinante 2",
+   "original": "Evil Dead II",
+   "ano": 1987,
+   "distribuidoras": [
+    "Flashstar"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-alucinante-2-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite Alucinante 2",
+   "original": "Evil Dead II",
+   "ano": 1987,
+   "distribuidoras": [
+    "Tec Home Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-alucinante-2-1987-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite Alucinante 2",
+   "original": "Evil Dead II",
+   "ano": 1987,
+   "distribuidoras": [
+    "VCR Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-alucinante-2-1987-3"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite Alucinante 3",
+   "original": "Army of Darkness",
+   "ano": 1992,
+   "distribuidoras": [
+    "Cannes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 2,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-alucinante-3-1992"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite Alucinante 3",
+   "original": "Army of Darkness",
+   "ano": 1992,
+   "distribuidoras": [
+    "Cannes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 3,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-alucinante-3-1992-2"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite Alucinante 3",
+   "original": "Army of Darkness",
+   "ano": 1992,
+   "distribuidoras": [
+    "Cannes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-alucinante-3-1992-3"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Uma Noite de Aventuras",
+   "original": "Adventures in Babysitting",
+   "ano": 1987,
+   "distribuidoras": [
+    "Abril Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "uma-noite-de-aventuras-1987"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Veludo Azul",
+   "original": "Blue Velvet",
+   "ano": 1986,
+   "distribuidoras": [
+    "Tec Home Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "veludo-azul-1986"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Viagem ao Mundo dos Sonhos",
+   "original": "Explorers",
+   "ano": 1985,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "viagem-ao-mundo-dos-sonhos-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Viagens Alucinantes",
+   "original": "Altered States",
+   "ano": 1980,
+   "distribuidoras": [
+    "Warner"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "viagens-alucinantes-1980"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Vingança Nua",
+   "original": "Naked Vengeance",
+   "ano": 1985,
+   "distribuidoras": [
+    "VTI"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "vinganca-nua-1985"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Vivos",
+   "original": "Alive",
+   "ano": 1993,
+   "distribuidoras": [
+    "Paramount"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "vivos-1993"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Voltar a Morrer",
+   "original": "Dead Again",
+   "ano": 1991,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "voltar-a-morrer-1991"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Voodoo",
+   "original": "",
+   "ano": 1995,
+   "distribuidoras": [
+    "Flashstar"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "voodoo-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "VR.5 - Uma Realidade Além da Imaginação",
+   "original": "VR.5",
+   "ano": 1995,
+   "distribuidoras": [
+    "Alpha Filmes"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "vr-5-uma-realidade-alem-da-imaginacao-1995"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Warlock - O Demônio",
+   "original": "Warlock",
+   "ano": 1989,
+   "distribuidoras": [
+    "Paris Vídeo Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "warlock-o-demonio-1989"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Warriors - Os Selvagens da Noite",
+   "original": "The Warriors",
+   "ano": 1979,
+   "distribuidoras": [
+    "CIC Vídeo"
+   ],
+   "importada": false,
+   "audio": "Legendado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "warriors-os-selvagens-da-noite-1979"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Westworld - Onde Ninguém tem Alma",
+   "original": "Westworld",
+   "ano": 1973,
+   "distribuidoras": [
+    "Vídeo Arte"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "westworld-onde-ninguem-tem-alma-1973"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "Zé do Caixão - Contos de Horror",
+   "original": "",
+   "ano": 1997,
+   "distribuidoras": [
+    "Fallms Vídeo"
+   ],
+   "importada": false,
+   "audio": "Nacional",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "ze-do-caixao-contos-de-horror-1997"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "À Beira da Loucura",
+   "original": "In the Mouth of Madness",
+   "ano": 1994,
+   "distribuidoras": [
+    "Video Company"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-beira-da-loucura-1994"
+  },
+  {
+   "midia": "VHS",
+   "titulo": "À Sombra de um Disfarce",
+   "original": "Beyond the Law",
+   "ano": 1993,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "",
+   "tmdb": null,
+   "filme": null,
+   "id": "a-sombra-de-um-disfarce-1993"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+import { $, el } from './dom.js';
+import { decada, filtrar, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js';
+
+const grade = $('#grade'), painel = el('section', { class: 'aberto', 'aria-label': 'Detalhes do filme', hidden: true });
+const filtros = { busca: $('#busca'), ano: $('#ano'), midia: $('#midia') };
+const cards = new Map();
+let itens = [], variasMidias = false, atual = null;
+
+const foto = (item, tamanho, extra = {}) => el('img', {
+  src: `fotos/${item.id}-${tamanho}.webp`, alt: `Foto: ${item.titulo}, ${item.midia}`, width: String(tamanho), height: String(tamanho), ...extra
+});
+
+function criarCard(item) {
+  return el('article', { class: 'card' }, el('a', { href: `#${item.id}`, 'data-id': item.id },
+    el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia)),
+    el('h2', {}, item.titulo),
+    item.original && el('p', { class: 'original' }, item.original),
+    el('p', { class: 'ano', style: item.ano ? null : 'font-size:.85rem;text-align:center' }, item.ano ? String(item.ano) : 'Sem ano')));
+}
+
+function lista(titulo, linhas) {
+  const cheias = linhas.filter(([, valor]) => valor && valor.length);
+  return cheias.length > 0 && el('section', { class: 'lado' }, el('h3', {}, titulo),
+    el('dl', {}, cheias.map(([nome, valor]) => el('div', {}, el('dt', {}, nome), el('dd', {}, Array.isArray(valor) ? valor.join(', ') : valor)))));
+}
+
+function preencher(item) {
+  const f = item.filme || {}, l = links(item), copias = outrasCopias(itens, item), trailer = seguro(f.trailer);
+  const classificacao = f.classificacao === 'L' ? 'Livre' : /^\d+$/.test(f.classificacao || '') ? `${f.classificacao} anos` : f.classificacao;
+  const fora = (texto, href) => el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, texto);
+  const grande = el('div', { class: 'grande' }, foto(item, 1000));
+  grande.style.backgroundImage = `url("fotos/${item.id}-400.webp")`;
+  painel.classList.toggle('com-filme', Boolean(item.filme));
+  painel.replaceChildren(
+    el('button', { class: 'fechar', type: 'button', onclick: fechar }, 'Fechar'), grande,
+    el('div', { class: 'dados' },
+      el('header', {}, el('h2', { tabindex: '-1' }, item.titulo), item.original && el('p', { class: 'original' }, item.original),
+        el('p', { class: 'ano' }, item.ano ? String(item.ano) : 'Sem ano')),
+      f.sinopse && el('p', { class: 'sinopse' }, f.sinopse),
+      lista('O filme', [['Direção', f.direcao], ['Roteiro', f.roteiro], ['Elenco', f.elenco], ['Gênero', f.generos],
+        ['Duração', f.minutos && `${f.minutos} min`], ['País', f.paises], ['Classificação', classificacao]]),
+      lista('A cópia', [['Mídia', item.midia + (item.importada ? ' importada' : '')], ['Distribuidora', item.distribuidoras], ['Áudio', item.audio],
+        ['Exemplar', String(item.exemplar)], ['Conservação', item.conservacao], ['Local', item.local], ['Observações', item.observacoes]]),
+      copias.length > 0 && el('section', { class: 'copias' }, el('h3', {}, 'Outras cópias'), el('div', {}, copias.map(c =>
+        el('a', { href: `#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio || `Exemplar ${c.exemplar}`)))),
+      el('nav', { class: 'links', 'aria-label': 'Este filme em outros sites' },
+        fora('IMDb', l.imdb), fora('Filmow', l.filmow), fora('TMDB', l.tmdb), trailer && fora('Ver trailer', trailer))));
+}
+
+// Leva a foto do card até o cartão aberto, e de volta.
+function animar(de, mudar, para) {
+  if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return mudar();
+  const marcadas = [];
+  const marcar = img => { if (img) { img.style.viewTransitionName = 'foto'; marcadas.push(img); } };
+  marcar(de());
+  const t = document.startViewTransition(() => {
+    marcadas.forEach(i => { i.style.viewTransitionName = ''; });
+    mudar();
+    marcar(para());
+  });
+  t.ready.catch(() => {});
+  t.finished.catch(() => {}).finally(() => marcadas.forEach(i => { i.style.viewTransitionName = ''; }));
+}
+
+const imagemDo = id => cards.get(id)?.querySelector('img');
+const imagemAberta = () => painel.querySelector('.grande img');
+
+function mostrar(id) {
+  if (id === atual) return;
+  const anterior = atual, item = itens.find(i => i.id === id);
+  atual = item ? id : null;
+  if (item) {
+    if (!filtrar([item], valores()).length) limparFiltros();
+    animar(() => anterior ? null : imagemDo(id), () => {
+      if (anterior) cards.get(anterior).hidden = false;
+      preencher(item);
+      cards.get(id).after(painel);
+      cards.get(id).hidden = true;
+      painel.hidden = false;
+      painel.scrollIntoView({ block: 'start' });
+      $('h2', painel).focus({ preventScroll: true });
+    }, imagemAberta);
+  } else if (anterior) {
+    animar(imagemAberta, () => {
+      painel.hidden = true;
+      const card = cards.get(anterior);
+      card.hidden = !filtrar([itens.find(i => i.id === anterior)], valores()).length;
+      card.scrollIntoView({ block: 'center' });
+      if (!card.hidden && document.activeElement?.tagName !== 'INPUT') $('a', card).focus({ preventScroll: true });
+    }, () => imagemDo(anterior));
+  }
+  document.title = item ? `${item.titulo} | Videoteca` : 'Videoteca';
+}
+
+const daPagina = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
+const semId = () => location.pathname + location.search;
+
+function abrir(id) {
+  // Trocar de um filme para outro não acumula páginas no botão Voltar.
+  if (atual) history.replaceState(history.state, '', `#${id}`);
+  else history.pushState({ daLista: true }, '', `#${id}`);
+  mostrar(id);
+}
+function fechar() {
+  if (!atual) return;
+  if (history.state?.daLista) history.back();
+  else { history.replaceState(null, '', semId()); mostrar(null); }
+}
+
+const valores = () => ({ busca: filtros.busca.value, ano: filtros.ano.value, midia: filtros.midia.value });
+function aplicar() {
+  const visiveis = filtrar(itens, valores()), ids = new Set(visiveis.map(i => i.id));
+  cards.forEach((card, id) => { card.hidden = !ids.has(id) || id === atual; });
+  const tipos = new Set(visiveis.map(i => i.midia)), n = visiveis.length;
+  const nome = tipos.size !== 1 ? ['item', 'itens'] : tipos.has('VHS') ? ['fita', 'fitas'] : tipos.has('DVD') ? ['DVD', 'DVDs'] : ['item', 'itens'];
+  $('#contagem').textContent = `${n} ${nome[n === 1 ? 0 : 1]}`;
+  $('#vazio').hidden = n > 0;
+}
+function limparFiltros() { Object.values(filtros).forEach(f => { f.value = ''; }); aplicar(); }
+function filtrou() {
+  if (atual) {
+    const anterior = atual;
+    atual = null; painel.hidden = true; document.title = 'Videoteca';
+    cards.get(anterior).hidden = false;
+    history.replaceState(null, '', semId());
+  }
+  aplicar();
+}
+
+function montarFiltros() {
+  const porAno = new Map(), porDecada = new Map();
+  itens.filter(i => i.ano).forEach(i => {
+    porAno.set(i.ano, (porAno.get(i.ano) || 0) + 1);
+    porDecada.set(decada(i), (porDecada.get(decada(i)) || 0) + 1);
+  });
+  const opcao = (valor, texto) => el('option', { value: valor }, texto);
+  [...porDecada.keys()].sort((a, b) => b - a).forEach(d => filtros.ano.append(el('optgroup', { label: nomeDecada(d) },
+    opcao(`d${d}`, `${nomeDecada(d)}, todos (${porDecada.get(d)})`),
+    [...porAno.keys()].filter(a => a >= d && a < d + 10).sort((a, b) => b - a).map(a => opcao(String(a), `${a} (${porAno.get(a)})`)))));
+  const semAno = itens.filter(i => !i.ano).length;
+  if (semAno) filtros.ano.append(opcao('sem', `Sem ano (${semAno})`));
+  [...new Set(itens.map(i => i.midia))].sort().forEach(m => filtros.midia.append(opcao(m, m)));
+}
+
+try {
+  const resposta = await fetch('colecao.json', { cache: 'no-cache' });
+  if (!resposta.ok) throw new Error(resposta.status);
+  itens = ordenar((await resposta.json()).itens);
+  variasMidias = new Set(itens.map(i => i.midia)).size > 1;
+  montarFiltros();
+  itens.forEach(i => cards.set(i.id, criarCard(i)));
+  grade.append(...cards.values(), painel);
+  aplicar();
+  history.scrollRestoration = 'manual';
+  Object.values(filtros).forEach(f => f.addEventListener('input', filtrou));
+  $('.filtros').addEventListener('submit', e => { e.preventDefault(); document.activeElement?.blur(); });
+  $('#limpar').addEventListener('click', () => { limparFiltros(); filtros.busca.focus(); });
+  grade.addEventListener('click', e => {
+    const a = e.target.closest('a[data-id]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    abrir(a.dataset.id);
+  });
+  addEventListener('popstate', () => mostrar(daPagina() || null));
+  addEventListener('keydown', e => { if (e.key === 'Escape') fechar(); });
+  if (daPagina()) mostrar(daPagina());
+} catch (erro) {
+  console.error(erro);
+  $('#contagem').textContent = 'Não foi possível carregar a coleção. Confira a internet e recarregue a página.';
+}
