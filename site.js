@@ -1,5 +1,6 @@
 import { $, el } from './dom.js';
 import { decada, filtrar, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js';
+import { abrirVisor } from './visor.js';
 
 // Nos filmes brasileiros, o título original é o próprio título.
 const tituloOriginal = item => item.original || (item.filme?.paises?.includes('Brasil') ? item.titulo : '');
@@ -13,12 +14,21 @@ const foto = (item, tamanho, extra = {}) => el('img', {
   src: `fotos/${item.id}-${tamanho}.webp`, alt: `Foto: ${item.titulo}, ${item.midia}`, width: String(tamanho), height: String(tamanho), ...extra
 });
 
+const CORES_AUDIO = { Legendado: 'legendado', Dublado: 'dublado', Nacional: 'nacional' };
+
+// Faixa no canto da foto. Um áudio fora dos três conhecidos aparece em cinza.
+function faixa(audio) {
+  const curto = audio.length > 10 ? `${audio.slice(0, 8).trim()}…` : audio;
+  return el('span', { class: `faixa ${CORES_AUDIO[audio] || ''}`, role: 'img', 'aria-label': `Áudio: ${audio}` }, el('b', {}, curto));
+}
+const bolinha = ano => el('span', { class: 'bolinha', role: 'img', 'aria-label': `Ano: ${ano}`, title: String(ano) }, `’${String(ano).slice(-2)}`);
+
 function criarCard(item) {
   return el('article', { class: 'card' }, el('a', { href: `#${item.id}`, 'data-id': item.id },
-    el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia)),
+    el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia),
+      item.audio && faixa(item.audio), item.ano && bolinha(item.ano)),
     el('h2', {}, item.titulo),
-    tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item)),
-    item.ano && el('p', { class: 'ano' }, String(item.ano))));
+    tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item))));
 }
 
 function lista(titulo, linhas) {
@@ -31,7 +41,9 @@ function preencher(item) {
   const f = item.filme || {}, l = links(item), copias = outrasCopias(itens, item), trailer = seguro(f.trailer);
   const classificacao = f.classificacao === 'L' ? 'Livre' : /^\d+$/.test(f.classificacao || '') ? `${f.classificacao} anos` : f.classificacao;
   const fora = (texto, href) => el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, texto);
-  const grande = el('div', { class: 'grande' }, foto(item, 1000));
+  const arquivo = tamanho => `fotos/${item.id}-${tamanho}.webp`;
+  const grande = el('div', { class: 'grande' }, el('button', { class: 'ampliar', type: 'button', 'aria-label': `Ampliar a foto de ${item.titulo}`,
+    onclick: () => abrirVisor(arquivo(1000), arquivo(2000), `Foto: ${item.titulo}, ${item.midia}`) }, foto(item, 1000), el('span', { class: 'dica' }, 'Ampliar')));
   grande.style.backgroundImage = `url("fotos/${item.id}-400.webp")`;
   painel.classList.toggle('com-filme', Boolean(item.filme));
   painel.replaceChildren(
