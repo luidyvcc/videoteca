@@ -2,6 +2,7 @@ import { $, el } from './dom.js';
 // O número muda junto com filtro.js: sem ele, o navegador poderia misturar a versão guardada com a nova.
 import { audioDe, decada, filtrar, generosDe, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js?v=2';
 import { abrirVisor } from './visor.js';
+import { caminho } from './endereco.js';
 
 // Um filme identificado sem título original cadastrado tem o mesmo título nos dois.
 const tituloOriginal = item => item.original || (item.filme ? item.titulo : '');
@@ -39,7 +40,7 @@ const bolinha = ano => el('span', { class: 'bolinha', role: 'img', 'aria-label':
 
 function criarCard(item) {
   const ordem = ordinal(item);
-  return el('article', { class: 'card' }, el('a', { href: `#${item.id}`, 'data-id': item.id },
+  return el('article', { class: 'card' }, el('a', { href: `${caminho()}#${item.id}`, 'data-id': item.id },
     el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia),
       ordem && el('span', { class: 'exemplar' }, `${ordem} exemplar`), audioDe(item) && faixa(audioDe(item)), item.ano && bolinha(item.ano)),
     el('h2', {}, item.titulo),
@@ -72,7 +73,7 @@ function preencher(item) {
       lista('A cópia', [['Mídia', item.midia + (item.importada ? ' importada' : '')], ['Distribuidora', item.distribuidoras], ['Áudio', item.audio],
         ['Exemplar', ordinal(item) ? `${ordinal(item)} de ${repetidas(item).length + 1}` : String(item.exemplar)], ['Conservação', item.conservacao], ['Local', item.local], ['Observações', item.observacoes]]),
       copias.length > 0 && el('section', { class: 'copias' }, el('h3', {}, 'Outras cópias'), el('div', {}, copias.map(c =>
-        el('a', { href: `#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio, c.audio && ordinal(c) && el('br'), ordinal(c) && `${ordinal(c)} exemplar`)))),
+        el('a', { href: `${caminho()}#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio, c.audio && ordinal(c) && el('br'), ordinal(c) && `${ordinal(c)} exemplar`)))),
       el('nav', { class: 'links', 'aria-label': 'Este filme em outros sites' },
         fora('IMDb', l.imdb), fora('Filmow', l.filmow), fora('TMDB', l.tmdb), trailer && fora('Ver trailer', trailer))));
 }
@@ -123,18 +124,41 @@ function mostrar(id) {
 }
 
 const daPagina = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
-const semId = () => location.pathname + location.search;
+// O endereço guarda o tema, os filtros e o filme aberto: quem recebe o link vê a mesma tela.
+function endereco(id) {
+  const usados = new URLSearchParams(Object.entries(valores()).filter(([, v]) => v)).toString();
+  return caminho() + (usados && `?${usados}`) + (id ? `#${id}` : '');
+}
+const enderecar = () => history.replaceState(history.state, '', endereco(atual));
+// Espera a pessoa parar de digitar: o Safari recusa muitas trocas de endereço seguidas.
+let espera;
+const agendar = () => { clearTimeout(espera); espera = setTimeout(enderecar, 250); };
+// Liga os filtros que vieram no endereço. Diz se algum mudou; um valor desconhecido é ignorado.
+function lerFiltros() {
+  const antes = JSON.stringify(valores()), pedidos = new URLSearchParams(location.search);
+  for (const [nome, f] of Object.entries(filtros)) {
+    const v = pedidos.get(nome) || '';
+    f.value = v;
+    if (f.value !== v) f.value = '';
+  }
+  return JSON.stringify(valores()) !== antes;
+}
+// Os links dos cartões e do nome do site seguem o tema em uso.
+function atualizarLinks() {
+  $('h1 a').href = caminho();
+  document.querySelectorAll('a[data-id]').forEach(a => { a.href = `${caminho()}#${a.dataset.id}`; });
+}
 
 function abrir(id) {
   // Trocar de um filme para outro não acumula páginas no botão Voltar.
-  if (atual) history.replaceState(history.state, '', `#${id}`);
-  else history.pushState({ daLista: true }, '', `#${id}`);
+  if (atual) history.replaceState(history.state, '', endereco(id));
+  else { enderecar(); history.pushState({ daLista: true }, '', endereco(id)); }
   mostrar(id);
 }
 function fechar() {
   if (!atual) return;
   if (history.state?.daLista) history.back();
-  else { history.replaceState(null, '', semId()); mostrar(null); }
+  else { history.replaceState(null, '', endereco(null)); mostrar(null); }
 }
 
 const valores = () => Object.fromEntries(Object.entries(filtros).map(([nome, f]) => [nome, f.value.trim()]));
@@ -158,6 +182,7 @@ function aplicar() {
   $('#ver').textContent = n ? `Ver ${total}` : 'Nenhum resultado';
   $('#vazio').hidden = n > 0;
   mostrarUsados();
+  agendar();
 }
 function limparFiltros() { Object.values(filtros).forEach(f => { f.value = ''; }); aplicar(); }
 function filtrou() {
@@ -165,7 +190,7 @@ function filtrou() {
     const anterior = atual;
     atual = null; painel.hidden = true; document.title = NOME;
     cards.get(anterior).hidden = false;
-    history.replaceState(null, '', semId());
+    history.replaceState(null, '', endereco(null));
   }
   aplicar();
   // Quem filtra lá embaixo volta ao começo dos resultados.
@@ -222,7 +247,8 @@ function rolar() {
 }
 medir();
 new ResizeObserver(medir).observe(topo);
-new MutationObserver(medir).observe(raiz, { attributeFilter: ['data-tema'] });
+new MutationObserver(() => { medir(); atualizarLinks(); }).observe(raiz, { attributeFilter: ['data-tema'] });
+atualizarLinks();
 // Onde o navegador anima pela rolagem sozinho, o CSS cuida disso.
 if (!CSS.supports('animation-timeline', 'scroll()') || matchMedia('(prefers-reduced-motion: reduce)').matches) addEventListener('scroll', rolar, { passive: true });
 
@@ -232,6 +258,7 @@ try {
   itens = ordenar((await resposta.json()).itens);
   variasMidias = new Set(itens.map(i => i.midia)).size > 1;
   montarFiltros();
+  lerFiltros();
   itens.forEach(i => cards.set(i.id, criarCard(i)));
   grade.append(...cards.values(), painel);
   aplicar();
@@ -244,7 +271,12 @@ try {
     e.preventDefault();
     abrir(a.dataset.id);
   });
-  addEventListener('popstate', () => mostrar(daPagina() || null));
+  addEventListener('popstate', () => {
+    const id = daPagina();
+    if (lerFiltros()) aplicar();
+    mostrar(id || null);
+    enderecar();
+  });
   addEventListener('keydown', e => { if (e.key === 'Escape') fechar(); });
   if (daPagina()) mostrar(daPagina());
 } catch (erro) {
