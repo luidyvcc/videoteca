@@ -208,10 +208,23 @@ function ligarGaveta() {
   $('#zerar').addEventListener('click', () => { limparFiltros(); filtrou(); });
 }
 
-// O filme aberto para logo abaixo do cabeçalho fixo, que tem uma altura em cada tema.
-const topo = $('.topo'), medir = () => document.documentElement.style.setProperty('--topo-h', `${topo.offsetHeight}px`);
+// Cabeçalho que encolhe na rolagem: mede a frase que some e onde o nome e os botões devem parar.
+const topo = $('.topo'), raiz = document.documentElement;
+function medir() {
+  const px = nome => parseFloat(getComputedStyle(raiz).getPropertyValue(nome)) || 0, sobe = $('.sobre').offsetHeight, fica = topo.offsetHeight - sobe;
+  const meio = sobe + (px('--teto') + fica - px('--fundo')) / 2, descer = e => meio - (e.offsetTop + e.offsetHeight / 2);
+  Object.entries({ '--topo-h': fica, '--sobe': sobe, '--desce-nome': descer($('h1')), '--desce-bt': descer($('.botoes')) })
+    .forEach(([nome, valor]) => raiz.style.setProperty(nome, `${valor}px`));
+  rolar();
+}
+function rolar() {
+  raiz.style.setProperty('--rolou', Math.min(1, Math.max(0, scrollY / ($('.sobre').offsetHeight || 1))));
+}
 medir();
 new ResizeObserver(medir).observe(topo);
+new MutationObserver(medir).observe(raiz, { attributeFilter: ['data-tema'] });
+// Onde o navegador anima pela rolagem sozinho, o CSS cuida disso.
+if (!CSS.supports('animation-timeline', 'scroll()') || matchMedia('(prefers-reduced-motion: reduce)').matches) addEventListener('scroll', rolar, { passive: true });
 
 try {
   const resposta = await fetch('colecao.json', { cache: 'no-cache' });
