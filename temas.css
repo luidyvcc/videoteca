@@ -25,7 +25,7 @@
 [data-tema=vintage] .card:hover .foto{border-color:var(--moldura-hover)}
 [data-tema=vintage] .foto,[data-tema=vintage] .grande{border-width:7px;border-radius:24px/28px}[data-tema=vintage] .foto img,[data-tema=vintage] .grande img{border-radius:17px/21px;filter:sepia(.22) saturate(1.08)}
 [data-tema=vintage] .card h2{font-size:1.16rem;line-height:1.2;padding:0 6px}[data-tema=vintage] .card .original{padding:0 6px}
-[data-tema=vintage] .bolinha{right:-6px;bottom:-6px}@media(max-width:520px){[data-tema=vintage] .exemplar{bottom:27px}}
+[data-tema=vintage] .bolinha{right:-6px;bottom:-6px}[data-tema=vintage] .exemplar{left:7px;bottom:5px}
 [data-tema=vintage] .aberto{border-radius:28px;box-shadow:0 0 0 5px #C4421A,0 0 0 10px #F0A32B,0 0 0 15px #2A8279;margin:15px}
 [data-tema=vintage] :is(.links a,.fechar,.campo input,.campo select,#tema){border-radius:23px}
 

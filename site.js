@@ -21,11 +21,13 @@ function faixa(audio) {
   const curto = audio.length > 10 ? `${audio.slice(0, 8).trim()}…` : audio;
   return el('span', { class: `faixa ${CORES_AUDIO[audio] || ''}`, role: 'img', 'aria-label': `Áudio: ${audio}` }, el('b', {}, curto));
 }
-// Posição da fita entre as do mesmo filme, na ordem da grade. Vazio quando só existe uma.
-const ORDINAIS = ['Primeiro', 'Segundo', 'Terceiro', 'Quarto', 'Quinto', 'Sexto', 'Sétimo', 'Oitavo', 'Nono', 'Décimo'];
+// Só são exemplares repetidos as fitas da mesma edição: mesmo filme, título, mídia, distribuidora e áudio.
+const edicao = i => JSON.stringify([i.titulo, i.midia, i.importada, [...i.distribuidoras].sort(), i.audio]).toLowerCase();
+const repetidas = item => outrasCopias(itens, item).filter(c => edicao(c) === edicao(item));
+// Posição da fita entre as repetidas, na ordem da grade. Vazio quando só existe uma.
 function ordinal(item) {
-  const copias = outrasCopias(itens, item), n = copias.filter(c => itens.indexOf(c) < itens.indexOf(item)).length;
-  return copias.length ? ORDINAIS[n] || `${n + 1}º` : '';
+  const iguais = repetidas(item);
+  return iguais.length ? `${iguais.filter(c => itens.indexOf(c) < itens.indexOf(item)).length + 1}º` : '';
 }
 const bolinha = ano => el('span', { class: 'bolinha', role: 'img', 'aria-label': `Ano: ${ano}`, title: String(ano) }, `’${String(ano).slice(-2)}`);
 
@@ -62,9 +64,9 @@ function preencher(item) {
       lista('O filme', [['Direção', f.direcao], ['Roteiro', f.roteiro], ['Elenco', f.elenco], ['Gênero', f.generos],
         ['Duração', f.minutos && `${f.minutos} min`], ['País', f.paises], ['Classificação', classificacao]]),
       lista('A cópia', [['Mídia', item.midia + (item.importada ? ' importada' : '')], ['Distribuidora', item.distribuidoras], ['Áudio', item.audio],
-        ['Exemplar', copias.length ? `${ordinal(item)}, de ${copias.length + 1}` : String(item.exemplar)], ['Conservação', item.conservacao], ['Local', item.local], ['Observações', item.observacoes]]),
+        ['Exemplar', ordinal(item) ? `${ordinal(item)} de ${repetidas(item).length + 1}` : String(item.exemplar)], ['Conservação', item.conservacao], ['Local', item.local], ['Observações', item.observacoes]]),
       copias.length > 0 && el('section', { class: 'copias' }, el('h3', {}, 'Outras cópias'), el('div', {}, copias.map(c =>
-        el('a', { href: `#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), `${ordinal(c)} exemplar`, c.audio && el('br'), c.audio)))),
+        el('a', { href: `#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio, c.audio && ordinal(c) && el('br'), ordinal(c) && `${ordinal(c)} exemplar`)))),
       el('nav', { class: 'links', 'aria-label': 'Este filme em outros sites' },
         fora('IMDb', l.imdb), fora('Filmow', l.filmow), fora('TMDB', l.tmdb), trailer && fora('Ver trailer', trailer))));
 }
