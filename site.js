@@ -15,7 +15,7 @@ function criarCard(item) {
     el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia)),
     el('h2', {}, item.titulo),
     item.original && el('p', { class: 'original' }, item.original),
-    el('p', { class: 'ano', style: item.ano ? null : 'font-size:.85rem;text-align:center' }, item.ano ? String(item.ano) : 'Sem ano')));
+    item.ano && el('p', { class: 'ano' }, String(item.ano))));
 }
 
 function lista(titulo, linhas) {
@@ -35,7 +35,7 @@ function preencher(item) {
     el('button', { class: 'fechar', type: 'button', onclick: fechar }, 'Fechar'), grande,
     el('div', { class: 'dados' },
       el('header', {}, el('h2', { tabindex: '-1' }, item.titulo), item.original && el('p', { class: 'original' }, item.original),
-        el('p', { class: 'ano' }, item.ano ? String(item.ano) : 'Sem ano')),
+        item.ano && el('p', { class: 'ano' }, String(item.ano))),
       f.sinopse && el('p', { class: 'sinopse' }, f.sinopse),
       lista('O filme', [['Direção', f.direcao], ['Roteiro', f.roteiro], ['Elenco', f.elenco], ['Gênero', f.generos],
         ['Duração', f.minutos && `${f.minutos} min`], ['País', f.paises], ['Classificação', classificacao]]),
