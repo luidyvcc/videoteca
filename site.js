@@ -208,6 +208,11 @@ function ligarGaveta() {
   $('#zerar').addEventListener('click', () => { limparFiltros(); filtrou(); });
 }
 
+// O filme aberto para logo abaixo do cabeçalho fixo, que tem uma altura em cada tema.
+const topo = $('.topo'), medir = () => document.documentElement.style.setProperty('--topo-h', `${topo.offsetHeight}px`);
+medir();
+new ResizeObserver(medir).observe(topo);
+
 try {
   const resposta = await fetch('colecao.json', { cache: 'no-cache' });
   if (!resposta.ok) throw new Error(resposta.status);
