@@ -1,6 +1,9 @@
 import { $, el } from './dom.js';
 import { decada, filtrar, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js';
 
+// Nos filmes brasileiros, o título original é o próprio título.
+const tituloOriginal = item => item.original || (item.filme?.paises?.includes('Brasil') ? item.titulo : '');
+
 const grade = $('#grade'), painel = el('section', { class: 'aberto', 'aria-label': 'Detalhes do filme', hidden: true });
 const filtros = { busca: $('#busca'), ano: $('#ano'), midia: $('#midia') };
 const cards = new Map();
@@ -14,7 +17,7 @@ function criarCard(item) {
   return el('article', { class: 'card' }, el('a', { href: `#${item.id}`, 'data-id': item.id },
     el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia)),
     el('h2', {}, item.titulo),
-    item.original && el('p', { class: 'original' }, item.original),
+    tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item)),
     item.ano && el('p', { class: 'ano' }, String(item.ano))));
 }
 
@@ -34,7 +37,7 @@ function preencher(item) {
   painel.replaceChildren(
     el('button', { class: 'fechar', type: 'button', onclick: fechar }, 'Fechar'), grande,
     el('div', { class: 'dados' },
-      el('header', {}, el('h2', { tabindex: '-1' }, item.titulo), item.original && el('p', { class: 'original' }, item.original),
+      el('header', {}, el('h2', { tabindex: '-1' }, item.titulo), tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item)),
         item.ano && el('p', { class: 'ano' }, String(item.ano))),
       f.sinopse && el('p', { class: 'sinopse' }, f.sinopse),
       lista('O filme', [['Direção', f.direcao], ['Roteiro', f.roteiro], ['Elenco', f.elenco], ['Gênero', f.generos],
