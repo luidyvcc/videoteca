@@ -24,7 +24,8 @@ export const ordenar = itens => {
   return [...itens].sort((a, b) => c.compare(a.titulo, b.titulo) || (a.ano || 0) - (b.ano || 0) || a.exemplar - b.exemplar);
 };
 
-const chave = i => i.tmdb ? `${i.tmdb.tipo}${i.tmdb.id}` : `${normalizar(i.original || i.titulo)} ${i.ano}`;
+// Fitas de uma série têm episódios diferentes: só são cópias quando o título também é igual.
+const chave = i => i.tmdb ? `${i.tmdb.tipo}${i.tmdb.id}${i.tmdb.tipo === 'tv' ? normalizar(i.titulo) : ''}` : `${normalizar(i.original || i.titulo)} ${i.ano}`;
 export const outrasCopias = (itens, item) => itens.filter(i => i.id !== item.id && chave(i) === chave(item));
 
 export const seguro = url => /^https:\/\//.test(url || '') ? url : '';
