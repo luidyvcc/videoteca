@@ -56,13 +56,13 @@
 [data-tema=cinema] :is(.links a,.fechar,.campo input,.campo select,.acoes button,#tema,#abrir-filtro){border-radius:2px}
 
 /* Terror: cartaz de filme B, com sangue escorrendo do topo */
-[data-tema=terror]{--fundo:12px;--pingo:44px;--imp:#6B4585;--imp-txt:#fff;--bg:#0C0A0A;--txt:#EDE3DA;--suave:#B3A29A;--topo:#0C0A0A;--topo-txt:#EDE3DA;--faixa:#8E1B17;--campo:#1B1615;--campo-txt:#EDE3DA;--campo-borda:#94655F;--moldura:#5A2320;--moldura-hover:#B3332B;--cart:#1D1716;--raio:4px;--ano:#8E1B17;--ano-txt:#fff;--painel:#1A1413;--painel-txt:#EDE3DA;--painel-tit:#E0675B;--linha:#ffffff1f;--bt:#8E1B17;--bt-txt:#fff;--bt-h:#EDE3DA;--bt-h-txt:#2A0B09;--fechar:#EDE3DA;--fechar-txt:#2A0B09;--rodape:#060505;--rodape-txt:#B3A29A;--foco:#EDE3DA;--foco-topo:#EDE3DA;--titulo:Creepster,Impact,sans-serif;--leg:#C9A44A;--leg-txt:#17110A;--dub:#3B6288;--dub-txt:#fff;--nac:#3F6B45;--nac-txt:#fff;color-scheme:dark}
-[data-tema=terror] .topo{border:0;padding-bottom:26px;box-shadow:inset 0 -12px #8E1B17}
-[data-tema=terror] .topo::after{content:"";position:absolute;z-index:-1;left:0;right:0;top:calc(100% - 1px);height:52px;background:url(sangue.svg) 0 0/260px 54px repeat-x;pointer-events:none}
+[data-tema=terror]{--fundo:12px;--pingo:44px;--imp:#6B4585;--imp-txt:#fff;--bg:#0C0A0A;--txt:#EDE3DA;--suave:#B3A29A;--topo:#0C0A0A;--topo-txt:#EDE3DA;--faixa:#D8473B;--campo:#1B1615;--campo-txt:#EDE3DA;--campo-borda:#94655F;--moldura:#D8473B;--moldura-hover:#D8473B;--cart:#1D1716;--raio:4px;--ano:#D8473B;--ano-txt:#fff;--painel:#1A1413;--painel-txt:#EDE3DA;--painel-tit:#D8473B;--linha:#ffffff1f;--bt:#D8473B;--bt-txt:#fff;--bt-h:#EDE3DA;--bt-h-txt:#2A0B09;--fechar:#EDE3DA;--fechar-txt:#2A0B09;--rodape:#060505;--rodape-txt:#B3A29A;--foco:#EDE3DA;--foco-topo:#EDE3DA;--titulo:Creepster,Impact,sans-serif;--leg:#C9A44A;--leg-txt:#17110A;--dub:#3B6288;--dub-txt:#fff;--nac:#3F6B45;--nac-txt:#fff;color-scheme:dark}
+[data-tema=terror] .topo{border:0;padding-bottom:26px;box-shadow:inset 0 -12px #D8473B}
+[data-tema=terror] .topo::after{content:"";position:absolute;z-index:-1;left:0;right:0;top:calc(100% - 1px);height:52px;background:url(sangue.svg?v=2) 0 0/260px 54px repeat-x;pointer-events:none}
 [data-tema=terror] main{padding-top:64px}
 [data-tema=terror] .bolinha{font:600 .8rem/1 var(--corpo)}
 [data-tema=terror] h1{color:#D8473B;letter-spacing:.03em}[data-tema=terror] :is(.card h2,.dados h2,.dados h3){letter-spacing:.035em}[data-tema=terror] .card h2{font-size:1.34rem}
-[data-tema=terror] .aberto{box-shadow:0 0 0 2px #8E1B17,0 0 50px #8e1b1766;border-radius:4px}
+[data-tema=terror] .aberto{box-shadow:0 0 0 2px #D8473B,0 0 50px #d8473b66;border-radius:4px}
 
 /* Cemitério: noite de névoa, lápides no topo e cartões de pedra */
 [data-tema=cemiterio]{--fundo:36px;--imp:#6B4585;--imp-txt:#fff;--bg:#0C0F0D;--txt:#DDE3DA;--suave:#A3B0A2;--topo:#3C4A44;--topo-txt:#F0F4EC;--faixa:#0C0F0D;--campo:#141A17;--campo-txt:#DDE3DA;--campo-borda:#8FA08F;--moldura:#5D6660;--moldura-hover:#A9BE9B;--cart:#4A524D;--raio:26px;--ano:#A9BE9B;--ano-txt:#141A17;--painel:#2A302C;--painel-txt:#DDE3DA;--painel-tit:#C6D6B8;--linha:#ffffff22;--bt:#A9BE9B;--bt-txt:#141A17;--bt-h:#F0F4EC;--bt-h-txt:#141A17;--fechar:#5D6660;--fechar-txt:#fff;--rodape:#070908;--rodape-txt:#A3B0A2;--foco:#F0F4EC;--foco-topo:#F0F4EC;--titulo:'Jolly Lodger',Impact,sans-serif;--canto:24px;--leg:#C9A44A;--leg-txt:#17110A;--dub:#3B6288;--dub-txt:#fff;--nac:#3F6B45;--nac-txt:#fff;color-scheme:dark}
