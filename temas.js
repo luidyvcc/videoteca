@@ -32,7 +32,7 @@ function usar(tema) {
   // O tema Locadora é o visual padrão e não precisa de marca.
   if (tema === TEMAS[0]) delete document.documentElement.dataset.tema;
   else document.documentElement.dataset.tema = tema.id;
-  botao.replaceChildren(desenho(tema), el('b', {}, tema.nome));
+  botao.replaceChildren(desenho(tema));
   botao.setAttribute('aria-label', `Tema: ${tema.nome}`);
   $('meta[name=theme-color]').content = tema.barra;
   [...menu.children].forEach((b, n) => b.setAttribute('aria-checked', String(TEMAS[n] === tema)));
@@ -68,4 +68,4 @@ menu.addEventListener('keydown', e => {
 });
 
 usar(TEMAS.find(t => t.id === document.documentElement.dataset.tema) || TEMAS[0]);
-$('.tema').append(el('span', { 'aria-hidden': 'true' }, 'Tema'), botao, menu);
+$('.tema').append(botao, menu);

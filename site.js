@@ -1,13 +1,19 @@
 import { $, el } from './dom.js';
-import { decada, filtrar, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js';
+// O número muda junto com filtro.js: sem ele, o navegador poderia misturar a versão guardada com a nova.
+import { audioDe, decada, filtrar, generosDe, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js?v=2';
 import { abrirVisor } from './visor.js';
 
 // Um filme identificado sem título original cadastrado tem o mesmo título nos dois.
 const tituloOriginal = item => item.original || (item.filme ? item.titulo : '');
 
 const grade = $('#grade'), painel = el('section', { class: 'aberto', 'aria-label': 'Detalhes do filme', hidden: true });
-const filtros = { busca: $('#busca'), ano: $('#ano'), midia: $('#midia') };
+const gaveta = $('#filtro'), botaoFiltro = $('#abrir-filtro');
+const filtros = { busca: $('#busca'), genero: $('#genero'), ano: $('#ano'), audio: {
+  get value() { return $('[name=audio]:checked', gaveta)?.value || ''; },
+  set value(v) { gaveta.querySelectorAll('[name=audio]').forEach(r => { r.checked = r.value === v; }); }
+} };
 const cards = new Map();
+const NOME = 'Videoteca Luidy';
 let itens = [], variasMidias = false, atual = null;
 
 const foto = (item, tamanho, extra = {}) => el('img', {
@@ -35,7 +41,7 @@ function criarCard(item) {
   const ordem = ordinal(item);
   return el('article', { class: 'card' }, el('a', { href: `#${item.id}`, 'data-id': item.id },
     el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia),
-      ordem && el('span', { class: 'exemplar' }, `${ordem} exemplar`), (item.importada || item.audio) && faixa(item.importada ? 'Importado' : item.audio), item.ano && bolinha(item.ano)),
+      ordem && el('span', { class: 'exemplar' }, `${ordem} exemplar`), audioDe(item) && faixa(audioDe(item)), item.ano && bolinha(item.ano)),
     el('h2', {}, item.titulo),
     tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item))));
 }
@@ -113,7 +119,7 @@ function mostrar(id) {
       if (!card.hidden && document.activeElement?.tagName !== 'INPUT') $('a', card).focus({ preventScroll: true });
     }, () => imagemDo(anterior));
   }
-  document.title = item ? `${item.titulo} | Videoteca` : 'Videoteca';
+  document.title = item ? `${item.titulo} | ${NOME}` : NOME;
 }
 
 const daPagina = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
@@ -131,24 +137,39 @@ function fechar() {
   else { history.replaceState(null, '', semId()); mostrar(null); }
 }
 
-const valores = () => ({ busca: filtros.busca.value, ano: filtros.ano.value, midia: filtros.midia.value });
+const valores = () => Object.fromEntries(Object.entries(filtros).map(([nome, f]) => [nome, f.value.trim()]));
+const nomeDoFiltro = { busca: v => `“${v}”`, genero: v => v, ano: v => v === 'sem' ? 'Sem ano' : v[0] === 'd' ? nomeDecada(Number(v.slice(1))) : v, audio: v => v };
+// Cada filtro ligado vira um botão ao lado da contagem; tocar nele desliga o filtro.
+function mostrarUsados() {
+  const v = valores(), usados = Object.keys(v).filter(k => v[k]);
+  $('#usados').replaceChildren(...usados.map(k => el('button', { type: 'button', 'aria-label': `Remover filtro ${nomeDoFiltro[k](v[k])}`,
+    onclick: () => { filtros[k].value = ''; filtrou(); botaoFiltro.focus(); } }, nomeDoFiltro[k](v[k]))));
+  $('#zerar').disabled = !usados.length;
+  botaoFiltro.dataset.n = usados.length || '';
+  botaoFiltro.setAttribute('aria-label', usados.length ? `Filtrar, ${usados.length} em uso` : 'Filtrar');
+}
 function aplicar() {
   const visiveis = filtrar(itens, valores()), ids = new Set(visiveis.map(i => i.id));
   cards.forEach((card, id) => { card.hidden = !ids.has(id) || id === atual; });
   const tipos = new Set(visiveis.map(i => i.midia)), n = visiveis.length;
   const nome = tipos.size !== 1 ? ['item', 'itens'] : tipos.has('VHS') ? ['fita', 'fitas'] : tipos.has('DVD') ? ['DVD', 'DVDs'] : ['item', 'itens'];
-  $('#contagem').textContent = `${n} ${nome[n === 1 ? 0 : 1]}`;
+  const total = `${n} ${nome[n === 1 ? 0 : 1]}`;
+  $('#contagem').textContent = total;
+  $('#ver').textContent = n ? `Ver ${total}` : 'Nenhum resultado';
   $('#vazio').hidden = n > 0;
+  mostrarUsados();
 }
 function limparFiltros() { Object.values(filtros).forEach(f => { f.value = ''; }); aplicar(); }
 function filtrou() {
   if (atual) {
     const anterior = atual;
-    atual = null; painel.hidden = true; document.title = 'Videoteca';
+    atual = null; painel.hidden = true; document.title = NOME;
     cards.get(anterior).hidden = false;
     history.replaceState(null, '', semId());
   }
   aplicar();
+  // Quem filtra lá embaixo volta ao começo dos resultados.
+  scrollTo(0, 0);
 }
 
 function montarFiltros() {
@@ -163,7 +184,28 @@ function montarFiltros() {
     [...porAno.keys()].filter(a => a >= d && a < d + 10).sort((a, b) => b - a).map(a => opcao(String(a), `${a} (${porAno.get(a)})`)))));
   const semAno = itens.filter(i => !i.ano).length;
   if (semAno) filtros.ano.append(opcao('sem', `Sem ano (${semAno})`));
-  [...new Set(itens.map(i => i.midia))].sort().forEach(m => filtros.midia.append(opcao(m, m)));
+  const contar = lista => itens.flatMap(lista).reduce((m, x) => m.set(x, (m.get(x) || 0) + 1), new Map());
+  [...contar(generosDe)].sort((a, b) => a[0].localeCompare(b[0], 'pt-BR')).forEach(([g, n]) => filtros.genero.append(opcao(g, `${g} (${n})`)));
+  const audios = contar(i => audioDe(i) || []);
+  $('#audios').append(...['', ...Object.keys(CORES_AUDIO).filter(a => audios.has(a))].map(a => el('label', {},
+    el('input', { type: 'radio', name: 'audio', value: a, checked: !a }), el('span', {}, a || 'Todos', a && el('small', {}, String(audios.get(a)))))));
+}
+
+function ligarGaveta() {
+  botaoFiltro.addEventListener('click', () => {
+    gaveta.showModal();
+    botaoFiltro.setAttribute('aria-expanded', 'true');
+    // No celular, o teclado só aparece quando a pessoa toca na busca.
+    (matchMedia('(pointer:fine)').matches ? filtros.busca : gaveta).focus({ preventScroll: true });
+  });
+  gaveta.addEventListener('close', () => { botaoFiltro.setAttribute('aria-expanded', 'false'); botaoFiltro.focus({ preventScroll: true }); });
+  gaveta.addEventListener('input', filtrou);
+  gaveta.addEventListener('click', e => { if (e.target === gaveta) gaveta.close(); });
+  // Esc fecha só a gaveta, e não o filme aberto atrás dela.
+  gaveta.addEventListener('keydown', e => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); gaveta.close(); } });
+  $('form', gaveta).addEventListener('submit', e => { e.preventDefault(); gaveta.close(); });
+  $('#fechar-filtro').addEventListener('click', () => gaveta.close());
+  $('#zerar').addEventListener('click', () => { limparFiltros(); filtrou(); });
 }
 
 try {
@@ -176,9 +218,8 @@ try {
   grade.append(...cards.values(), painel);
   aplicar();
   history.scrollRestoration = 'manual';
-  Object.values(filtros).forEach(f => f.addEventListener('input', filtrou));
-  $('.filtros').addEventListener('submit', e => { e.preventDefault(); document.activeElement?.blur(); });
-  $('#limpar').addEventListener('click', () => { limparFiltros(); filtros.busca.focus(); });
+  ligarGaveta();
+  $('#limpar').addEventListener('click', () => { limparFiltros(); botaoFiltro.focus(); });
   grade.addEventListener('click', e => {
     const a = e.target.closest('a[data-id]');
     if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;

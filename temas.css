@@ -18,7 +18,7 @@
 /* Vintage: sala dos anos 70, papel de parede e televisão de tubo */
 [data-tema=vintage]{--imp:#7A3566;--bg:#DDA94F;--txt:#331709;--suave:#5A2B10;--topo:#3B1C0E;--topo-txt:#FFD98C;--campo:#FBE7BB;--campo-txt:#3B1C0E;--campo-borda:#C9671F;--moldura:#5B2C14;--moldura-hover:#B93A12;--ano:#1E655F;--ano-txt:#FFF1CF;--painel:#FBE3AF;--painel-txt:#3B1C0E;--painel-tit:#A83410;--linha:#3b1c0e33;--bt:#1E655F;--bt-txt:#FFF6E0;--bt-h:#A83410;--bt-h-txt:#FFF6E0;--fechar:#3B1C0E;--fechar-txt:#FFD98C;--rodape:#3B1C0E;--rodape-txt:#F0CB8A;--foco:#3B1C0E;--foco-topo:#D9531E;--leg:#F0B52E;--leg-txt:#331709;--dub:#2B5C8A;--nac:#4E6B1F;--borda:7px;--canto:24px;--titulo:Shrikhand,Georgia,serif;--corpo:Karla,system-ui,sans-serif}
 [data-tema=vintage] body{background:radial-gradient(circle at 50% 50%,#0000 0 17px,#cf9438 17px 25px,#0000 25px 33px,#d29a40 33px 39px,#0000 39px) 0 0/84px 84px,var(--bg)}
-[data-tema=vintage] .topo{border:0;padding-bottom:46px}
+[data-tema=vintage] .topo{border:0;padding-bottom:39px}[data-tema=vintage] h1{font-size:clamp(1.3rem,6.8vw,2.4rem)}
 [data-tema=vintage] .topo::after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:27px;background:linear-gradient(#C4421A 0 9px,#F0A32B 9px 18px,#2A8279 18px)}
 [data-tema=vintage] #contagem{display:inline-block;background:var(--painel);padding:4px 14px;border-radius:20px}
 [data-tema=vintage] .card,[data-tema=vintage] .card:hover{background:var(--painel);border-radius:22px;padding:10px 10px 16px;box-shadow:0 3px 0 #a86a1e}
@@ -27,13 +27,13 @@
 [data-tema=vintage] .card h2{font-size:1.16rem;line-height:1.2;padding:0 6px}[data-tema=vintage] .card .original{padding:0 6px}
 [data-tema=vintage] .bolinha{right:-6px;bottom:-6px}[data-tema=vintage] .exemplar{left:7px;bottom:5px}
 [data-tema=vintage] .aberto{border-radius:28px;box-shadow:0 0 0 5px #C4421A,0 0 0 10px #F0A32B,0 0 0 15px #2A8279;margin:15px}
-[data-tema=vintage] :is(.links a,.fechar,.campo input,.campo select,#tema){border-radius:23px}
+[data-tema=vintage] :is(.links a,.fechar,.campo input,.campo select,.acoes button,#tema,#abrir-filtro){border-radius:23px}
 
 /* Neon: capa de ficção dos anos 80 */
 [data-tema=neon]{--imp:#FF7AD9;--imp-txt:#1B0636;--cart:#2E1160;--bg:#170730;--txt:#F7EEFF;--suave:#8BE9EC;--topo:#210A45;--topo-txt:#fff;--campo:#170730;--campo-txt:#F7EEFF;--campo-borda:#29D9DE;--moldura:#29D9DE;--moldura-hover:#FF4FA0;--ano:#170730;--ano-txt:#FF7DB9;--painel:#260D4E;--painel-txt:#F1E6FF;--painel-tit:#7FF3F5;--linha:#29d9de59;--bt:#FF4FA0;--bt-txt:#1B0636;--bt-h:#7FF3F5;--bt-h-txt:#1B0636;--fechar:#7FF3F5;--fechar-txt:#1B0636;--rodape:#100422;--rodape-txt:#C9B3E6;--foco-topo:#FFD166;--leg:#FFE94A;--leg-txt:#1B0636;--dub:#5AA2FF;--dub-txt:#1B0636;--nac:#3BF08A;--nac-txt:#1B0636;--titulo:Righteous,system-ui,sans-serif;--logo:Monoton,Righteous,sans-serif;--corpo:Hind,system-ui,sans-serif;color-scheme:dark}
 [data-tema=neon] body{background:linear-gradient(#170730,#3C0C55 70%,#5E1259) fixed}
 [data-tema=neon] .topo{border:0;background:linear-gradient(90deg,#29d9de1c 1px,#0000 1px) 0 0/44px 100%,linear-gradient(#29d9de1c 1px,#0000 1px) 0 0/100% 22px,linear-gradient(#170730,#4A0F68);box-shadow:0 2px 0 #FF4FA0,0 4px 26px #ff4fa099}
-[data-tema=neon] h1{font-size:clamp(2.3rem,4.4vw,3.7rem);line-height:1.1;color:#FFE3F1;text-shadow:0 0 8px #ff4fa0,0 0 24px #ff4fa0}
+[data-tema=neon] h1{font-size:clamp(1.15rem,6vw,2.2rem);line-height:1.15;color:#FFE3F1;text-shadow:0 0 8px #ff4fa0,0 0 24px #ff4fa0}
 [data-tema=neon] .grande{border-width:2px;border-radius:12px;box-shadow:0 0 16px #29d9de59}[data-tema=neon] .grande img{border-radius:10px}
 [data-tema=neon] .card:hover{box-shadow:0 0 0 2px #FF4FA0,0 0 24px #ff4fa0b3}
 [data-tema=neon] .card h2{font-size:1.14rem;line-height:1.2}
@@ -43,20 +43,21 @@
 [data-tema=neon] :is(.links a,.fechar){border-radius:22px}
 
 /* Cinema: cortina de veludo, marquise e bilhete */
-[data-tema=cinema]{--imp:#6F3A8C;--cart:#1D080B;--raio:3px;--bg:#5A0D18;--txt:#FFF3DC;--suave:#F2C9A8;--topo:#FFF4D9;--topo-txt:#1B0A0C;--campo:#fff;--campo-txt:#1B0A0C;--campo-borda:#1B0A0C;--moldura:#D9A441;--moldura-hover:#FFF4D9;--ano:#F0C463;--ano-txt:#2A0A0E;--painel:#1D080B;--painel-txt:#F8EAD0;--painel-tit:#F0C463;--linha:#f0c46340;--bt:#F0C463;--bt-txt:#2A0A0E;--bt-h:#FFF4D9;--bt-h-txt:#2A0A0E;--fechar:#A3182B;--fechar-txt:#fff;--rodape:#1D080B;--rodape-txt:#E5C9A5;--foco-topo:#C3203A;--leg:#F0C463;--leg-txt:#2A0A0E;--dub:#2F5FA8;--nac:#1E7043;--titulo:Limelight,Georgia,serif;--corpo:Mulish,system-ui,sans-serif}
+[data-tema=cinema]{--alto:30px;--imp:#6F3A8C;--cart:#1D080B;--raio:3px;--bg:#5A0D18;--txt:#FFF3DC;--suave:#F2C9A8;--topo:#FFF4D9;--topo-txt:#1B0A0C;--campo:#fff;--campo-txt:#1B0A0C;--campo-borda:#1B0A0C;--moldura:#D9A441;--moldura-hover:#FFF4D9;--ano:#F0C463;--ano-txt:#2A0A0E;--painel:#1D080B;--painel-txt:#F8EAD0;--painel-tit:#F0C463;--linha:#f0c46340;--bt:#F0C463;--bt-txt:#2A0A0E;--bt-h:#FFF4D9;--bt-h-txt:#2A0A0E;--fechar:#A3182B;--fechar-txt:#fff;--rodape:#1D080B;--rodape-txt:#E5C9A5;--foco-topo:#C3203A;--leg:#F0C463;--leg-txt:#2A0A0E;--dub:#2F5FA8;--nac:#1E7043;--titulo:Limelight,Georgia,serif;--corpo:Mulish,system-ui,sans-serif}
 [data-tema=cinema] body{background:repeating-linear-gradient(90deg,#4A0912 0,#6B1220 26px,#7A1626 38px,#5A0D18 58px,#4A0912 76px)}
-[data-tema=cinema] .topo{border:0;padding-block:40px 42px;box-shadow:0 10px 30px #0009}
+[data-tema=cinema] h1{font-size:clamp(1.3rem,6.8vw,2.4rem)}
+[data-tema=cinema] .topo{border:0;padding-block:33px;box-shadow:0 10px 30px #0009}
 [data-tema=cinema] .topo::before,[data-tema=cinema] .topo::after{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:22px;background:radial-gradient(circle,#FFF6CF 0 3px,#FFC93C 4px 5px,#ffc93c55 6px,#0000 9px) 50% 50%/26px 22px,#2A0A0E}
 [data-tema=cinema] .topo::after{inset:auto 0 0}
 [data-tema=cinema] .grande{border-width:4px;border-radius:0;box-shadow:0 0 0 3px #1D080B,0 8px 18px #0007}
 [data-tema=cinema] .card h2{font-size:1.16rem;line-height:1.2;margin-top:16px}
 [data-tema=cinema] .dados .ano{padding:9px 17px 8px;border-radius:0;font-size:1.02rem;-webkit-mask:radial-gradient(circle at 0 50%,#0000 6px,#000 6.5px) 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 6px,#000 6.5px) 100%/51% 100% no-repeat;mask:radial-gradient(circle at 0 50%,#0000 6px,#000 6.5px) 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 6px,#000 6.5px) 100%/51% 100% no-repeat}
 [data-tema=cinema] .aberto{border-radius:0;box-shadow:0 0 0 3px #F0C463,0 0 0 9px #1D080B,0 0 0 11px #F0C463;margin:11px}
-[data-tema=cinema] :is(.links a,.fechar,.campo input,.campo select,#tema){border-radius:2px}
+[data-tema=cinema] :is(.links a,.fechar,.campo input,.campo select,.acoes button,#tema,#abrir-filtro){border-radius:2px}
 
 /* Terror: cartaz de filme B, com sangue escorrendo do topo */
 [data-tema=terror]{--imp:#6B4585;--imp-txt:#fff;--bg:#0C0A0A;--txt:#EDE3DA;--suave:#B3A29A;--topo:#0C0A0A;--topo-txt:#EDE3DA;--faixa:#8E1B17;--campo:#1B1615;--campo-txt:#EDE3DA;--campo-borda:#94655F;--moldura:#5A2320;--moldura-hover:#B3332B;--cart:#1D1716;--raio:4px;--ano:#8E1B17;--ano-txt:#fff;--painel:#1A1413;--painel-txt:#EDE3DA;--painel-tit:#E0675B;--linha:#ffffff1f;--bt:#8E1B17;--bt-txt:#fff;--bt-h:#EDE3DA;--bt-h-txt:#2A0B09;--fechar:#EDE3DA;--fechar-txt:#2A0B09;--rodape:#060505;--rodape-txt:#B3A29A;--foco:#EDE3DA;--foco-topo:#EDE3DA;--titulo:Creepster,Impact,sans-serif;--leg:#C9A44A;--leg-txt:#17110A;--dub:#3B6288;--dub-txt:#fff;--nac:#3F6B45;--nac-txt:#fff;color-scheme:dark}
-[data-tema=terror] .topo{border:0;padding-bottom:24px;box-shadow:inset 0 -12px #8E1B17}
+[data-tema=terror] .topo{border:0;padding-bottom:26px;box-shadow:inset 0 -12px #8E1B17}
 [data-tema=terror] .topo::after{content:"";position:absolute;z-index:-1;left:0;right:0;top:calc(100% - 1px);height:52px;background:url(sangue.svg) 0 0/260px 54px repeat-x;pointer-events:none}
 [data-tema=terror] main{padding-top:64px}
 [data-tema=terror] .bolinha{font:600 .8rem/1 var(--corpo)}
@@ -66,8 +67,8 @@
 /* Cemitério: noite de névoa, lápides no topo e cartões de pedra */
 [data-tema=cemiterio]{--imp:#6B4585;--imp-txt:#fff;--bg:#0C0F0D;--txt:#DDE3DA;--suave:#A3B0A2;--topo:#3C4A44;--topo-txt:#F0F4EC;--faixa:#0C0F0D;--campo:#141A17;--campo-txt:#DDE3DA;--campo-borda:#8FA08F;--moldura:#5D6660;--moldura-hover:#A9BE9B;--cart:#4A524D;--raio:26px;--ano:#A9BE9B;--ano-txt:#141A17;--painel:#2A302C;--painel-txt:#DDE3DA;--painel-tit:#C6D6B8;--linha:#ffffff22;--bt:#A9BE9B;--bt-txt:#141A17;--bt-h:#F0F4EC;--bt-h-txt:#141A17;--fechar:#5D6660;--fechar-txt:#fff;--rodape:#070908;--rodape-txt:#A3B0A2;--foco:#F0F4EC;--foco-topo:#F0F4EC;--titulo:'Jolly Lodger',Impact,sans-serif;--canto:24px;--leg:#C9A44A;--leg-txt:#17110A;--dub:#3B6288;--dub-txt:#fff;--nac:#3F6B45;--nac-txt:#fff;color-scheme:dark}
 [data-tema=cemiterio] body{background:linear-gradient(#0C0F0D,#161C18) fixed}
-[data-tema=cemiterio] .topo{border:0;padding-bottom:84px;background:url(lapides.svg) 0 calc(100% + 4px)/420px 72px repeat-x,radial-gradient(circle at 78% 20%,#d7e0cf38,#0000 34%),linear-gradient(#1C2420,#4A5B52)}
-[data-tema=cemiterio] h1{font-size:clamp(3.200rem,6vw,5rem);letter-spacing:.03em;line-height:.8}[data-tema=cemiterio] .card h2{font-size:1.62rem;line-height:1;letter-spacing:.02em}[data-tema=cemiterio] .card .original{color:#D3DCCF}[data-tema=cemiterio] :is(.dados h3){font-size:1.6rem}[data-tema=cemiterio] .bolinha{font-size:1.15rem}
+[data-tema=cemiterio] .topo{border:0;padding-bottom:58px;background:url(lapides.svg) 0 calc(100% + 3px)/290px 50px repeat-x,radial-gradient(circle at 78% 20%,#d7e0cf38,#0000 34%),linear-gradient(#1C2420,#4A5B52)}
+[data-tema=cemiterio] h1{font-size:clamp(2.2rem,11.6vw,3.3rem);letter-spacing:.03em;line-height:.85}[data-tema=cemiterio] .card h2{font-size:1.62rem;line-height:1;letter-spacing:.02em}[data-tema=cemiterio] .card .original{color:#D3DCCF}[data-tema=cemiterio] :is(.dados h3){font-size:1.6rem}[data-tema=cemiterio] .bolinha{font-size:1.15rem}
 [data-tema=cemiterio] .card{border-radius:26px 26px 4px 4px;background:linear-gradient(#59625c,#3f4742);box-shadow:inset 0 1px #87918a,0 8px 16px #0009}[data-tema=cemiterio] .card:hover{box-shadow:0 0 0 3px #A9BE9B,0 8px 16px #0009}
 [data-tema=cemiterio] .aberto{border-radius:26px 26px 6px 6px;box-shadow:0 0 0 2px #5D6660}
 

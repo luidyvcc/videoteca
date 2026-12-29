@@ -11,11 +11,16 @@ const noAno = (item, ano) => {
   return ano[0] === 'd' ? decada(item) === Number(ano.slice(1)) : item.ano === Number(ano);
 };
 
-export function filtrar(itens, { busca, ano, midia }) {
+// O TMDB dá nomes próprios aos gêneros de séries; aqui eles viram os mesmos dos filmes.
+const DE_SERIE = { 'Sci-Fi & Fantasy': ['Ficção científica', 'Fantasia'], 'Action & Adventure': ['Ação', 'Aventura'] };
+export const generosDe = item => [...new Set((item.filme?.generos || []).flatMap(g => DE_SERIE[g] || [g]))];
+export const audioDe = item => item.importada ? 'Importado' : item.audio;
+
+export function filtrar(itens, { busca = '', genero = '', ano = '', audio = '' }) {
   const palavras = normalizar(busca).split(' ');
   return itens.filter(item => {
     const texto = normalizar(`${item.titulo} ${item.original}`);
-    return (!midia || item.midia === midia) && noAno(item, ano) && palavras.every(p => texto.includes(p));
+    return (!genero || generosDe(item).includes(genero)) && (!audio || audioDe(item) === audio) && noAno(item, ano) && palavras.every(p => texto.includes(p));
   });
 }
 

@@ -3,36 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Videoteca</title>
-<meta name="description" content="Catálogo de uma coleção de filmes em mídia física.">
+<title>Videoteca Luidy</title>
+<meta name="description" content="Acervo pessoal de mídia física">
 <meta name="theme-color" content="#FFCE1F">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <link rel="preload" href="fontes/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="tema-inicial.js?v=3"></script>
-<link rel="stylesheet" href="estilo.css?v=8">
-<link rel="stylesheet" href="temas.css?v=8">
+<link rel="stylesheet" href="estilo.css?v=9">
+<link rel="stylesheet" href="temas.css?v=9">
 </head>
 <body>
 <header class="topo">
-  <h1><a href="./">Videoteca</a></h1>
-  <form class="filtros" role="search">
-    <label class="campo busca"><span>Título nacional ou original</span><input id="busca" type="search" autocomplete="off" placeholder="Buscar filme"></label>
-    <label class="campo"><span>Ano do filme</span><select id="ano"><option value="">Todos os anos</option></select></label>
-    <label class="campo"><span>Tipo de mídia</span><select id="midia"><option value="">Todas</option></select></label>
-  </form>
-  <div class="campo tema"></div>
+  <h1><a href="./">Videoteca Luidy</a></h1>
+  <p class="sobre">Acervo pessoal de mídia física</p>
+  <div class="botoes">
+    <button id="abrir-filtro" type="button" aria-label="Filtrar" aria-haspopup="dialog" aria-expanded="false" data-n=""><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18l-7 8.500V20l-4-2v-4.500z"/></svg></span></button>
+    <div class="tema"></div>
+  </div>
 </header>
+<dialog id="filtro" tabindex="-1" aria-label="Filtrar a coleção"><form role="search">
+  <header><h2>Filtrar</h2><button id="fechar-filtro" type="button" aria-label="Fechar">×</button></header>
+  <label class="campo"><span>Título nacional ou original</span><input id="busca" type="search" autocomplete="off" placeholder="Buscar filme"></label>
+  <label class="campo"><span>Gênero</span><select id="genero"><option value="">Todos os gêneros</option></select></label>
+  <label class="campo"><span>Ano do filme</span><select id="ano"><option value="">Todos os anos</option></select></label>
+  <fieldset><legend>Áudio</legend><div id="audios"></div></fieldset>
+  <div class="acoes"><button id="zerar" type="button" disabled>Limpar</button><button id="ver">Ver fitas</button></div>
+</form></dialog>
 <main>
-  <p id="contagem" role="status">Carregando a coleção…</p>
+  <div class="linha"><p id="contagem" role="status">Carregando a coleção…</p><div id="usados"></div></div>
   <div id="grade"></div>
-  <div id="vazio" hidden><p>Nenhum filme corresponde a essa busca.</p><button id="limpar" type="button">Limpar busca</button></div>
+  <div id="vazio" hidden><p>Nenhum filme corresponde a esses filtros.</p><button id="limpar" type="button">Limpar filtros</button></div>
   <noscript><p>Este catálogo precisa de JavaScript para funcionar.</p></noscript>
 </main>
 <footer>
   <img src="tmdb.svg" alt="TMDB" width="120" height="16">
   <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 </footer>
-<script type="module" src="temas.js?v=3"></script>
-<script type="module" src="site.js?v=7"></script>
+<script type="module" src="temas.js?v=4"></script>
+<script type="module" src="site.js?v=8"></script>
 </body>
 </html>
