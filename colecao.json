@@ -962,7 +962,7 @@
     "Warner"
    ],
    "importada": false,
-   "audio": "Legendado",
+   "audio": "Dublado",
    "exemplar": 1,
    "conservacao": "",
    "local": "",
@@ -1067,7 +1067,7 @@
     "Warner"
    ],
    "importada": false,
-   "audio": "Legendado",
+   "audio": "Dublado",
    "exemplar": 2,
    "conservacao": "",
    "local": "",
@@ -1119,7 +1119,7 @@
     "Warner"
    ],
    "importada": false,
-   "audio": "Legendado",
+   "audio": "Dublado",
    "exemplar": 1,
    "conservacao": "",
    "local": "",
@@ -3104,8 +3104,8 @@
    "distribuidoras": [
     "Island Visual Arts"
    ],
-   "importada": false,
-   "audio": "Legendado",
+   "importada": true,
+   "audio": "Original sem legenda",
    "exemplar": 1,
    "conservacao": "",
    "local": "",
@@ -4669,7 +4669,7 @@
     "Videomagia Estadão"
    ],
    "importada": false,
-   "audio": "Legendado",
+   "audio": "Dublado",
    "exemplar": 1,
    "conservacao": "",
    "local": "",
@@ -5531,14 +5531,14 @@
   },
   {
    "midia": "VHS",
-   "titulo": "Correntes do Inferno",
+   "titulo": "Chained Heat",
    "original": "Chained Heat",
    "ano": 1983,
    "distribuidoras": [
     "Vestron"
    ],
    "importada": true,
-   "audio": "Legendado",
+   "audio": "Original sem legenda",
    "exemplar": 1,
    "conservacao": "",
    "local": "",
@@ -16768,7 +16768,7 @@
     "Troma"
    ],
    "importada": true,
-   "audio": "Legendado",
+   "audio": "Original sem legenda",
    "exemplar": 1,
    "conservacao": "",
    "local": "",

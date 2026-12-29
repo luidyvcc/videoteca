@@ -14,9 +14,9 @@ const foto = (item, tamanho, extra = {}) => el('img', {
   src: `fotos/${item.id}-${tamanho}.webp`, alt: `Foto: ${item.titulo}, ${item.midia}`, width: String(tamanho), height: String(tamanho), ...extra
 });
 
-const CORES_AUDIO = { Legendado: 'legendado', Dublado: 'dublado', Nacional: 'nacional' };
+const CORES_AUDIO = { Legendado: 'legendado', Dublado: 'dublado', Nacional: 'nacional', Importado: 'importado' };
 
-// Faixa no canto da foto. Um áudio fora dos três conhecidos aparece em cinza.
+// Faixa no canto da foto. Um áudio fora dos conhecidos aparece em cinza; a fita importada mostra sempre "Importado".
 function faixa(audio) {
   const curto = audio.length > 10 ? `${audio.slice(0, 8).trim()}…` : audio;
   return el('span', { class: `faixa ${CORES_AUDIO[audio] || ''}`, role: 'img', 'aria-label': `Áudio: ${audio}` }, el('b', {}, curto));
@@ -35,7 +35,7 @@ function criarCard(item) {
   const ordem = ordinal(item);
   return el('article', { class: 'card' }, el('a', { href: `#${item.id}`, 'data-id': item.id },
     el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia),
-      ordem && el('span', { class: 'exemplar' }, `${ordem} exemplar`), item.audio && faixa(item.audio), item.ano && bolinha(item.ano)),
+      ordem && el('span', { class: 'exemplar' }, `${ordem} exemplar`), (item.importada || item.audio) && faixa(item.importada ? 'Importado' : item.audio), item.ano && bolinha(item.ano)),
     el('h2', {}, item.titulo),
     tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item))));
 }
