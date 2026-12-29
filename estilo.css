@@ -6,7 +6,7 @@
 :root{--bg:#2038A6;--txt:#fff;--suave:#C9D3FF;--topo:#FFCE1F;--topo-txt:#172A84;--faixa:#D4202A;--campo:#fff;--campo-txt:#172A84;--campo-borda:#172A84;
 --moldura:#fff;--moldura-hover:#FFCE1F;--foto:#172A84;--ano:#D4202A;--ano-txt:#fff;--selo:#FFCE1F;--selo-txt:#14205F;--painel:#FFCE1F;--painel-txt:#14205F;--painel-tit:#14205F;--linha:#14205f2e;
 --bt:#172A84;--bt-txt:#fff;--bt-h:#D4202A;--bt-h-txt:#fff;--fechar:#fff;--fechar-txt:#14205F;--limpar:#FFCE1F;--limpar-txt:#172A84;--copia-h:#2038A6;--rodape:#172A84;--rodape-txt:#C9D3FF;--foco:#fff;--foco-topo:#D4202A;
---leg:#FFCE1F;--leg-txt:#14205F;--dub:#1565D8;--dub-txt:#fff;--nac:#0B7A3B;--nac-txt:#fff;--cart:#14226E;--raio:10px;--borda:0px;--canto:26.5px;
+--leg:#FFCE1F;--leg-txt:#14205F;--dub:#1565D8;--dub-txt:#fff;--nac:#0B7A3B;--nac-txt:#fff;--cart:#14226E;--raio:10px;--borda:0px;--canto:19px;
 --titulo:'Lilita One',Impact,sans-serif;--corpo:Hind,system-ui,sans-serif;--logo:var(--titulo);--lado:clamp(16px,4vw,56px)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -52,7 +52,7 @@ main{flex:1;padding:20px var(--lado) 48px}
 .card .original{color:var(--suave);font-size:.9rem;line-height:1.3;margin-top:4px;padding:0 13px;overflow-wrap:anywhere}
 /* faixa do áudio: cobre também a moldura, por isso sai a largura da borda */
 .faixa{position:absolute;inset:calc(-1*var(--borda));overflow:hidden;border-radius:inherit;pointer-events:none}
-.faixa b{position:absolute;top:var(--canto);right:var(--canto);width:120px;padding:3px 0 2px;text-align:center;white-space:nowrap;font:600 .68rem/1.1 var(--corpo);background:#4A4A4A;color:#fff;transform:translate(50%,-50%) rotate(45deg);box-shadow:0 1px 4px #0007}
+.faixa b{position:absolute;top:var(--canto);right:var(--canto);width:90px;padding:2px 0 1px;text-align:center;white-space:nowrap;font:600 .53rem/1.1 var(--corpo);background:#4A4A4A;color:#fff;transform:translate(50%,-50%) rotate(45deg);box-shadow:0 1px 4px #0007}
 .legendado b{background:var(--leg);color:var(--leg-txt)}
 .dublado b{background:var(--dub);color:var(--dub-txt)}
 .nacional b{background:var(--nac);color:var(--nac-txt)}
