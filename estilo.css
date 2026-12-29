@@ -21,10 +21,10 @@ img{display:block}
 h1{font:400 clamp(1.5rem,7.8vw,2.6rem)/1 var(--logo);white-space:nowrap}
 h1 a{color:inherit;text-decoration:none}
 .sobre{margin-top:5px;font-weight:500;font-size:clamp(.86rem,1.4vw,1rem);line-height:1.3}
-/* filtro e tema acompanham a rolagem */
-.botoes{position:fixed;z-index:6;top:var(--alto);right:var(--lado);display:flex;gap:10px}
+/* o tema fica no topo; o filtro, no canto, acompanha a rolagem */
+.botoes{position:absolute;top:var(--alto);right:calc(var(--lado) + 58px)}
 #tema,#abrir-filtro{position:relative;width:48px;height:48px;padding:0;display:grid;place-items:center;border:2px solid var(--campo-borda);border-radius:6px;background:var(--campo);color:var(--campo-txt);box-shadow:0 2px 10px #0006}
-#abrir-filtro:not([data-n=""])::after{content:attr(data-n);position:absolute;top:-8px;right:-8px;min-width:22px;height:22px;padding:0 5px;border-radius:11px;background:var(--faixa);color:#fff;box-shadow:0 0 0 2px var(--topo);font:600 .8rem/23px Hind,system-ui,sans-serif}
+#abrir-filtro{position:fixed;z-index:1;top:var(--alto);right:var(--lado)}[data-n=""])::after{content:attr(data-n);position:absolute;top:-8px;right:-8px;min-width:22px;height:22px;padding:0 5px;border-radius:11px;background:var(--faixa);color:#fff;box-shadow:0 0 0 2px var(--topo);font:600 .8rem/23px Hind,system-ui,sans-serif}
 .campo{display:grid;gap:3px;min-width:0;position:relative}
 .campo>span{font-weight:600;font-size:.88rem}
 .campo input,.campo select{width:100%;height:46px;padding:0 12px;border:2px solid color-mix(in srgb,var(--campo-txt) 45%,transparent);border-radius:6px;background:var(--campo);color:var(--campo-txt)}
@@ -34,7 +34,7 @@ h1 a{color:inherit;text-decoration:none}
 .icone{flex:none}
 .icone svg{display:block;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
 .icone .cheio{fill:currentColor;stroke:none}
-#tema-menu{position:absolute;top:calc(100% + 8px);right:0;width:268px;padding:6px;border:2px solid var(--campo-borda);border-radius:10px;background:var(--campo);color:var(--campo-txt);box-shadow:0 14px 34px #0008;display:grid;gap:2px}
+#tema-menu{position:absolute;z-index:2;top:calc(100% + 8px);right:-58px;width:268px;padding:6px;border:2px solid var(--campo-borda);border-radius:10px;background:var(--campo);color:var(--campo-txt);box-shadow:0 14px 34px #0008;display:grid;gap:2px}
 #tema-menu button{display:flex;align-items:center;gap:12px;min-height:48px;padding:4px 10px;border:0;border-radius:6px;background:none;text-align:left;font:600 1rem/1.2 Hind,system-ui,sans-serif}
 #tema-menu button:hover{background:color-mix(in srgb,var(--campo-txt) 13%,transparent)}
 #tema-menu button[aria-checked=true]{background:var(--campo-txt);color:var(--campo)}
