@@ -15,7 +15,9 @@ const TEMAS = [
   { id: 'terror', nome: 'Terror', barra: '#0C0A0A', cores: ["#0C0A0A", "#D8473B", "#EDE3DA"],
     icone: '<path d="M12 2.500c3.500 5 6 8 6 11.500a6 6 0 0 1-12 0c0-3.500 2.500-6.500 6-11.500z"/><path d="M9 14.500a3 3 0 0 0 2.500 2.800"/>' },
   { id: 'cemiterio', nome: 'Cemitério', barra: '#1C2420', cores: ["#0C0F0D", "#5D6660", "#A9BE9B"],
-    icone: '<path d="M6 20V9a6 6 0 0 1 12 0v11M3 20.500h18M12 7.500v7M9.500 10h5"/>' }
+    icone: '<path d="M6 20V9a6 6 0 0 1 12 0v11M3 20.500h18M12 7.500v7M9.500 10h5"/>' },
+  { id: 'america', nome: 'América Vídeo', barra: '#1F55AE', cores: ['#1F55AE', '#D93A2B', '#FFE11A'],
+    icone: '<path d="M12.0 2.5L14.5 9.1L21.5 9.4L16.0 13.8L17.9 20.6L12.0 16.7L6.1 20.6L8.0 13.8L2.5 9.4L9.5 9.1z"/>' }
 ];
 
 const desenho = tema => {
