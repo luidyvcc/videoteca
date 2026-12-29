@@ -11,7 +11,11 @@ const TEMAS = [
   { id: 'neon', nome: 'Neon', barra: '#170730', cores: ['#170730', '#FF4FA0', '#29D9DE'],
     icone: '<path d="M4 15a8.5 8.5 0 1 1 16 0zM5 11.5h14M6.5 8h11"/><path d="M1 18.500h22M5 22h14"/>' },
   { id: 'cinema', nome: 'Cinema', barra: '#2A0A0E', cores: ['#7A1626', '#F0C463', '#FFF4D9'],
-    icone: '<path d="M2 6h20v4a2 2 0 0 0 0 4v4H2v-4a2 2 0 0 0 0-4z"/><path class="cheio" d="m12 7.5 1.300 3 3.200.3-2.400 2.100.7 3.200-2.800-1.700-2.800 1.700.7-3.200-2.400-2.100 3.200-.3z"/>' }
+    icone: '<path d="M2 6h20v4a2 2 0 0 0 0 4v4H2v-4a2 2 0 0 0 0-4z"/><path class="cheio" d="m12 7.5 1.300 3 3.200.3-2.400 2.100.7 3.200-2.800-1.700-2.800 1.700.7-3.200-2.400-2.100 3.200-.3z"/>' },
+  { id: 'terror', nome: 'Terror', barra: '#0C0A0A', cores: ["#0C0A0A", "#8E1B17", "#EDE3DA"],
+    icone: '<path d="M12 2.500c3.500 5 6 8 6 11.500a6 6 0 0 1-12 0c0-3.500 2.500-6.500 6-11.500z"/><path d="M9 14.500a3 3 0 0 0 2.500 2.800"/>' },
+  { id: 'cemiterio', nome: 'Cemitério', barra: '#1C2420', cores: ["#0C0F0D", "#5D6660", "#A9BE9B"],
+    icone: '<path d="M6 20V9a6 6 0 0 1 12 0v11M3 20.500h18M12 7.500v7M9.500 10h5"/>' }
 ];
 
 const desenho = tema => {

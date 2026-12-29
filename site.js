@@ -2,8 +2,8 @@ import { $, el } from './dom.js';
 import { decada, filtrar, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js';
 import { abrirVisor } from './visor.js';
 
-// Nos filmes brasileiros, o título original é o próprio título.
-const tituloOriginal = item => item.original || (item.filme?.paises?.includes('Brasil') ? item.titulo : '');
+// Um filme identificado sem título original cadastrado tem o mesmo título nos dois.
+const tituloOriginal = item => item.original || (item.filme ? item.titulo : '');
 
 const grade = $('#grade'), painel = el('section', { class: 'aberto', 'aria-label': 'Detalhes do filme', hidden: true });
 const filtros = { busca: $('#busca'), ano: $('#ano'), midia: $('#midia') };
@@ -21,12 +21,19 @@ function faixa(audio) {
   const curto = audio.length > 10 ? `${audio.slice(0, 8).trim()}…` : audio;
   return el('span', { class: `faixa ${CORES_AUDIO[audio] || ''}`, role: 'img', 'aria-label': `Áudio: ${audio}` }, el('b', {}, curto));
 }
+// Posição da fita entre as do mesmo filme, na ordem da grade. Vazio quando só existe uma.
+const ORDINAIS = ['Primeiro', 'Segundo', 'Terceiro', 'Quarto', 'Quinto', 'Sexto', 'Sétimo', 'Oitavo', 'Nono', 'Décimo'];
+function ordinal(item) {
+  const copias = outrasCopias(itens, item), n = copias.filter(c => itens.indexOf(c) < itens.indexOf(item)).length;
+  return copias.length ? ORDINAIS[n] || `${n + 1}º` : '';
+}
 const bolinha = ano => el('span', { class: 'bolinha', role: 'img', 'aria-label': `Ano: ${ano}`, title: String(ano) }, `’${String(ano).slice(-2)}`);
 
 function criarCard(item) {
+  const ordem = ordinal(item);
   return el('article', { class: 'card' }, el('a', { href: `#${item.id}`, 'data-id': item.id },
     el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia),
-      item.audio && faixa(item.audio), item.ano && bolinha(item.ano)),
+      ordem && el('span', { class: 'exemplar' }, `${ordem} exemplar`), item.audio && faixa(item.audio), item.ano && bolinha(item.ano)),
     el('h2', {}, item.titulo),
     tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item))));
 }
@@ -55,9 +62,9 @@ function preencher(item) {
       lista('O filme', [['Direção', f.direcao], ['Roteiro', f.roteiro], ['Elenco', f.elenco], ['Gênero', f.generos],
         ['Duração', f.minutos && `${f.minutos} min`], ['País', f.paises], ['Classificação', classificacao]]),
       lista('A cópia', [['Mídia', item.midia + (item.importada ? ' importada' : '')], ['Distribuidora', item.distribuidoras], ['Áudio', item.audio],
-        ['Exemplar', String(item.exemplar)], ['Conservação', item.conservacao], ['Local', item.local], ['Observações', item.observacoes]]),
+        ['Exemplar', copias.length ? `${ordinal(item)}, de ${copias.length + 1}` : String(item.exemplar)], ['Conservação', item.conservacao], ['Local', item.local], ['Observações', item.observacoes]]),
       copias.length > 0 && el('section', { class: 'copias' }, el('h3', {}, 'Outras cópias'), el('div', {}, copias.map(c =>
-        el('a', { href: `#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio || `Exemplar ${c.exemplar}`)))),
+        el('a', { href: `#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), `${ordinal(c)} exemplar`, c.audio && el('br'), c.audio)))),
       el('nav', { class: 'links', 'aria-label': 'Este filme em outros sites' },
         fora('IMDb', l.imdb), fora('Filmow', l.filmow), fora('TMDB', l.tmdb), trailer && fora('Ver trailer', trailer))));
 }

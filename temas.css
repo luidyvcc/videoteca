@@ -1,4 +1,6 @@
 /* Temas extras. O tema Locadora está em estilo.css. */
+@font-face{font-family:Creepster;font-weight:400;src:url(fontes/creepster-latin.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Jolly Lodger';font-weight:400;src:url(fontes/jolly-lodger-latin.woff2) format('woff2');font-display:swap}
 @font-face{font-family:Karla;font-weight:400 700;src:url(fontes/karla-latin.woff2) format('woff2');font-display:swap}
 @font-face{font-family:Limelight;font-weight:400;src:url(fontes/limelight-latin.woff2) format('woff2');font-display:swap}
 @font-face{font-family:Monoton;font-weight:400;src:url(fontes/monoton-latin.woff2) format('woff2');font-display:swap}
@@ -23,7 +25,7 @@
 [data-tema=vintage] .card:hover .foto{border-color:var(--moldura-hover)}
 [data-tema=vintage] .foto,[data-tema=vintage] .grande{border-width:7px;border-radius:24px/28px}[data-tema=vintage] .foto img,[data-tema=vintage] .grande img{border-radius:17px/21px;filter:sepia(.22) saturate(1.08)}
 [data-tema=vintage] .card h2{font-size:1.16rem;line-height:1.2;padding:0 6px}[data-tema=vintage] .card .original{padding:0 6px}
-[data-tema=vintage] .bolinha{right:-6px;bottom:-6px}
+[data-tema=vintage] .bolinha{right:-6px;bottom:-6px}@media(max-width:520px){[data-tema=vintage] .exemplar{bottom:27px}}
 [data-tema=vintage] .aberto{border-radius:28px;box-shadow:0 0 0 5px #C4421A,0 0 0 10px #F0A32B,0 0 0 15px #2A8279;margin:15px}
 [data-tema=vintage] :is(.links a,.fechar,.campo input,.campo select,#tema){border-radius:23px}
 
@@ -51,3 +53,23 @@
 [data-tema=cinema] .dados .ano{padding:9px 17px 8px;border-radius:0;font-size:1.02rem;-webkit-mask:radial-gradient(circle at 0 50%,#0000 6px,#000 6.5px) 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 6px,#000 6.5px) 100%/51% 100% no-repeat;mask:radial-gradient(circle at 0 50%,#0000 6px,#000 6.5px) 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,#0000 6px,#000 6.5px) 100%/51% 100% no-repeat}
 [data-tema=cinema] .aberto{border-radius:0;box-shadow:0 0 0 3px #F0C463,0 0 0 9px #1D080B,0 0 0 11px #F0C463;margin:11px}
 [data-tema=cinema] :is(.links a,.fechar,.campo input,.campo select,#tema){border-radius:2px}
+
+/* Terror: cartaz de filme B, com sangue escorrendo do topo */
+[data-tema=terror]{--bg:#0C0A0A;--txt:#EDE3DA;--suave:#B3A29A;--topo:#0C0A0A;--topo-txt:#EDE3DA;--faixa:#8E1B17;--campo:#1B1615;--campo-txt:#EDE3DA;--campo-borda:#94655F;--moldura:#5A2320;--moldura-hover:#B3332B;--cart:#1D1716;--raio:4px;--ano:#8E1B17;--ano-txt:#fff;--painel:#1A1413;--painel-txt:#EDE3DA;--painel-tit:#E0675B;--linha:#ffffff1f;--bt:#8E1B17;--bt-txt:#fff;--bt-h:#EDE3DA;--bt-h-txt:#2A0B09;--fechar:#EDE3DA;--fechar-txt:#2A0B09;--rodape:#060505;--rodape-txt:#B3A29A;--foco:#EDE3DA;--foco-topo:#EDE3DA;--titulo:Creepster,Impact,sans-serif;--leg:#C9A44A;--leg-txt:#17110A;--dub:#3B6288;--dub-txt:#fff;--nac:#3F6B45;--nac-txt:#fff;color-scheme:dark}
+[data-tema=terror] .topo{border:0;padding-bottom:24px;box-shadow:inset 0 -12px #8E1B17}
+[data-tema=terror] .topo::after{content:"";position:absolute;z-index:-1;left:0;right:0;top:calc(100% - 1px);height:52px;background:url(sangue.svg) 0 0/260px 54px repeat-x;pointer-events:none}
+[data-tema=terror] main{padding-top:64px}
+[data-tema=terror] .bolinha{font:600 .8rem/1 var(--corpo)}
+[data-tema=terror] h1{color:#D8473B;letter-spacing:.03em}[data-tema=terror] :is(.card h2,.dados h2,.dados h3){letter-spacing:.035em}[data-tema=terror] .card h2{font-size:1.34rem}
+[data-tema=terror] .aberto{box-shadow:0 0 0 2px #8E1B17,0 0 50px #8e1b1766;border-radius:4px}
+
+/* Cemitério: noite de névoa, lápides no topo e cartões de pedra */
+[data-tema=cemiterio]{--bg:#0C0F0D;--txt:#DDE3DA;--suave:#A3B0A2;--topo:#3C4A44;--topo-txt:#F0F4EC;--faixa:#0C0F0D;--campo:#141A17;--campo-txt:#DDE3DA;--campo-borda:#8FA08F;--moldura:#5D6660;--moldura-hover:#A9BE9B;--cart:#4A524D;--raio:26px;--ano:#A9BE9B;--ano-txt:#141A17;--painel:#2A302C;--painel-txt:#DDE3DA;--painel-tit:#C6D6B8;--linha:#ffffff22;--bt:#A9BE9B;--bt-txt:#141A17;--bt-h:#F0F4EC;--bt-h-txt:#141A17;--fechar:#5D6660;--fechar-txt:#fff;--rodape:#070908;--rodape-txt:#A3B0A2;--foco:#F0F4EC;--foco-topo:#F0F4EC;--titulo:'Jolly Lodger',Impact,sans-serif;--canto:33px;--leg:#C9A44A;--leg-txt:#17110A;--dub:#3B6288;--dub-txt:#fff;--nac:#3F6B45;--nac-txt:#fff;color-scheme:dark}
+[data-tema=cemiterio] body{background:linear-gradient(#0C0F0D,#161C18) fixed}
+[data-tema=cemiterio] .topo{border:0;padding-bottom:84px;background:url(lapides.svg) 0 calc(100% + 3px)/420px 72px repeat-x,radial-gradient(circle at 78% 20%,#d7e0cf38,#0000 34%),linear-gradient(#1C2420,#4A5B52)}
+[data-tema=cemiterio] h1{font-size:clamp(3.200rem,6vw,5rem);letter-spacing:.03em;line-height:.8}[data-tema=cemiterio] .card h2{font-size:1.62rem;line-height:1;letter-spacing:.02em}[data-tema=cemiterio] .card .original{color:#D3DCCF}[data-tema=cemiterio] :is(.dados h3){font-size:1.6rem}[data-tema=cemiterio] .bolinha{font-size:1.15rem}
+[data-tema=cemiterio] .card{border-radius:26px 26px 4px 4px;background:linear-gradient(#59625c,#3f4742);box-shadow:inset 0 1px #87918a,0 8px 16px #0009}[data-tema=cemiterio] .card:hover{box-shadow:0 0 0 3px #A9BE9B,0 8px 16px #0009}
+[data-tema=cemiterio] .aberto{border-radius:26px 26px 6px 6px;box-shadow:0 0 0 2px #5D6660}
+
+/* Com sete temas, a lista rola em telas baixas */
+#tema-menu{max-height:min(620px,72vh);overflow:auto}
