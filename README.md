@@ -1,6 +1,6 @@
 # Videoteca Luidy
 
-Catálogo online do meu acervo pessoal de mídia física: mais de 370 fitas VHS, do cinema mudo aos anos 2000, com muito terror no meio. Cada fita tem foto própria e a ficha do filme.
+Catálogo online do meu acervo pessoal de mídia física: mais de 370 fitas VHS, do cinema mudo aos anos 2000, com muito terror no meio. Cada fita tem foto própria, e quase todas têm a ficha do filme.
 
 ### [Visitar a videoteca →](https://luidyvcc.github.io/videoteca/)
 
