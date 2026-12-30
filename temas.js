@@ -1,6 +1,6 @@
 // Seletor de temas. As cores e letras de cada tema ficam em temas.css.
 import { $, el } from './dom.js';
-import { caminho } from './endereco.js';
+import { caminho } from './endereco.js?v=2';
 
 const TEMAS = [
   { id: 'locadora', nome: 'Locadora', barra: '#FFCE1F', cores: ['#2038A6', '#FFCE1F', '#D4202A'],

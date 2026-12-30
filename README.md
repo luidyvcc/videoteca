@@ -20,7 +20,7 @@ O site tem oito visuais, cada um com seu endereço.
 
 | | |
 |:---:|:---:|
-| [![Tema Locadora](compartilhar.jpg)](https://luidyvcc.github.io/videoteca/)<br>**Locadora** | [![Tema Locadora à noite](compartilhar-noite.jpg)](https://luidyvcc.github.io/videoteca/noite/)<br>**Locadora à noite** |
+| [![Tema Locadora](compartilhar.jpg)](https://luidyvcc.github.io/videoteca/locadora/)<br>**Locadora** | [![Tema Locadora à noite](compartilhar-noite.jpg)](https://luidyvcc.github.io/videoteca/noite/)<br>**Locadora à noite** |
 | [![Tema América Vídeo](compartilhar-america.jpg)](https://luidyvcc.github.io/videoteca/america/)<br>**América Vídeo** | [![Tema Vintage](compartilhar-vintage.jpg)](https://luidyvcc.github.io/videoteca/vintage/)<br>**Vintage** |
 | [![Tema Neon](compartilhar-neon.jpg)](https://luidyvcc.github.io/videoteca/neon/)<br>**Neon** | [![Tema Cinema](compartilhar-cinema.jpg)](https://luidyvcc.github.io/videoteca/cinema/)<br>**Cinema** |
 | [![Tema Terror](compartilhar-terror.jpg)](https://luidyvcc.github.io/videoteca/terror/)<br>**Terror** | [![Tema Cemitério](compartilhar-cemiterio.jpg)](https://luidyvcc.github.io/videoteca/cemiterio/)<br>**Cemitério** |
@@ -33,14 +33,14 @@ Alguns exemplos, no computador e no celular. Cada imagem leva à mesma tela no s
 
 | | |
 |:---:|:---:|
-| [![Página principal no computador, tema Vintage](telas/vintage-web-inicio.webp)](https://luidyvcc.github.io/videoteca/vintage/)<br>Página principal, tema Vintage | [![Fita A Ambulância aberta no computador, tema Locadora](telas/locadora-web-fita.webp)](https://luidyvcc.github.io/videoteca/#a-ambulancia-1990)<br>Fita aberta, tema Locadora |
+| [![Página principal no computador, tema Vintage](telas/vintage-web-inicio.webp)](https://luidyvcc.github.io/videoteca/vintage/)<br>Página principal, tema Vintage | [![Fita A Ambulância aberta no computador, tema Locadora](telas/locadora-web-fita.webp)](https://luidyvcc.github.io/videoteca/locadora/#a-ambulancia-1990)<br>Fita aberta, tema Locadora |
 | [![Página principal no computador, tema Neon](telas/neon-web-inicio.webp)](https://luidyvcc.github.io/videoteca/neon/)<br>Página principal, tema Neon | [![Fita Metrópolis aberta no computador, tema Cinema](telas/cinema-web-fita.webp)](https://luidyvcc.github.io/videoteca/cinema/#metropolis-1927)<br>Fita aberta, tema Cinema |
 
 ### No celular
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| [![Página principal no celular, tema Locadora](telas/locadora-mobile-inicio.webp)](https://luidyvcc.github.io/videoteca/)<br>Locadora | [![Fita Falcão aberta no celular, tema América Vídeo](telas/america-mobile-fita.webp)](https://luidyvcc.github.io/videoteca/america/#falcao-o-campeao-dos-campeoes-1987)<br>América Vídeo | [![Página principal no celular, tema Terror](telas/terror-mobile-inicio.webp)](https://luidyvcc.github.io/videoteca/terror/)<br>Terror | [![Fita A Noite dos Mortos Vivos aberta no celular, tema Cemitério](telas/cemiterio-mobile-fita.webp)](https://luidyvcc.github.io/videoteca/cemiterio/#a-noite-dos-mortos-vivos-1981)<br>Cemitério |
+| [![Página principal no celular, tema Locadora](telas/locadora-mobile-inicio.webp)](https://luidyvcc.github.io/videoteca/locadora/)<br>Locadora | [![Fita Falcão aberta no celular, tema América Vídeo](telas/america-mobile-fita.webp)](https://luidyvcc.github.io/videoteca/america/#falcao-o-campeao-dos-campeoes-1987)<br>América Vídeo | [![Página principal no celular, tema Terror](telas/terror-mobile-inicio.webp)](https://luidyvcc.github.io/videoteca/terror/)<br>Terror | [![Fita A Noite dos Mortos Vivos aberta no celular, tema Cemitério](telas/cemiterio-mobile-fita.webp)](https://luidyvcc.github.io/videoteca/cemiterio/#a-noite-dos-mortos-vivos-1981)<br>Cemitério |
 
 ## Tecnologias
 
@@ -123,7 +123,7 @@ Cada fita é um item de `colecao.json`. Este exemplo está resumido:
 ### Algumas escolhas
 
 - **Temas por variáveis CSS.** Todos usam o mesmo HTML; `temas.css` troca principalmente cores, letras e medidas.
-- **Uma página por tema.** WhatsApp e Facebook leem só o HTML fixo, então cada tema precisa do próprio endereço para mostrar a sua imagem no link.
+- **Uma página por tema.** WhatsApp e Facebook leem só o HTML fixo, então cada tema precisa do próprio endereço para mostrar a sua imagem no link. O endereço sem tema abre o último que a pessoa usou.
 - **Estado no endereço.** Filtros vão na consulta (`?genero=Terror`) e a fita aberta vai depois do `#`.
 - **Transições nativas.** A foto se move da grade até a fita aberta com a View Transitions API. Onde ela não existe, ou para quem prefere menos movimento, a troca é direta.
 - **Acessibilidade.** O site funciona pelo teclado e descreve fotos, filtros e botões para leitores de tela.

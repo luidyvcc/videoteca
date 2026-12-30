@@ -2,7 +2,7 @@ import { $, el } from './dom.js';
 // O número muda junto com filtro.js: sem ele, o navegador poderia misturar a versão guardada com a nova.
 import { audioDe, decada, filtrar, generosDe, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js?v=3';
 import { abrirVisor } from './visor.js';
-import { caminho } from './endereco.js';
+import { caminho } from './endereco.js?v=2';
 
 // Um filme identificado sem título original cadastrado tem o mesmo título nos dois.
 const tituloOriginal = item => item.original || (item.filme ? item.titulo : '');
