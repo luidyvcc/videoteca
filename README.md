@@ -25,20 +25,90 @@ O site tem oito visuais, cada um com seu endereço.
 | [![Tema Neon](compartilhar-neon.jpg)](https://luidyvcc.github.io/videoteca/neon/)<br>**Neon** | [![Tema Cinema](compartilhar-cinema.jpg)](https://luidyvcc.github.io/videoteca/cinema/)<br>**Cinema** |
 | [![Tema Terror](compartilhar-terror.jpg)](https://luidyvcc.github.io/videoteca/terror/)<br>**Terror** | [![Tema Cemitério](compartilhar-cemiterio.jpg)](https://luidyvcc.github.io/videoteca/cemiterio/)<br>**Cemitério** |
 
+## Tecnologias
+
+| Parte | Tecnologia |
+|---|---|
+| Página | HTML, CSS e JavaScript puro, em módulos ES, sem framework nem dependências |
+| Dados | Um arquivo JSON, lido pelo navegador |
+| Fotos | WebP em três tamanhos, geradas com Pillow |
+| Fichas dos filmes | API do TMDB |
+| Programa de cadastro | Python, com servidor HTTP da biblioteca padrão e tela em HTML e JavaScript |
+| Testes | `unittest` no Python e uma página de testes para as regras de filtro |
+| Hospedagem | GitHub Pages, a partir do ramo `main` |
+
+Não há banco de dados, servidor próprio nem etapa de build: os arquivos deste repositório são exatamente os que o navegador recebe.
+
 ## Como funciona
 
-É um site estático em HTML, CSS e JavaScript puro, sem framework nem etapa de build, publicado no GitHub Pages.
+O projeto tem duas partes: o programa de cadastro, que roda só no meu computador e não está neste repositório, e o site, que é o que você vê aqui.
 
-| Arquivo | Conteúdo |
-|---|---|
-| `colecao.json` | Todas as fitas e as fichas dos filmes |
-| `fotos/` | Fotos em WebP, em três tamanhos |
-| `site.js` | A página: grade, filtros e fita aberta |
-| `filtro.js` | Regras de busca, filtro e ordem |
-| `temas.css`, `temas.js` | Cores, letras e seletor dos temas |
-| `neon/`, `terror/` e outras | Uma página por tema, geradas a partir de `index.html` |
+```mermaid
+flowchart LR
+  A[Foto da fita] --> B[Programa de cadastro<br>em Python]
+  T[API do TMDB] --> B
+  B --> C[colecao.json<br>e fotos WebP]
+  C -->|git push| D[Este repositório]
+  D --> E[GitHub Pages]
+```
 
-O cadastro das fitas é feito em um programa próprio, em Python, que roda no meu computador e não faz parte deste repositório. Ele prepara as fotos, busca as fichas no TMDB e publica as mudanças aqui.
+1. **Leitura.** O nome do arquivo da foto segue um padrão, `Título (Título original, 1988) [Distribuidora, Áudio, VHS]`, e dele saem os dados da fita.
+2. **Fotos.** Cada foto é cortada em quadrado, perde os metadados e é salva em 400, 1000 e até 2000 pixels: para a grade, a fita aberta e a tela cheia.
+3. **Fichas.** O programa procura o filme no TMDB e guarda sinopse, direção, elenco, gêneros e trailer. O que fica em dúvida é conferido à mão.
+4. **Publicação.** Os dados internos são retirados, o `colecao.json` público é gravado e tudo é enviado ao GitHub com o Git.
+
+No navegador, `site.js` baixa a coleção uma vez e monta a grade. Busca e filtros rodam ali mesmo, sem novas consultas, e as fotos só carregam quando estão para aparecer na tela.
+
+### Estrutura
+
+```text
+├── index.html          página principal, no tema Locadora
+├── america/, neon/…    uma página por tema, geradas a partir de index.html
+├── colecao.json        todas as fitas e as fichas dos filmes
+├── fotos/              fotos em WebP: <id>-400, <id>-1000 e <id>-2000
+├── fontes/             fontes em WOFF2, servidas pelo próprio site
+├── site.js             grade, filtros, fita aberta e endereço
+├── filtro.js           regras de busca, filtro e ordem, sem acesso à página
+├── visor.js            foto em tela cheia, com zoom
+├── temas.js            seletor de temas
+├── tema-inicial.js     aplica o tema antes de a página aparecer
+├── endereco.js         endereço de cada tema
+├── dom.js              funções curtas para criar elementos
+├── estilo.css          estrutura visual e tema Locadora
+├── temas.css           cores, letras e enfeites dos outros temas
+└── compartilhar*.jpg   imagens que aparecem ao enviar o link
+```
+
+### Formato dos dados
+
+Cada fita é um item de `colecao.json`. Este exemplo está resumido:
+
+```json
+{
+  "id": "a-ambulancia-1990",
+  "midia": "VHS",
+  "titulo": "A Ambulância",
+  "original": "The Ambulance",
+  "ano": 1990,
+  "distribuidoras": ["Abril Vídeo"],
+  "audio": "Legendado",
+  "exemplar": 1,
+  "tmdb": { "tipo": "movie", "id": 79509 },
+  "filme": {
+    "direcao": ["Larry Cohen"],
+    "generos": ["Ação", "Thriller", "Comédia"],
+    "minutos": 96
+  }
+}
+```
+
+### Algumas escolhas
+
+- **Temas por variáveis CSS.** Todos usam o mesmo HTML; `temas.css` troca principalmente cores, letras e medidas.
+- **Uma página por tema.** WhatsApp e Facebook leem só o HTML fixo, então cada tema precisa do próprio endereço para mostrar a sua imagem no link.
+- **Estado no endereço.** Filtros vão na consulta (`?genero=Terror`) e a fita aberta vai depois do `#`.
+- **Transições nativas.** A foto se move da grade até a fita aberta com a View Transitions API. Onde ela não existe, ou para quem prefere menos movimento, a troca é direta.
+- **Acessibilidade.** O site funciona pelo teclado e descreve fotos, filtros e botões para leitores de tela.
 
 ### Rodar no computador
 
