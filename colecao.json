@@ -20676,6 +20676,168 @@
    },
    "serie": null,
    "id": "a-sombra-de-um-disfarce-1993"
+  },
+  {
+   "id": "uma-noite-no-inferno-1991",
+   "midia": "VHS",
+   "titulo": "Uma Noite no Inferno",
+   "original": "Happy Hell Night",
+   "ano": 1991,
+   "distribuidoras": [
+    "AV Hits"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "https://filmow.com/uma-noite-no-inferno-t28838/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 30519
+   },
+   "filme": {
+    "sinopse": "Há 25 anos, Zachary Malius assassinou sete garotos e foi preso. Agora ele está em liberdade e volta para o local para cometer os mesmos crimes.",
+    "direcao": [
+     "Brian Owens"
+    ],
+    "roteiro": [
+     "Ron Petersen",
+     "Brian Owens",
+     "Michael Fitzpatrick"
+    ],
+    "elenco": [
+     "Nick Gregory",
+     "Laura Carney",
+     "Sam Rockwell",
+     "Darren McGavin",
+     "Charles Cragin",
+     "Frank John Hughes",
+     "Ted Clark",
+     "Jorja Fox"
+    ],
+    "generos": [
+     "Terror",
+     "Mistério",
+     "Thriller"
+    ],
+    "minutos": 84,
+    "paises": [
+     "Canadá",
+     "Estados Unidos",
+     "Iugoslávia"
+    ],
+    "classificacao": "",
+    "trailer": "https://www.youtube.com/watch?v=JulOTCmfzAQ",
+    "imdb": "tt0236283"
+   },
+   "serie": null
+  },
+  {
+   "id": "mar-aberto-2003",
+   "midia": "VHS",
+   "titulo": "Mar Aberto",
+   "original": "Open Water",
+   "ano": 2003,
+   "distribuidoras": [
+    "LK-Tel"
+   ],
+   "importada": false,
+   "audio": "Dublado",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "https://filmow.com/mar-aberto-t5337/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 83
+   },
+   "filme": {
+    "sinopse": "Daniel e Susan embarcam para suas férias tropicais com suas certificações de mergulho em mãos. Durante um mergulho em grupo, os dois se separam dos outros para mergulharem um pouco mais profundamente. Uma contagem incorreta das pessoas sugere que todo o grupo voltou e o barco vai embora. Quando o par emerge, eles veem o barco ao longe, mas não acham que tenham sido deixados para trás e com tubarões à espreita, suas chances de sobrevivência se tornam menores.",
+    "direcao": [
+     "Chris Kentis"
+    ],
+    "roteiro": [],
+    "elenco": [
+     "Blanchard Ryan",
+     "Daniel Travis",
+     "Saul Stein",
+     "Michael E. Williamson",
+     "Cristina Zenato",
+     "John Charles"
+    ],
+    "generos": [
+     "Terror",
+     "Thriller",
+     "Aventura"
+    ],
+    "minutos": 79,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "12",
+    "trailer": "https://www.youtube.com/watch?v=Z9q1qJi1nMs",
+    "imdb": "tt0374102"
+   },
+   "serie": null
+  },
+  {
+   "id": "cujo-1983",
+   "midia": "VHS",
+   "titulo": "Cujo",
+   "original": "Cujo",
+   "ano": 1983,
+   "distribuidoras": [
+    "Mundial Filmes"
+   ],
+   "importada": false,
+   "audio": "",
+   "exemplar": 1,
+   "conservacao": "",
+   "local": "",
+   "observacoes": "",
+   "filmow": "https://filmow.com/cujo-t9682/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 10489
+   },
+   "filme": {
+    "sinopse": "Cujo, um doce cachorro São Bernardo, é picado por um morcego-vampiro e fica raivoso. A partir de então, ele espalha o terror em uma pequena cidade dos Estados Unidos e faz reféns uma mulher e seu filho, aprisionados dentro de um carro quebrado, sob um calor escaldante, durante horas intermináveis.",
+    "direcao": [
+     "Lewis Teague"
+    ],
+    "roteiro": [
+     "Don Carlos Dunaway",
+     "Barbara Turner"
+    ],
+    "elenco": [
+     "Dee Wallace",
+     "Danny Pintauro",
+     "Daniel Hugh Kelly",
+     "Christopher Stone",
+     "Ed Lauter",
+     "Kaiulani Lee",
+     "Billy Jayne",
+     "Mills Watson"
+    ],
+    "generos": [
+     "Drama",
+     "Terror"
+    ],
+    "minutos": 93,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "14",
+    "trailer": "https://www.youtube.com/watch?v=5BmCj5jlj8k",
+    "imdb": "tt0085382"
+   },
+   "serie": null
   }
  ]
 }
