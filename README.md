@@ -11,7 +11,7 @@ Catálogo online do meu acervo pessoal de mídia física: mais de 370 fitas VHS,
 - **Buscar** pelo título nacional ou original, com ou sem acento.
 - **Filtrar** por gênero, ano ou década, distribuidora e áudio, combinando os filtros.
 - **Abrir uma fita** para ver a foto ampliada, os dados da cópia e, quando o filme está identificado, sinopse, direção e elenco.
-- **Seguir para outros sites**, com links para IMDb, Filmow, TMDB e trailer.
+- **Seguir para outros sites**, com links para IMDb, Filmow, TMDB e trailer, ou Discogs, no caso de shows e clipes.
 - **Compartilhar** o que está na tela: o link guarda o tema, os filtros e a fita aberta. Por exemplo, [as fitas de terror da América Vídeo](https://luidyvcc.github.io/videoteca/america/?genero=Terror&distribuidora=Am%C3%A9rica+V%C3%ADdeo).
 
 ## Temas

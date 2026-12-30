@@ -16,6 +16,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 79509
@@ -51,6 +52,7 @@
     "trailer": "https://www.youtube.com/watch?v=z2Dw0_rLxYs",
     "imdb": "tt0099026"
    },
+   "serie": null,
    "id": "a-ambulancia-1990"
   },
   {
@@ -67,9 +69,44 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/a-arte-de-matar-t31936/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 223769
+   },
+   "filme": {
+    "sinopse": "",
+    "direcao": [
+     "Milan Živković",
+     "Dave Payne"
+    ],
+    "roteiro": [
+     "Dave Payne",
+     "Milan Živković"
+    ],
+    "elenco": [
+     "Daryl Haney",
+     "Suzanne Wouk",
+     "Julie Baltay",
+     "Brick Rage",
+     "Roy Boesch",
+     "Mark Driscoll",
+     "Bob McFarland",
+     "Christopher Boyer"
+    ],
+    "generos": [
+     "Thriller"
+    ],
+    "minutos": 80,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "",
+    "trailer": "",
+    "imdb": "tt0106313"
+   },
+   "serie": null,
    "id": "a-arte-de-matar-1989"
   },
   {
@@ -87,6 +124,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 30794
@@ -124,6 +162,7 @@
     "trailer": "https://www.youtube.com/watch?v=wgz4kT8_KNc",
     "imdb": "tt0094627"
    },
+   "serie": null,
    "id": "a-beira-do-machado-1988"
   },
   {
@@ -141,6 +180,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 30794
@@ -178,6 +218,7 @@
     "trailer": "https://www.youtube.com/watch?v=wgz4kT8_KNc",
     "imdb": "tt0094627"
    },
+   "serie": null,
    "id": "a-beira-do-machado-1988-2"
   },
   {
@@ -195,6 +236,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2667
@@ -231,6 +273,7 @@
     "trailer": "https://www.youtube.com/watch?v=AcTh2YItSaM",
     "imdb": "tt0185937"
    },
+   "serie": null,
    "id": "a-bruxa-de-blair-1999"
   },
   {
@@ -248,6 +291,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11531
@@ -283,6 +327,7 @@
     "trailer": "https://www.youtube.com/watch?v=rxANWqgmsFc",
     "imdb": "tt0229260"
    },
+   "serie": null,
    "id": "a-bruxa-de-blair-2-o-livro-das-sombras-2000"
   },
   {
@@ -300,6 +345,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10542
@@ -337,6 +383,7 @@
     "trailer": "",
     "imdb": "tt0116791"
    },
+   "serie": null,
    "id": "a-camisinha-assassina-1996"
   },
   {
@@ -354,6 +401,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40147
@@ -389,6 +437,7 @@
     "trailer": "https://www.youtube.com/watch?v=3l1CbM2J3NY",
     "imdb": "tt0116073"
    },
+   "serie": null,
    "id": "a-casa-do-diabo-1997"
   },
   {
@@ -406,6 +455,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11415
@@ -440,6 +490,7 @@
     "trailer": "https://www.youtube.com/watch?v=9TSRT-cl-y8",
     "imdb": "tt0091223"
    },
+   "serie": null,
    "id": "a-casa-do-espanto-1985"
   },
   {
@@ -457,6 +508,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 37530
@@ -491,6 +543,7 @@
     "trailer": "https://www.youtube.com/watch?v=uF70pbMatKc",
     "imdb": "tt0093220"
    },
+   "serie": null,
    "id": "a-casa-do-espanto-2-1987"
   },
   {
@@ -508,6 +561,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 38084
@@ -544,6 +598,7 @@
     "trailer": "https://www.youtube.com/watch?v=Dk3Ee9eHQ1Y",
     "imdb": "tt0097527"
    },
+   "serie": null,
    "id": "a-casa-do-espanto-3-1989"
   },
   {
@@ -561,6 +616,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 52868
@@ -596,6 +652,7 @@
     "trailer": "https://www.youtube.com/watch?v=Bv7bVLVOkbY",
     "imdb": "tt0104449"
    },
+   "serie": null,
    "id": "a-casa-do-espanto-4-1992"
   },
   {
@@ -613,6 +670,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 30997
@@ -646,6 +704,7 @@
     "trailer": "https://www.youtube.com/watch?v=bYxHXN7SWUQ",
     "imdb": "tt0093090"
    },
+   "serie": null,
    "id": "a-casa-do-horror-1988"
   },
   {
@@ -663,6 +722,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 327396
@@ -693,6 +753,7 @@
     "trailer": "",
     "imdb": "tt0259961"
    },
+   "serie": null,
    "id": "a-danca-dos-bonecos-1986"
   },
   {
@@ -710,6 +771,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 88183
@@ -747,6 +809,7 @@
     "trailer": "https://www.youtube.com/watch?v=9QIS3JYfwL8",
     "imdb": "tt0077679"
    },
+   "serie": null,
    "id": "a-estrada-do-medo-1978"
   },
   {
@@ -764,6 +827,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 445773
@@ -797,6 +861,7 @@
     "trailer": "",
     "imdb": "tt0128158"
    },
+   "serie": null,
    "id": "a-forca-sinistra-2000"
   },
   {
@@ -814,6 +879,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 104385
@@ -847,6 +913,7 @@
     "trailer": "https://www.youtube.com/watch?v=PZDJJpkIoQo",
     "imdb": "tt0074222"
    },
+   "serie": null,
    "id": "a-fuga-do-terror-1976"
   },
   {
@@ -864,6 +931,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29722
@@ -899,6 +967,7 @@
     "trailer": "",
     "imdb": "tt0063013"
    },
+   "serie": null,
    "id": "a-garota-da-motocicleta-1968"
   },
   {
@@ -916,6 +985,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 125540
@@ -951,6 +1021,7 @@
     "trailer": "",
     "imdb": "tt0102767"
    },
+   "serie": null,
    "id": "a-geladeira-diabolica-1991"
   },
   {
@@ -968,6 +1039,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 34584
@@ -1004,6 +1076,7 @@
     "trailer": "https://www.youtube.com/watch?v=ToUgsvlsemo",
     "imdb": "tt0088323"
    },
+   "serie": null,
    "id": "a-historia-sem-fim-1984"
   },
   {
@@ -1021,6 +1094,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 34636
@@ -1056,6 +1130,7 @@
     "trailer": "https://www.youtube.com/watch?v=SHMeWhBmXts",
     "imdb": "tt0100240"
    },
+   "serie": null,
    "id": "a-historia-sem-fim-2-1990"
   },
   {
@@ -1073,6 +1148,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 34636
@@ -1108,6 +1184,7 @@
     "trailer": "https://www.youtube.com/watch?v=SHMeWhBmXts",
     "imdb": "tt0100240"
    },
+   "serie": null,
    "id": "a-historia-sem-fim-2-1990-2"
   },
   {
@@ -1125,6 +1202,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 34636
@@ -1160,6 +1238,7 @@
     "trailer": "https://www.youtube.com/watch?v=SHMeWhBmXts",
     "imdb": "tt0100240"
    },
+   "serie": null,
    "id": "a-historia-sem-fim-2-1990-3"
   },
   {
@@ -1177,6 +1256,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27793
@@ -1212,6 +1292,7 @@
     "trailer": "https://www.youtube.com/watch?v=XiiyFFZjq0Y",
     "imdb": "tt0110647"
    },
+   "serie": null,
    "id": "a-historia-sem-fim-3-1994"
   },
   {
@@ -1229,6 +1310,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27793
@@ -1264,6 +1346,7 @@
     "trailer": "https://www.youtube.com/watch?v=XiiyFFZjq0Y",
     "imdb": "tt0110647"
    },
+   "serie": null,
    "id": "a-historia-sem-fim-3-1994-2"
   },
   {
@@ -1281,6 +1364,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10014
@@ -1314,6 +1398,7 @@
     "trailer": "https://www.youtube.com/watch?v=9iqNVyjwLFA",
     "imdb": "tt0089686"
    },
+   "serie": null,
    "id": "a-hora-do-pesadelo-2-a-vinganca-de-freddy-1985"
   },
   {
@@ -1331,6 +1416,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 7988
@@ -1367,6 +1453,7 @@
     "trailer": "https://www.youtube.com/watch?v=1SB0kHvB7wI",
     "imdb": "tt0080934"
    },
+   "serie": null,
    "id": "a-ilha-1980"
   },
   {
@@ -1384,6 +1471,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40043
@@ -1418,6 +1506,7 @@
     "trailer": "https://www.youtube.com/watch?v=oMLHKSYFjEk",
     "imdb": "tt0188527"
    },
+   "serie": null,
    "id": "a-ilha-da-morte-1976"
   },
   {
@@ -1435,6 +1524,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 219878
@@ -1468,6 +1558,7 @@
     "trailer": "",
     "imdb": "tt0097482"
    },
+   "serie": null,
    "id": "a-loucura-de-sarah-1989"
   },
   {
@@ -1485,6 +1576,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10280
@@ -1520,6 +1612,7 @@
     "trailer": "https://www.youtube.com/watch?v=jN4NcET1R-k",
     "imdb": "tt0117894"
    },
+   "serie": null,
    "id": "a-maldicao-1996"
   },
   {
@@ -1537,6 +1630,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 136641
@@ -1568,6 +1662,7 @@
     "trailer": "https://www.youtube.com/watch?v=S9srJK2kOVA",
     "imdb": "tt0109595"
    },
+   "serie": null,
    "id": "a-maldicao-do-demonio-1994"
   },
   {
@@ -1585,6 +1680,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 26959
@@ -1618,6 +1714,7 @@
     "trailer": "https://www.youtube.com/watch?v=5XmZAaLrLO0",
     "imdb": "tt0132451"
    },
+   "serie": null,
    "id": "a-maldicao-dos-brinquedos-1998"
   },
   {
@@ -1635,6 +1732,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10349
@@ -1669,6 +1767,7 @@
     "trailer": "https://www.youtube.com/watch?v=3aWs7YChHEo",
     "imdb": "tt0106664"
    },
+   "serie": null,
    "id": "a-metade-negra-1993"
   },
   {
@@ -1686,6 +1785,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9542
@@ -1721,6 +1821,7 @@
     "trailer": "https://www.youtube.com/watch?v=dTs-9jKh5_U",
     "imdb": "tt0091209"
    },
+   "serie": null,
    "id": "a-morte-pede-carona-1986"
   },
   {
@@ -1738,6 +1839,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 20096
@@ -1774,6 +1876,7 @@
     "trailer": "https://www.youtube.com/watch?v=7Oz0RRckCRw",
     "imdb": "tt0101523"
    },
+   "serie": null,
    "id": "a-mulher-do-acougueiro-1991"
   },
   {
@@ -1791,6 +1894,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 24913
@@ -1825,6 +1929,7 @@
     "trailer": "https://www.youtube.com/watch?v=tjT58KaVI3s",
     "imdb": "tt0090655"
    },
+   "serie": null,
    "id": "a-noite-das-brincadeiras-mortais-1986"
   },
   {
@@ -1842,6 +1947,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 55537
@@ -1876,6 +1982,7 @@
     "trailer": "https://www.youtube.com/watch?v=8ASuasslN3s",
     "imdb": "tt0113982"
    },
+   "serie": null,
    "id": "a-noite-do-espantalho-1995"
   },
   {
@@ -1893,6 +2000,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 24919
@@ -1926,6 +2034,7 @@
     "trailer": "https://www.youtube.com/watch?v=X8yk4ZnPAtY",
     "imdb": "tt0081248"
    },
+   "serie": null,
    "id": "a-noite-dos-mortos-vivos-1981"
   },
   {
@@ -1943,6 +2052,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27730
@@ -1977,6 +2087,7 @@
     "trailer": "",
     "imdb": "tt0091847"
    },
+   "serie": null,
    "id": "a-revanche-dos-mortos-vivos-fases-da-morte-6-1987"
   },
   {
@@ -1994,6 +2105,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10873
@@ -2030,6 +2142,7 @@
     "trailer": "https://www.youtube.com/watch?v=_B15iesNMa8",
     "imdb": "tt0189998"
    },
+   "serie": null,
    "id": "a-sombra-do-vampiro-2000"
   },
   {
@@ -2047,6 +2160,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10873
@@ -2083,6 +2197,7 @@
     "trailer": "https://www.youtube.com/watch?v=_B15iesNMa8",
     "imdb": "tt0189998"
    },
+   "serie": null,
    "id": "a-sombra-do-vampiro-2000-2"
   },
   {
@@ -2100,6 +2215,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 583
@@ -2138,6 +2254,7 @@
     "trailer": "https://www.youtube.com/watch?v=tK4Qb51ftd4",
     "imdb": "tt0079470"
    },
+   "serie": null,
    "id": "a-vida-de-brian-1979"
   },
   {
@@ -2155,6 +2272,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 583
@@ -2193,6 +2311,7 @@
     "trailer": "https://www.youtube.com/watch?v=tK4Qb51ftd4",
     "imdb": "tt0079470"
    },
+   "serie": null,
    "id": "a-vida-de-brian-1979-2"
   },
   {
@@ -2210,6 +2329,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 637
@@ -2245,6 +2365,7 @@
     "trailer": "https://www.youtube.com/watch?v=8beVLRzEqD0",
     "imdb": "tt0118799"
    },
+   "serie": null,
    "id": "a-vida-e-bela-1997"
   },
   {
@@ -2262,6 +2383,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 637
@@ -2297,6 +2419,7 @@
     "trailer": "https://www.youtube.com/watch?v=8beVLRzEqD0",
     "imdb": "tt0118799"
    },
+   "serie": null,
    "id": "a-vida-e-bela-1997-2"
   },
   {
@@ -2314,6 +2437,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 25239
@@ -2348,6 +2472,7 @@
     "trailer": "https://www.youtube.com/watch?v=CYtIfQU0gzw",
     "imdb": "tt0077713"
    },
+   "serie": null,
    "id": "a-vinganca-de-jennifer-1978"
   },
   {
@@ -2365,6 +2490,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 30931
@@ -2397,6 +2523,7 @@
     "trailer": "https://www.youtube.com/watch?v=SVXfNEiNCqs",
     "imdb": "tt0082235"
    },
+   "serie": null,
    "id": "a-vinganca-do-espantalho-1981"
   },
   {
@@ -2414,6 +2541,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 15482
@@ -2452,6 +2580,7 @@
     "trailer": "https://www.youtube.com/watch?v=f4c__gTzy7U",
     "imdb": "tt0095989"
    },
+   "serie": null,
    "id": "a-volta-dos-tomates-assassinos-1988"
   },
   {
@@ -2469,6 +2598,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 644
@@ -2505,6 +2635,7 @@
     "trailer": "https://www.youtube.com/watch?v=vzviK8IibAY",
     "imdb": "tt0212720"
    },
+   "serie": null,
    "id": "a-i-inteligencia-artificial-2001"
   },
   {
@@ -2522,6 +2653,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 644
@@ -2558,6 +2690,7 @@
     "trailer": "https://www.youtube.com/watch?v=vzviK8IibAY",
     "imdb": "tt0212720"
    },
+   "serie": null,
    "id": "a-i-inteligencia-artificial-2001-2"
   },
   {
@@ -2575,6 +2708,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 149
@@ -2611,13 +2745,14 @@
     "trailer": "https://www.youtube.com/watch?v=Jq4ER-P6NCQ",
     "imdb": "tt0094625"
    },
+   "serie": null,
    "id": "akira-1988"
   },
   {
    "midia": "VHS",
    "titulo": "Alice no País das Maravilhas",
-   "original": "",
-   "ano": null,
+   "original": "Alice in Wonderland",
+   "ano": 1988,
    "distribuidoras": [
     "Sonho Encantado"
    ],
@@ -2627,9 +2762,40 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/alice-no-pais-das-maravilhas-t66952/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 114364
+   },
+   "filme": {
+    "sinopse": "Um tumulto acontece quando Alice caí na toca de um coelho e descobre-se nesta terra estranha, povoada por um fabuloso grupo de personagens! Logo, ela une-se à Lebre de Março e ao Chapeleiro Maluco em uma exótica festa do chá, recebe conselhos do gato Risonho e, finalmente, conhece a rainha de copas numa louca partida de croquet. Lindamente animado, esta versão do clássico de Lewis Carrol leva até sua casa muita magia, diversão e aventura.",
+    "direcao": [
+     "Richard Trueblood"
+    ],
+    "roteiro": [
+     "Paul Leadon"
+    ],
+    "elenco": [
+     "Olivia Martin",
+     "Phillip Hinton",
+     "Paul Johnstone",
+     "Moya O'Sullivan",
+     "Keith Scott"
+    ],
+    "generos": [
+     "Animação",
+     "Fantasia"
+    ],
+    "minutos": 51,
+    "paises": [
+     "Austrália"
+    ],
+    "classificacao": "",
+    "trailer": "",
+    "imdb": "tt0254076"
+   },
+   "serie": null,
    "id": "alice-no-pais-das-maravilhas"
   },
   {
@@ -2647,6 +2813,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 30923
@@ -2681,6 +2848,7 @@
     "trailer": "",
     "imdb": "tt0164993"
    },
+   "serie": null,
    "id": "alice-no-pais-das-maravilhas-1999"
   },
   {
@@ -2698,6 +2866,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8077
@@ -2735,6 +2904,7 @@
     "trailer": "https://www.youtube.com/watch?v=e45rAwndek8",
     "imdb": "tt0103644"
    },
+   "serie": null,
    "id": "alien-3-1992"
   },
   {
@@ -2752,6 +2922,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40800
@@ -2786,6 +2957,7 @@
     "trailer": "https://www.youtube.com/watch?v=5JN9Fd2NPF8",
     "imdb": "tt0101309"
    },
+   "serie": null,
    "id": "alligator-2-a-mutacao-1991"
   },
   {
@@ -2803,6 +2975,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 42768
@@ -2839,6 +3012,7 @@
     "trailer": "",
     "imdb": "tt0075682"
    },
+   "serie": null,
    "id": "almas-perdidas-1977"
   },
   {
@@ -2856,6 +3030,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 55377
@@ -2890,6 +3065,7 @@
     "trailer": "https://www.youtube.com/watch?v=LRTTDv8E0tE",
     "imdb": "tt0096808"
    },
+   "serie": null,
    "id": "amityville-4-a-fuga-do-mal-1989"
   },
   {
@@ -2907,6 +3083,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 41671
@@ -2941,6 +3118,7 @@
     "trailer": "https://www.youtube.com/watch?v=q5JVXldytgU",
     "imdb": "tt0103678"
    },
+   "serie": null,
    "id": "amityville-6-uma-questao-de-hora-1992"
   },
   {
@@ -2958,6 +3136,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 41671
@@ -2992,6 +3171,7 @@
     "trailer": "https://www.youtube.com/watch?v=q5JVXldytgU",
     "imdb": "tt0103678"
    },
+   "serie": null,
    "id": "amityville-6-uma-questao-de-hora-1992-2"
   },
   {
@@ -3009,6 +3189,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 77
@@ -3043,6 +3224,7 @@
     "trailer": "https://www.youtube.com/watch?v=vGM8jg68pMI",
     "imdb": "tt0209144"
    },
+   "serie": null,
    "id": "amnesia-2000"
   },
   {
@@ -3060,6 +3242,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 107287
@@ -3094,6 +3277,7 @@
     "trailer": "",
     "imdb": "tt0068207"
    },
+   "serie": null,
    "id": "ana-e-os-lobos-1973"
   },
   {
@@ -3111,8 +3295,10 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "https://www.discogs.com/pt_BR/release/8238977-Anthrax-Attack-Of-The-Killer-Bs-Videos",
    "tmdb": null,
    "filme": null,
+   "serie": null,
    "id": "anthrax-attack-of-the-killer-b-s-1991"
   },
   {
@@ -3130,6 +3316,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 28790
@@ -3166,6 +3353,7 @@
     "trailer": "https://www.youtube.com/watch?v=MmL7duy980k",
     "imdb": "tt0106302"
    },
+   "serie": null,
    "id": "arcade-1993"
   },
   {
@@ -3183,6 +3371,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 86793
@@ -3219,6 +3408,7 @@
     "trailer": "",
     "imdb": "tt0098507"
    },
+   "serie": null,
    "id": "armadilha-da-morte-1989"
   },
   {
@@ -3236,6 +3426,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11828
@@ -3272,6 +3463,7 @@
     "trailer": "https://www.youtube.com/watch?v=Gdq8u9lTdlA",
     "imdb": "tt0097289"
    },
+   "serie": null,
    "id": "as-aventuras-de-erik-o-viking-1989"
   },
   {
@@ -3289,6 +3481,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 14506
@@ -3327,6 +3520,7 @@
     "trailer": "https://www.youtube.com/watch?v=vuqBKiKycbA",
     "imdb": "tt0096764"
    },
+   "serie": null,
    "id": "as-aventuras-do-barao-de-munchausen-1988"
   },
   {
@@ -3344,6 +3538,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1592
@@ -3380,6 +3575,7 @@
     "trailer": "https://www.youtube.com/watch?v=JN8UBQRl1O0",
     "imdb": "tt0117381"
    },
+   "serie": null,
    "id": "as-duas-faces-de-um-crime-1996"
   },
   {
@@ -3397,6 +3593,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 41764
@@ -3439,6 +3636,7 @@
     "trailer": "https://www.youtube.com/watch?v=PmLPUXqec2M",
     "imdb": "tt0104350"
    },
+   "serie": null,
    "id": "as-melhores-intencoes-1992"
   },
   {
@@ -3456,6 +3654,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 25993
@@ -3489,6 +3688,7 @@
     "trailer": "https://www.youtube.com/watch?v=9yig3s-S-iY",
     "imdb": "tt0068230"
    },
+   "serie": null,
    "id": "asilo-sinistro-1972"
   },
   {
@@ -3506,6 +3706,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 22311
@@ -3545,6 +3746,7 @@
     "trailer": "https://www.youtube.com/watch?v=qH2PeTVIpfs",
     "imdb": "tt0076584"
    },
+   "serie": null,
    "id": "assalto-ao-trem-blindado-1978"
   },
   {
@@ -3562,6 +3764,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9564
@@ -3600,6 +3803,7 @@
     "trailer": "https://www.youtube.com/watch?v=CdNgs_fl3rI",
     "imdb": "tt0133385"
    },
+   "serie": null,
    "id": "asterix-e-obelix-contra-cesar-1999"
   },
   {
@@ -3617,6 +3821,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 31618
@@ -3652,6 +3857,7 @@
     "trailer": "https://www.youtube.com/watch?v=2XTeI5KRG00",
     "imdb": "tt0094731"
    },
+   "serie": null,
    "id": "atraicoados-1988"
   },
   {
@@ -3669,6 +3875,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 25466
@@ -3707,6 +3914,7 @@
     "trailer": "https://www.youtube.com/watch?v=jMZA9a_jx3Q",
     "imdb": "tt0106215"
    },
+   "serie": null,
    "id": "acao-mutante-1993"
   },
   {
@@ -3724,6 +3932,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11340
@@ -3762,6 +3971,7 @@
     "trailer": "https://www.youtube.com/watch?v=pE3gD4ihsWA",
     "imdb": "tt0082045"
    },
+   "serie": null,
    "id": "banana-joe-1982"
   },
   {
@@ -3779,6 +3989,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 52528
@@ -3814,6 +4025,7 @@
     "trailer": "https://www.youtube.com/watch?v=kXwEfie4ub4",
     "imdb": "tt0086981"
    },
+   "serie": null,
    "id": "banho-de-sangue-na-casa-da-morte-1984"
   },
   {
@@ -3831,6 +4043,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 3179
@@ -3869,6 +4082,7 @@
     "trailer": "https://www.youtube.com/watch?v=RzYWKWtRmzQ",
     "imdb": "tt0115641"
    },
+   "serie": null,
    "id": "beavis-e-butt-head-detonam-a-america-1996"
   },
   {
@@ -3885,9 +4099,91 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/beavis-and-butt-head-2a-temporada-t86707/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 1420969
+   },
+   "filme": {
+    "sinopse": "Cada episódio mostra histórias curtas focadas em uma dupla de adolescentes em fase pós-puberdade, chamados Beavis e Butt-Head, que moram e estudam na cidade fictícia de Highland, que parece estar localizada em algum ponto do sul da América do Norte. Nos episódios, existem interrupções que mostram Beavis e Butt-Head assistindo video clipes e fazendo piadas sobre eles.",
+    "direcao": [],
+    "roteiro": [
+     "Mike Judge"
+    ],
+    "elenco": [
+     "Mike Judge"
+    ],
+    "generos": [
+     "Animação",
+     "Comédia"
+    ],
+    "minutos": 45,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "14",
+    "trailer": "https://www.youtube.com/watch?v=3eTqb_fgTAA",
+    "imdb": "tt0105950"
+   },
+   "serie": {
+    "id": 13943,
+    "temporadas": [
+     2,
+     3,
+     4
+    ],
+    "episodios": [
+     {
+      "titulo": "Progresso Doméstico",
+      "original": "Home Improvement",
+      "temporada": 2,
+      "numero": 9
+     },
+     {
+      "titulo": "Grama e Jardim",
+      "original": "Lawn and Garden",
+      "temporada": 2,
+      "numero": 16
+     },
+     {
+      "titulo": "Bom Crédito",
+      "original": "Good Credit",
+      "temporada": 2,
+      "numero": 2
+     },
+     {
+      "titulo": "Lavando o Cachorro",
+      "original": "Washing the Dog",
+      "temporada": 2,
+      "numero": 24
+     },
+     {
+      "titulo": "Versus a Máquina de Venda",
+      "original": "Beavis and Butt-Head vs. the Vending Machine",
+      "temporada": 4,
+      "numero": 28
+     },
+     {
+      "titulo": "As Bolas do Sr. Anderson",
+      "original": "Mr. Anderson's Balls",
+      "temporada": 4,
+      "numero": 24
+     },
+     {
+      "titulo": "Brinquedos da Piscina",
+      "original": "Pool Toys",
+      "temporada": 4,
+      "numero": 14
+     },
+     {
+      "titulo": "O Julgamento",
+      "original": "The Trial",
+      "temporada": 3,
+      "numero": 23
+     }
+    ]
+   },
    "id": "beavis-e-butt-head-la-se-vai-a-vizinhanca-1996"
   },
   {
@@ -3904,28 +4200,85 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
+   "filmow": "https://filmow.com/beavis-and-butt-head-4a-temporada-t86709/",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 396789
    },
    "filme": {
-    "sinopse": "",
+    "sinopse": "Cada episódio mostra histórias curtas focadas em uma dupla de adolescentes em fase pós-puberdade, chamados Beavis e Butt-Head, que moram e estudam na cidade fictícia de Highland, que parece estar localizada em algum ponto do sul da América do Norte. Nos episódios, existem interrupções que mostram Beavis e Butt-Head assistindo video clipes e fazendo piadas sobre eles.",
     "direcao": [],
-    "roteiro": [],
+    "roteiro": [
+     "Mike Judge"
+    ],
     "elenco": [
      "Mike Judge"
     ],
     "generos": [
-     "Animação"
+     "Animação",
+     "Comédia"
     ],
-    "minutos": null,
+    "minutos": 45,
     "paises": [
      "Estados Unidos"
     ],
-    "classificacao": "",
-    "trailer": "",
-    "imdb": ""
+    "classificacao": "14",
+    "trailer": "https://www.youtube.com/watch?v=3eTqb_fgTAA",
+    "imdb": "tt0105950"
+   },
+   "serie": {
+    "id": 13943,
+    "temporadas": [
+     2,
+     3,
+     4
+    ],
+    "episodios": [
+     {
+      "titulo": "Risada Proibida",
+      "original": "No Laughing",
+      "temporada": 2,
+      "numero": 13,
+      "ate": 14
+     },
+     {
+      "titulo": "Endireitando de Medo",
+      "original": "Scared Straight",
+      "temporada": 3,
+      "numero": 11
+     },
+     {
+      "titulo": "Eles Vão Me Internar",
+      "original": "They're Coming to Take Me Away, Huh Huh",
+      "temporada": 4,
+      "numero": 5
+     },
+     {
+      "titulo": "Bons Modos São um Saco!",
+      "original": "Manners Suck",
+      "temporada": 4,
+      "numero": 21
+     },
+     {
+      "titulo": "O Grande Cornolho",
+      "original": "The Great Cornholio",
+      "temporada": 4,
+      "numero": 31
+     },
+     {
+      "titulo": "Mentiroso! Mentiroso!",
+      "original": "Liar! Liar!",
+      "temporada": 4,
+      "numero": 32
+     },
+     {
+      "titulo": "O Julgamento Final",
+      "original": "The Final Judgement of Beavis",
+      "temporada": 4,
+      "numero": 13
+     }
+    ]
    },
    "id": "beavis-e-butt-head-o-julgamento-final-1996"
   },
@@ -3943,9 +4296,93 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/beavis-and-butt-head-6a-temporada-t86711/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 1420969
+   },
+   "filme": {
+    "sinopse": "Cada episódio mostra histórias curtas focadas em uma dupla de adolescentes em fase pós-puberdade, chamados Beavis e Butt-Head, que moram e estudam na cidade fictícia de Highland, que parece estar localizada em algum ponto do sul da América do Norte. Nos episódios, existem interrupções que mostram Beavis e Butt-Head assistindo video clipes e fazendo piadas sobre eles.",
+    "direcao": [],
+    "roteiro": [
+     "Mike Judge"
+    ],
+    "elenco": [
+     "Mike Judge"
+    ],
+    "generos": [
+     "Animação",
+     "Comédia"
+    ],
+    "minutos": 53,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "14",
+    "trailer": "https://www.youtube.com/watch?v=3eTqb_fgTAA",
+    "imdb": "tt0105950"
+   },
+   "serie": {
+    "id": 13943,
+    "temporadas": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "episodios": [
+     {
+      "titulo": "Geração em Crise",
+      "original": "Generation in Crisis",
+      "temporada": 4,
+      "numero": 29
+     },
+     {
+      "titulo": "Cidadão Butt-Head",
+      "original": "Citizen Butt-Head",
+      "temporada": 3,
+      "numero": 16,
+      "ate": 17
+     },
+     {
+      "titulo": "Assédio Sexual",
+      "original": "Sexual Harassment",
+      "temporada": 5,
+      "numero": 47
+     },
+     {
+      "titulo": "Onde Está Stewart",
+      "original": "Stewart Is Missing",
+      "temporada": 6,
+      "numero": 11
+     },
+     {
+      "titulo": "Ligações Fatais",
+      "original": "Prank Call",
+      "temporada": 6,
+      "numero": 14
+     },
+     {
+      "titulo": "Barca Errada",
+      "original": "Feel a Cop",
+      "temporada": 6,
+      "numero": 4
+     },
+     {
+      "titulo": "Compre Cerveja",
+      "original": "Buy Beer",
+      "temporada": 6,
+      "numero": 20
+     },
+     {
+      "titulo": "Geração Buttniks",
+      "original": "Buttniks",
+      "temporada": 5,
+      "numero": 35
+     }
+    ]
+   },
    "id": "beavis-e-butt-head-os-fora-da-lei-1997"
   },
   {
@@ -3962,28 +4399,90 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
+   "filmow": "https://filmow.com/beavis-and-butt-head-2a-temporada-t86707/",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 396786
    },
    "filme": {
-    "sinopse": "",
+    "sinopse": "Cada episódio mostra histórias curtas focadas em uma dupla de adolescentes em fase pós-puberdade, chamados Beavis e Butt-Head, que moram e estudam na cidade fictícia de Highland, que parece estar localizada em algum ponto do sul da América do Norte. Nos episódios, existem interrupções que mostram Beavis e Butt-Head assistindo video clipes e fazendo piadas sobre eles.",
     "direcao": [],
-    "roteiro": [],
+    "roteiro": [
+     "Mike Judge"
+    ],
     "elenco": [
      "Mike Judge"
     ],
     "generos": [
-     "Animação"
+     "Animação",
+     "Comédia"
     ],
-    "minutos": null,
+    "minutos": 45,
     "paises": [
      "Estados Unidos"
     ],
-    "classificacao": "",
-    "trailer": "",
-    "imdb": ""
+    "classificacao": "14",
+    "trailer": "https://www.youtube.com/watch?v=3eTqb_fgTAA",
+    "imdb": "tt0105950"
+   },
+   "serie": {
+    "id": 13943,
+    "temporadas": [
+     2,
+     3,
+     4
+    ],
+    "episodios": [
+     {
+      "titulo": "Burger World",
+      "original": "Burger World",
+      "temporada": 2,
+      "numero": 3
+     },
+     {
+      "titulo": "Fregueses São um Saco!",
+      "original": "Customers Suck",
+      "temporada": 2,
+      "numero": 7
+     },
+     {
+      "titulo": "A Experiência de Butt-Head",
+      "original": "The Butt-Head Experience",
+      "temporada": 2,
+      "numero": 15
+     },
+     {
+      "titulo": "Seja Tudo Aquilo Que Você Puder",
+      "original": "Be All You Can Be",
+      "temporada": 2,
+      "numero": 26
+     },
+     {
+      "titulo": "Limpadora",
+      "original": "Cleaning House",
+      "temporada": 3,
+      "numero": 9
+     },
+     {
+      "titulo": "Banco de Esperma",
+      "original": "Sperm Bank",
+      "temporada": 3,
+      "numero": 14
+     },
+     {
+      "titulo": "Escuridão",
+      "original": "Blackout!",
+      "temporada": 4,
+      "numero": 11
+     },
+     {
+      "titulo": "Hora de Fechar",
+      "original": "Closing Time",
+      "temporada": 3,
+      "numero": 30
+     }
+    ]
    },
    "id": "beavis-e-butt-head-trabalho-e-um-saco-1996"
   },
@@ -4002,6 +4501,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 224967
@@ -4038,6 +4538,7 @@
     "trailer": "",
     "imdb": "tt0236020"
    },
+   "serie": null,
    "id": "betao-ronca-ferro-1970"
   },
   {
@@ -4055,6 +4556,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 87779
@@ -4086,6 +4588,7 @@
     "trailer": "",
     "imdb": "tt0204901"
    },
+   "serie": null,
    "id": "black-cobra-3-1990"
   },
   {
@@ -4103,6 +4606,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 226630
@@ -4140,6 +4644,7 @@
     "trailer": "",
     "imdb": "tt0088816"
    },
+   "serie": null,
    "id": "blackout-1985"
   },
   {
@@ -4157,6 +4662,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 14237
@@ -4192,6 +4698,7 @@
     "trailer": "https://www.youtube.com/watch?v=CJwuX3m1Bcs",
     "imdb": "tt0109327"
    },
+   "serie": null,
    "id": "brainscan-1994"
   },
   {
@@ -4209,6 +4716,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10585
@@ -4244,6 +4752,7 @@
     "trailer": "https://www.youtube.com/watch?v=sjiyV8mtXiU",
     "imdb": "tt0094862"
    },
+   "serie": null,
    "id": "brinquedo-assassino-1988"
   },
   {
@@ -4261,6 +4770,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11186
@@ -4294,6 +4804,7 @@
     "trailer": "https://www.youtube.com/watch?v=A1LRR3jLNBs",
     "imdb": "tt0099253"
    },
+   "serie": null,
    "id": "brinquedo-assassino-2-1990"
   },
   {
@@ -4311,6 +4822,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40649
@@ -4345,6 +4857,7 @@
     "trailer": "https://www.youtube.com/watch?v=nQT2i4hXpVQ",
     "imdb": "tt0104083"
    },
+   "serie": null,
    "id": "brinquedos-diabolicos-1992"
   },
   {
@@ -4362,6 +4875,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 187936
@@ -4396,6 +4910,7 @@
     "trailer": "",
     "imdb": "tt0163569"
    },
+   "serie": null,
    "id": "cabaret-mineiro-1980"
   },
   {
@@ -4413,6 +4928,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 254634
@@ -4448,6 +4964,7 @@
     "trailer": "https://www.youtube.com/watch?v=UAwJbbATg7o",
     "imdb": "tt0097037"
    },
+   "serie": null,
    "id": "cadeira-eletrica-1988"
   },
   {
@@ -4465,6 +4982,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27429
@@ -4499,6 +5017,7 @@
     "trailer": "https://www.youtube.com/watch?v=mQxcOJ0yEoY",
     "imdb": "tt0073705"
    },
+   "serie": null,
    "id": "calafrios-1975"
   },
   {
@@ -4516,6 +5035,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 21241
@@ -4552,6 +5072,7 @@
     "trailer": "https://www.youtube.com/watch?v=3ovP-2rVMLs",
     "imdb": "tt0074279"
    },
+   "serie": null,
    "id": "cannonball-a-corrida-do-seculo-1976"
   },
   {
@@ -4569,6 +5090,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 13995
@@ -4605,6 +5127,7 @@
     "trailer": "https://www.youtube.com/watch?v=cs8rFsmhNTc",
     "imdb": "tt0103923"
    },
+   "serie": null,
    "id": "capitao-america-o-filme-1990"
   },
   {
@@ -4622,6 +5145,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 13995
@@ -4658,6 +5182,7 @@
     "trailer": "https://www.youtube.com/watch?v=cs8rFsmhNTc",
     "imdb": "tt0103923"
    },
+   "serie": null,
    "id": "capitao-america-o-filme-1990-2"
   },
   {
@@ -4675,6 +5200,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 60800
@@ -4712,6 +5238,7 @@
     "trailer": "https://www.youtube.com/watch?v=bs8K0mtaq_E",
     "imdb": "tt0179955"
    },
+   "serie": null,
    "id": "cat-city-a-revolta-dos-ratos-1986"
   },
   {
@@ -4729,6 +5256,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 109565
@@ -4764,6 +5292,7 @@
     "trailer": "https://www.youtube.com/watch?v=1O0TDoB0tJA",
     "imdb": "tt0106636"
    },
+   "serie": null,
    "id": "catacumbas-1988"
   },
   {
@@ -4781,6 +5310,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 22167
@@ -4815,6 +5345,7 @@
     "trailer": "https://www.youtube.com/watch?v=InPkSPyFhLU",
     "imdb": "tt0082622"
    },
+   "serie": null,
    "id": "cavaleiros-de-aco-1981"
   },
   {
@@ -4831,9 +5362,31 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/cacador-de-almas-t263492/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 752402
+   },
+   "filme": {
+    "sinopse": "Caçador de Almas é um curta-metragem de míseros 15 minutos, que acompanha Toninho (ainda com cabelo) em meio a rituais satânicos, sacrifícios de incautos e sádica matança na floresta, onde ele se mostrará um bruxo experiente capaz de se teletransportar, e se transformar em qualquer coisa que desejar.",
+    "direcao": [
+     "Toninho do Diabo"
+    ],
+    "roteiro": [],
+    "elenco": [],
+    "generos": [
+     "Terror"
+    ],
+    "minutos": 15,
+    "paises": [
+     "Brasil"
+    ],
+    "classificacao": "",
+    "trailer": "",
+    "imdb": ""
+   },
+   "serie": null,
    "id": "cacador-de-almas-toninho-do-diabo-1990"
   },
   {
@@ -4851,6 +5404,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2153
@@ -4887,6 +5441,7 @@
     "trailer": "https://www.youtube.com/watch?v=K9HIFF8_26M",
     "imdb": "tt0077474"
    },
+   "serie": null,
    "id": "cacador-de-morte-1978"
   },
   {
@@ -4904,6 +5459,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 70046
@@ -4936,6 +5492,7 @@
     "trailer": "",
     "imdb": "tt0104365"
    },
+   "serie": null,
    "id": "cemiterio-macabro-1992"
   },
   {
@@ -4953,6 +5510,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 315976
@@ -4984,6 +5542,7 @@
     "trailer": "",
     "imdb": "tt0185983"
    },
+   "serie": null,
    "id": "charlie-bravo-1980"
   },
   {
@@ -5001,6 +5560,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 65758
@@ -5035,6 +5595,7 @@
     "trailer": "",
     "imdb": "tt0167825"
    },
+   "serie": null,
    "id": "chicken-park-1994"
   },
   {
@@ -5052,6 +5613,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 73984
@@ -5093,6 +5655,7 @@
     "trailer": "https://www.youtube.com/watch?v=etb_lWyUhHI",
     "imdb": "tt0069833"
    },
+   "serie": null,
    "id": "chino-1973"
   },
   {
@@ -5110,6 +5673,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 439970
@@ -5145,6 +5709,7 @@
     "trailer": "",
     "imdb": "tt0240414"
    },
+   "serie": null,
    "id": "chumbo-quente-1977"
   },
   {
@@ -5162,6 +5727,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 550
@@ -5197,6 +5763,7 @@
     "trailer": "https://www.youtube.com/watch?v=dfeUzm6KF4g",
     "imdb": "tt0137523"
    },
+   "serie": null,
    "id": "clube-da-luta-1999"
   },
   {
@@ -5214,6 +5781,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10407
@@ -5248,6 +5816,7 @@
     "trailer": "https://www.youtube.com/watch?v=bNCG3EI_7N0",
     "imdb": "tt0104452"
    },
+   "serie": null,
    "id": "como-agarrar-um-marido-1992"
   },
   {
@@ -5265,6 +5834,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 18183
@@ -5299,6 +5869,7 @@
     "trailer": "https://www.youtube.com/watch?v=EkvgSTJkKGI",
     "imdb": "tt0103994"
    },
+   "serie": null,
    "id": "como-agua-para-chocolate-1992"
   },
   {
@@ -5316,6 +5887,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9387
@@ -5352,6 +5924,7 @@
     "trailer": "https://www.youtube.com/watch?v=mwLBes2Gr8E",
     "imdb": "tt0082198"
    },
+   "serie": null,
    "id": "conan-o-barbaro-1982"
   },
   {
@@ -5368,46 +5941,73 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
+   "filmow": "https://filmow.com/contos-da-escuridao-2-t208540/",
+   "discogs": "",
    "tmdb": {
-    "tipo": "movie",
-    "id": 285798
+    "tipo": "tv",
+    "id": 1386
    },
    "filme": {
     "sinopse": "",
-    "direcao": [
-     "Bob Balaban",
-     "John Harrison",
-     "Michael Gornick",
-     "Tom Savini"
-    ],
+    "direcao": [],
     "roteiro": [
-     "Stephen King",
-     "Michael McDowell",
-     "George A. Romero",
-     "Franco Amurri",
-     "Mark Durand",
-     "John Harrison"
+     "George A. Romero"
     ],
     "elenco": [
-     "Barnard Hughes",
-     "I.M. Hobson",
-     "Joe Ponazecki",
-     "Knowl Johnson",
-     "Brenda Currin",
-     "Eddie Jones",
-     "Patrick Wilcox",
-     "Jeff Cohen"
+     "Paul Sparer"
     ],
     "generos": [
-     "Terror",
-     "Comédia"
+     "Drama",
+     "Sci-Fi & Fantasy"
     ],
-    "minutos": 90,
-    "paises": [],
+    "minutos": 20,
+    "paises": [
+     "Estados Unidos"
+    ],
     "classificacao": "",
     "trailer": "",
     "imdb": "tt0086814"
+   },
+   "serie": {
+    "id": 1386,
+    "temporadas": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "episodios": [
+     {
+      "titulo": "Máquina Sinistra",
+      "original": "The Word Processor of the Gods",
+      "temporada": 1,
+      "numero": 8
+     },
+     {
+      "titulo": "Natal de Pesadelos",
+      "original": "Seasons of Belief",
+      "temporada": 3,
+      "numero": 11
+     },
+     {
+      "titulo": "Todo Mundo Precisa de um Pouco de Amor",
+      "original": "Everybody Needs a Little Love",
+      "temporada": 3,
+      "numero": 17
+     },
+     {
+      "titulo": "Não Abra Esta Caixa",
+      "original": "Do Not Open This Box",
+      "temporada": 4,
+      "numero": 15
+     },
+     {
+      "titulo": "Sinal de Perigo",
+      "original": "Distant Signals",
+      "temporada": 2,
+      "numero": 8
+     }
+    ]
    },
    "id": "contos-da-escuridao-2-1990"
   },
@@ -5425,10 +6025,12 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
+   "filmow": "https://filmow.com/contos-da-cripta-1a-temporada-t19694/",
+   "discogs": "",
    "tmdb": {
     "tipo": "tv",
-    "id": 2391
+    "id": 2391,
+    "temporada": 1
    },
    "filme": {
     "sinopse": "Cada episódio conta uma história individual, apresentada pelo Guardião da Cripta. O guardião aparece no início e no final de cada episódio como uma espécie de alívio cômico, contando a essência da história e fazendo diversas tiradas sarcásticas relacionadas ao tema.",
@@ -5453,6 +6055,32 @@
     "trailer": "https://www.youtube.com/watch?v=LSwkCskbvzQ",
     "imdb": "tt0096708"
    },
+   "serie": {
+    "id": 2391,
+    "temporadas": [
+     1
+    ],
+    "episodios": [
+     {
+      "titulo": "",
+      "original": "Lover Come Hack to Me",
+      "temporada": 1,
+      "numero": 5
+     },
+     {
+      "titulo": "",
+      "original": "Collection Completed",
+      "temporada": 1,
+      "numero": 6
+     },
+     {
+      "titulo": "",
+      "original": "Only Sin Deep",
+      "temporada": 1,
+      "numero": 4
+     }
+    ]
+   },
    "id": "contos-de-terror-1-1989"
   },
   {
@@ -5469,9 +6097,62 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/contos-da-cripta-2a-temporada-t33037/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "tv",
+    "id": 2391,
+    "temporada": 2
+   },
+   "filme": {
+    "sinopse": "Cada episódio conta uma história individual, apresentada pelo Guardião da Cripta. O guardião aparece no início e no final de cada episódio como uma espécie de alívio cômico, contando a essência da história e fazendo diversas tiradas sarcásticas relacionadas ao tema.",
+    "direcao": [],
+    "roteiro": [
+     "William M. Gaines",
+     "Steven Dodd"
+    ],
+    "elenco": [
+     "John Kassir"
+    ],
+    "generos": [
+     "Comédia",
+     "Mistério",
+     "Sci-Fi & Fantasy"
+    ],
+    "minutos": null,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "16",
+    "trailer": "https://www.youtube.com/watch?v=LSwkCskbvzQ",
+    "imdb": "tt0096708"
+   },
+   "serie": {
+    "id": 2391,
+    "temporadas": [
+     2
+    ],
+    "episodios": [
+     {
+      "titulo": "Mortalmente Certa",
+      "original": "Dead Right",
+      "temporada": 2,
+      "numero": 1
+     },
+     {
+      "titulo": "A Troca",
+      "original": "The Switch",
+      "temporada": 2,
+      "numero": 2
+     },
+     {
+      "titulo": "Pôquer Mortal",
+      "original": "Cutting Cards",
+      "temporada": 2,
+      "numero": 3
+     }
+    ]
+   },
    "id": "contos-de-terror-3-1990"
   },
   {
@@ -5489,6 +6170,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 18406
@@ -5527,6 +6209,7 @@
     "trailer": "https://www.youtube.com/watch?v=n_BQiU1JKos",
     "imdb": "tt0085318"
    },
+   "serie": null,
    "id": "correntes-do-inferno-1983"
   },
   {
@@ -5544,6 +6227,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 18406
@@ -5582,6 +6266,7 @@
     "trailer": "https://www.youtube.com/watch?v=n_BQiU1JKos",
     "imdb": "tt0085318"
    },
+   "serie": null,
    "id": "correntes-do-inferno-1983-2"
   },
   {
@@ -5599,6 +6284,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 884
@@ -5634,6 +6320,7 @@
     "trailer": "https://www.youtube.com/watch?v=fUuMgD9Ej_M",
     "imdb": "tt0115964"
    },
+   "serie": null,
    "id": "crash-estranhos-prazeres-1996"
   },
   {
@@ -5651,6 +6338,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 16288
@@ -5686,6 +6374,7 @@
     "trailer": "https://www.youtube.com/watch?v=H8l077UCW-Q",
     "imdb": "tt0092796"
    },
+   "serie": null,
    "id": "creepshow-show-de-horrores-1987"
   },
   {
@@ -5703,6 +6392,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9377
@@ -5736,6 +6426,7 @@
     "trailer": "https://www.youtube.com/watch?v=GDttaV80_BM",
     "imdb": "tt0091042"
    },
+   "serie": null,
    "id": "curtindo-a-vida-adoidado-1986"
   },
   {
@@ -5753,6 +6444,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 500
@@ -5787,6 +6479,7 @@
     "trailer": "https://www.youtube.com/watch?v=2KLZ4fSXtgI",
     "imdb": "tt0105236"
    },
+   "serie": null,
    "id": "caes-de-aluguel-1992"
   },
   {
@@ -5803,9 +6496,82 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/daria-1a-temporada-t25956/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "tv",
+    "id": 2131,
+    "temporada": 1
+   },
+   "filme": {
+    "sinopse": "Daria Morgendorffer mora com seus pais estressados e focados na carreira, Helen e Jake, e sua implacável irmãzinha fofa e popular, Quinn. Daria e sua companheira pária e melhor amiga, Jane Lane, frequentam a Lawndale High School, onde estão cercadas por pessoas superficiais e estúpidas. Com seu intelecto aguçado e sua língua afiada, Daria disseca qualquer um que ela considera superficial — o que é praticamente todo mundo.",
+    "direcao": [
+     "Eric Fogel",
+     "Ken Kimmelman",
+     "Paul Sparagano",
+     "Karen Disher",
+     "Chris Prynoski"
+    ],
+    "roteiro": [
+     "Glenn Eichler",
+     "Neena Beber",
+     "Laura Kightlinger",
+     "Peggy Nicoll"
+    ],
+    "elenco": [
+     "Tracy Grandstaff",
+     "Wendy Hoopes",
+     "Julián Rebolledo",
+     "Marc Thompson",
+     "Alvaro J. Gonzalez",
+     "Jessica Cydnee Jackson",
+     "Janie Mertz",
+     "Geoffrey Arend"
+    ],
+    "generos": [
+     "Comédia",
+     "Animação"
+    ],
+    "minutos": 85,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "14",
+    "trailer": "https://www.youtube.com/watch?v=96wMv25AJ9E",
+    "imdb": "tt0118298"
+   },
+   "serie": {
+    "id": 2131,
+    "temporadas": [
+     1
+    ],
+    "episodios": [
+     {
+      "titulo": "Café Desafeto",
+      "original": "Cafe Disaffecto",
+      "temporada": 1,
+      "numero": 4
+     },
+     {
+      "titulo": "Fobia de Shopping",
+      "original": "Malled",
+      "temporada": 1,
+      "numero": 5
+     },
+     {
+      "titulo": "A Modelo do Ano",
+      "original": "This Year's Model",
+      "temporada": 1,
+      "numero": 6
+     },
+     {
+      "titulo": "Rata de Laboratório",
+      "original": "The Lab Brat",
+      "temporada": 1,
+      "numero": 7
+     }
+    ]
+   },
    "id": "daria-inigualavel-1999"
   },
   {
@@ -5823,6 +6589,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 105
@@ -5859,6 +6626,7 @@
     "trailer": "https://www.youtube.com/watch?v=A2QJZQIsVf8",
     "imdb": "tt0088763"
    },
+   "serie": null,
    "id": "de-volta-para-o-futuro-1-1985"
   },
   {
@@ -5876,6 +6644,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 165
@@ -5911,6 +6680,7 @@
     "trailer": "https://www.youtube.com/watch?v=UU-dHBmEGBU",
     "imdb": "tt0096874"
    },
+   "serie": null,
    "id": "de-volta-para-o-futuro-2-1989"
   },
   {
@@ -5928,6 +6698,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 165
@@ -5963,6 +6734,7 @@
     "trailer": "https://www.youtube.com/watch?v=UU-dHBmEGBU",
     "imdb": "tt0096874"
    },
+   "serie": null,
    "id": "de-volta-para-o-futuro-2-1989-2"
   },
   {
@@ -5980,6 +6752,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 196
@@ -6015,6 +6788,7 @@
     "trailer": "https://www.youtube.com/watch?v=DTdBq1fQOBU",
     "imdb": "tt0099088"
    },
+   "serie": null,
    "id": "de-volta-para-o-futuro-3-1990"
   },
   {
@@ -6032,6 +6806,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 196
@@ -6067,6 +6842,7 @@
     "trailer": "https://www.youtube.com/watch?v=DTdBq1fQOBU",
     "imdb": "tt0099088"
    },
+   "serie": null,
    "id": "de-volta-para-o-futuro-3-1990-2"
   },
   {
@@ -6084,6 +6860,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 892
@@ -6122,6 +6899,7 @@
     "trailer": "https://www.youtube.com/watch?v=GVL5_I4CvTc",
     "imdb": "tt0101700"
    },
+   "serie": null,
    "id": "delicatessen-1991"
   },
   {
@@ -6139,6 +6917,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 14029
@@ -6175,6 +6954,7 @@
     "trailer": "https://www.youtube.com/watch?v=vBMda5ycq1E",
     "imdb": "tt0089013"
    },
+   "serie": null,
    "id": "demons-filhos-das-trevas-1985"
   },
   {
@@ -6192,6 +6972,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 14029
@@ -6228,6 +7009,7 @@
     "trailer": "https://www.youtube.com/watch?v=vBMda5ycq1E",
     "imdb": "tt0089013"
    },
+   "serie": null,
    "id": "demons-filhos-das-trevas-1985-2"
   },
   {
@@ -6245,6 +7027,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40342
@@ -6281,6 +7064,7 @@
     "trailer": "https://www.youtube.com/watch?v=yiDmpU79kUc",
     "imdb": "tt0090930"
    },
+   "serie": null,
    "id": "demons-2-eles-voltaram-1986"
   },
   {
@@ -6298,6 +7082,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 311211
@@ -6325,6 +7110,7 @@
     "trailer": "",
     "imdb": "tt0076917"
    },
+   "serie": null,
    "id": "desafio-selvagem-1982"
   },
   {
@@ -6342,6 +7128,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2639
@@ -6376,6 +7163,7 @@
     "trailer": "https://www.youtube.com/watch?v=WwXOol3hRUg",
     "imdb": "tt0118954"
    },
+   "serie": null,
    "id": "desconstruindo-harry-1997"
   },
   {
@@ -6393,6 +7181,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 111816
@@ -6428,6 +7217,7 @@
     "trailer": "https://www.youtube.com/watch?v=2xf_JyuwZt8",
     "imdb": "tt0092623"
    },
+   "serie": null,
    "id": "despertar-do-demonio-1987"
   },
   {
@@ -6445,6 +7235,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 923
@@ -6479,6 +7270,7 @@
     "trailer": "https://www.youtube.com/watch?v=Y_EviQj5tvA",
     "imdb": "tt0077402"
    },
+   "serie": null,
    "id": "despertar-dos-mortos-1978"
   },
   {
@@ -6496,6 +7288,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9781
@@ -6532,6 +7325,7 @@
     "trailer": "https://www.youtube.com/watch?v=RT391AQQHA4",
     "imdb": "tt0165710"
    },
+   "serie": null,
    "id": "detroit-rock-city-1999"
   },
   {
@@ -6549,6 +7343,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 13509
@@ -6585,6 +7380,7 @@
     "trailer": "https://www.youtube.com/watch?v=bdLO3riTwJU",
     "imdb": "tt0093560"
    },
+   "serie": null,
    "id": "deu-a-louca-nos-monstros-1987"
   },
   {
@@ -6602,6 +7398,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8408
@@ -6637,6 +7434,7 @@
     "trailer": "https://www.youtube.com/watch?v=CJpfFV4Z09U",
     "imdb": "tt0088993"
    },
+   "serie": null,
    "id": "dia-dos-mortos-1985"
   },
   {
@@ -6654,6 +7452,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8408
@@ -6689,6 +7488,7 @@
     "trailer": "https://www.youtube.com/watch?v=CJpfFV4Z09U",
     "imdb": "tt0088993"
    },
+   "serie": null,
    "id": "dia-dos-mortos-1985-2"
   },
   {
@@ -6706,6 +7506,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8408
@@ -6741,6 +7542,7 @@
     "trailer": "https://www.youtube.com/watch?v=CJpfFV4Z09U",
     "imdb": "tt0088993"
    },
+   "serie": null,
    "id": "dia-dos-mortos-1985-3"
   },
   {
@@ -6758,6 +7560,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 39874
@@ -6792,6 +7595,7 @@
     "trailer": "https://www.youtube.com/watch?v=3TqauDE3Z2A",
     "imdb": "tt0082782"
    },
+   "serie": null,
    "id": "dia-dos-namorados-macabro-1981"
   },
   {
@@ -6809,6 +7613,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 39874
@@ -6843,6 +7648,7 @@
     "trailer": "https://www.youtube.com/watch?v=3TqauDE3Z2A",
     "imdb": "tt0082782"
    },
+   "serie": null,
    "id": "dia-dos-namorados-macabro-1981-2"
   },
   {
@@ -6860,6 +7666,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10772
@@ -6896,6 +7703,7 @@
     "trailer": "https://www.youtube.com/watch?v=w8Ge2hmSTbo",
     "imdb": "tt0060315"
    },
+   "serie": null,
    "id": "django-1966"
   },
   {
@@ -6913,6 +7721,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10772
@@ -6949,6 +7758,7 @@
     "trailer": "https://www.youtube.com/watch?v=w8Ge2hmSTbo",
     "imdb": "tt0060315"
    },
+   "serie": null,
    "id": "django-1966-2"
   },
   {
@@ -6966,6 +7776,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 14510
@@ -7001,6 +7812,7 @@
     "trailer": "https://www.youtube.com/watch?v=1g6zAkYiCOU",
     "imdb": "tt0091083"
    },
+   "serie": null,
    "id": "do-alem-1986"
   },
   {
@@ -7018,6 +7830,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 39895
@@ -7053,6 +7866,7 @@
     "trailer": "https://www.youtube.com/watch?v=_YDP4MDo0gw",
     "imdb": "tt0091671"
    },
+   "serie": null,
    "id": "do-sussurro-ao-grito-1987"
   },
   {
@@ -7070,6 +7884,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29514
@@ -7106,6 +7921,7 @@
     "trailer": "https://www.youtube.com/watch?v=isooRU2d5DQ",
     "imdb": "tt0100827"
    },
+   "serie": null,
    "id": "dois-olhos-satanicos-1990"
   },
   {
@@ -7123,6 +7939,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29514
@@ -7159,6 +7976,7 @@
     "trailer": "https://www.youtube.com/watch?v=isooRU2d5DQ",
     "imdb": "tt0100827"
    },
+   "serie": null,
    "id": "dois-olhos-satanicos-1990-2"
   },
   {
@@ -7176,6 +7994,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11454
@@ -7211,6 +8030,7 @@
     "trailer": "https://www.youtube.com/watch?v=fywNBuzD2SU",
     "imdb": "tt0091474"
    },
+   "serie": null,
    "id": "dragao-vermelho-1986"
   },
   {
@@ -7228,6 +8048,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9533
@@ -7264,6 +8085,7 @@
     "trailer": "https://www.youtube.com/watch?v=f_Iq18xpC6k",
     "imdb": "tt0289765"
    },
+   "serie": null,
    "id": "dragao-vermelho-2002"
   },
   {
@@ -7281,6 +8103,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 138
@@ -7318,6 +8141,7 @@
     "trailer": "https://www.youtube.com/watch?v=sSPNLK1wWaU",
     "imdb": "tt0021814"
    },
+   "serie": null,
    "id": "dracula-1931"
   },
   {
@@ -7335,6 +8159,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 841
@@ -7370,6 +8195,7 @@
     "trailer": "https://www.youtube.com/watch?v=hjRG8kvMFw0",
     "imdb": "tt0087182"
    },
+   "serie": null,
    "id": "duna-1984"
   },
   {
@@ -7387,6 +8213,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 74901
@@ -7423,6 +8250,7 @@
     "trailer": "https://www.youtube.com/watch?v=Gsf6cVTVr-Y",
     "imdb": "tt0314009"
    },
+   "serie": null,
    "id": "durval-discos-2002"
   },
   {
@@ -7440,6 +8268,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 601
@@ -7475,6 +8304,7 @@
     "trailer": "https://www.youtube.com/watch?v=FkT-LM8JxCs",
     "imdb": "tt0083866"
    },
+   "serie": null,
    "id": "e-t-o-extraterrestre-1982"
   },
   {
@@ -7492,6 +8322,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 162
@@ -7527,6 +8358,7 @@
     "trailer": "https://www.youtube.com/watch?v=S8bBjpUBbro",
     "imdb": "tt0099487"
    },
+   "serie": null,
    "id": "edward-maos-de-tesoura-1990"
   },
   {
@@ -7544,6 +8376,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8337
@@ -7579,6 +8412,7 @@
     "trailer": "https://www.youtube.com/watch?v=PeB3vdxF_jM",
     "imdb": "tt0096256"
    },
+   "serie": null,
    "id": "eles-vivem-1988"
   },
   {
@@ -7596,6 +8430,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 839
@@ -7631,6 +8466,7 @@
     "trailer": "https://www.youtube.com/watch?v=Gdk1Igqu05Y",
     "imdb": "tt0067023"
    },
+   "serie": null,
    "id": "encurralado-1971"
   },
   {
@@ -7648,6 +8484,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 43089
@@ -7683,6 +8520,7 @@
     "trailer": "https://www.youtube.com/watch?v=KZSrxld4F8Y",
     "imdb": "tt0083000"
    },
+   "serie": null,
    "id": "enigma-na-estrada-1981"
   },
   {
@@ -7700,6 +8538,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29437
@@ -7733,6 +8572,7 @@
     "trailer": "https://www.youtube.com/watch?v=Fr4ZLdhoQRY",
     "imdb": "tt0076590"
    },
+   "serie": null,
    "id": "enraivecida-na-furia-do-sexo-1977"
   },
   {
@@ -7750,6 +8590,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 628
@@ -7785,6 +8626,7 @@
     "trailer": "https://www.youtube.com/watch?v=qmFYu8x46VY",
     "imdb": "tt0110148"
    },
+   "serie": null,
    "id": "entrevista-com-o-vampiro-1994"
   },
   {
@@ -7802,6 +8644,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 42587
@@ -7836,6 +8679,7 @@
     "trailer": "https://www.youtube.com/watch?v=K_17SUfxI5A",
     "imdb": "tt0065702"
    },
+   "serie": null,
    "id": "eram-os-deuses-astronautas-1970"
   },
   {
@@ -7853,6 +8697,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 31587
@@ -7886,6 +8731,7 @@
     "trailer": "https://www.youtube.com/watch?v=qWwZbb-tl_4",
     "imdb": "tt0070643"
    },
+   "serie": null,
    "id": "espantalho-1973"
   },
   {
@@ -7903,6 +8749,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 48131
@@ -7939,6 +8786,7 @@
     "trailer": "https://www.youtube.com/watch?v=kGq5hVQqD1M",
     "imdb": "tt0078259"
    },
+   "serie": null,
    "id": "estranho-poder-de-matar-1978"
   },
   {
@@ -7956,6 +8804,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 37835
@@ -7992,6 +8841,7 @@
     "trailer": "https://www.youtube.com/watch?v=92YNeYwYuQI",
     "imdb": "tt0080707"
    },
+   "serie": null,
    "id": "exterminador-1-1980"
   },
   {
@@ -8009,6 +8859,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 69343
@@ -8046,6 +8897,7 @@
     "trailer": "https://www.youtube.com/watch?v=AEjSBGKgyc0",
     "imdb": "tt0087229"
    },
+   "serie": null,
    "id": "exterminador-2-1984"
   },
   {
@@ -8063,6 +8915,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 12237
@@ -8096,6 +8949,7 @@
     "trailer": "https://www.youtube.com/watch?v=TXH7T74xdIQ",
     "imdb": "tt0077533"
    },
+   "serie": null,
    "id": "faces-da-morte-1978"
   },
   {
@@ -8113,6 +8967,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1437604
@@ -8133,6 +8988,7 @@
     "trailer": "",
     "imdb": "tt0398052"
    },
+   "serie": null,
    "id": "faces-da-morte-guerra-1999"
   },
   {
@@ -8150,6 +9006,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 15900
@@ -8183,6 +9040,7 @@
     "trailer": "https://www.youtube.com/watch?v=3vgVOWVH68g",
     "imdb": "tt0085518"
    },
+   "serie": null,
    "id": "faces-da-morte-2-1981"
   },
   {
@@ -8200,6 +9058,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 15901
@@ -8231,6 +9090,7 @@
     "trailer": "https://www.youtube.com/watch?v=evWN764PnkI",
     "imdb": "tt0121261"
    },
+   "serie": null,
    "id": "faces-da-morte-3-1985"
   },
   {
@@ -8248,6 +9108,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 15901
@@ -8279,6 +9140,7 @@
     "trailer": "https://www.youtube.com/watch?v=evWN764PnkI",
     "imdb": "tt0121261"
    },
+   "serie": null,
    "id": "faces-da-morte-3-1985-2"
   },
   {
@@ -8296,6 +9158,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 15902
@@ -8324,6 +9187,7 @@
     "trailer": "https://www.youtube.com/watch?v=YB4G59u8ynY",
     "imdb": "tt0121262"
    },
+   "serie": null,
    "id": "faces-da-morte-4-1990"
   },
   {
@@ -8341,6 +9205,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1825
@@ -8376,6 +9241,7 @@
     "trailer": "https://www.youtube.com/watch?v=ywdYRymkxxE",
     "imdb": "tt0093692"
    },
+   "serie": null,
    "id": "falcao-o-campeao-dos-campeoes-1987"
   },
   {
@@ -8393,6 +9259,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 275
@@ -8430,6 +9297,7 @@
     "trailer": "https://www.youtube.com/watch?v=Y4h7NITkNG0",
     "imdb": "tt0116282"
    },
+   "serie": null,
    "id": "fargo-uma-comedia-de-erros-1996"
   },
   {
@@ -8447,6 +9315,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 275
@@ -8484,6 +9353,7 @@
     "trailer": "https://www.youtube.com/watch?v=Y4h7NITkNG0",
     "imdb": "tt0116282"
    },
+   "serie": null,
    "id": "fargo-uma-comedia-de-erros-1996-2"
   },
   {
@@ -8501,6 +9371,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 37936
@@ -8537,6 +9408,7 @@
     "trailer": "https://www.youtube.com/watch?v=GNZE2-bO96A",
     "imdb": "tt0082498"
    },
+   "serie": null,
    "id": "feliz-aniversario-para-mim-1981"
   },
   {
@@ -8554,6 +9426,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 535
@@ -8589,6 +9462,7 @@
     "trailer": "https://www.youtube.com/watch?v=mtMde_5XCFM",
     "imdb": "tt0085549"
    },
+   "serie": null,
    "id": "flashdance-em-ritmo-de-embalo-1983"
   },
   {
@@ -8606,6 +9480,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 763
@@ -8642,6 +9517,7 @@
     "trailer": "https://www.youtube.com/watch?v=Ytg1JFrI2AA",
     "imdb": "tt0103873"
    },
+   "serie": null,
    "id": "fome-animal-1992"
   },
   {
@@ -8659,6 +9535,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 3067
@@ -8694,6 +9571,7 @@
     "trailer": "",
     "imdb": "tt0087288"
    },
+   "serie": null,
    "id": "frankenstein-1984"
   },
   {
@@ -8711,6 +9589,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 3784
@@ -8746,6 +9625,7 @@
     "trailer": "https://www.youtube.com/watch?v=DlY-Rs-cTzQ",
     "imdb": "tt0101912"
    },
+   "serie": null,
    "id": "frankie-johnny-1991"
   },
   {
@@ -8763,6 +9643,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 6976
@@ -8798,6 +9679,7 @@
     "trailer": "https://www.youtube.com/watch?v=j1AEGHyD7rg",
     "imdb": "tt0067983"
    },
+   "serie": null,
    "id": "fabula-macabra-1971"
   },
   {
@@ -8815,22 +9697,29 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1722280
    },
    "filme": {
-    "sinopse": "",
+    "sinopse": "Coletânea de contos de fada da Hanna-Barbera. Em Cinderellastone (Os Flintstones), Fred sonha que é a Cinderela e recebe a visita de uma atrapalhada fada madrinha. Olho Vivo e Faro Fino enfrentam o gigante do pé de feijão, e a Tartaruga Touché faz de tudo para salvar a vovozinha. A fita traz ainda Peter Potamus e um jogo de perguntas sobre desenhos animados.",
     "direcao": [],
     "roteiro": [],
     "elenco": [],
-    "generos": [],
-    "minutos": 78,
-    "paises": [],
-    "classificacao": "",
+    "generos": [
+     "Animação",
+     "Família"
+    ],
+    "minutos": 60,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "L",
     "trailer": "",
     "imdb": ""
    },
+   "serie": null,
    "id": "fabulas-fantasticas-1989"
   },
   {
@@ -8848,6 +9737,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 85149
@@ -8881,6 +9771,7 @@
     "trailer": "",
     "imdb": "tt0130487"
    },
+   "serie": null,
    "id": "furia-assassina-a-fera-da-floresta-1988"
   },
   {
@@ -8898,6 +9789,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1587
@@ -8933,6 +9825,7 @@
     "trailer": "https://www.youtube.com/watch?v=wpSGFets1oM",
     "imdb": "tt0108550"
    },
+   "serie": null,
    "id": "gilbert-grape-aprendiz-de-sonhador-1993"
   },
   {
@@ -8950,6 +9843,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11368
@@ -8986,6 +9880,7 @@
     "trailer": "https://www.youtube.com/watch?v=CO54LvO26zs",
     "imdb": "tt0086979"
    },
+   "serie": null,
    "id": "gosto-de-sangue-1984"
   },
   {
@@ -9003,6 +9898,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 927
@@ -9038,6 +9934,7 @@
     "trailer": "https://www.youtube.com/watch?v=-14d51QTVjo",
     "imdb": "tt0087363"
    },
+   "serie": null,
    "id": "gremlins-1-1984"
   },
   {
@@ -9055,6 +9952,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 928
@@ -9090,6 +9988,7 @@
     "trailer": "https://www.youtube.com/watch?v=Aamzs_Wn91U",
     "imdb": "tt0099700"
    },
+   "serie": null,
    "id": "gremlins-2-a-nova-turma-1990"
   },
   {
@@ -9107,6 +10006,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 42594
@@ -9141,6 +10041,7 @@
     "trailer": "https://www.youtube.com/watch?v=BsRfJuGM518",
     "imdb": "tt0064949"
    },
+   "serie": null,
    "id": "grite-grite-outra-vez-1970"
   },
   {
@@ -9158,6 +10059,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11298
@@ -9192,6 +10094,7 @@
     "trailer": "https://www.youtube.com/watch?v=24l2CKEo3Bg",
     "imdb": "tt0082533"
    },
+   "serie": null,
    "id": "grito-de-horror-1981"
   },
   {
@@ -9209,6 +10112,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9626
@@ -9247,6 +10151,7 @@
     "trailer": "https://www.youtube.com/watch?v=NKVXgPeLAe0",
     "imdb": "tt0089893"
    },
+   "serie": null,
    "id": "guerreiros-de-fogo-1985"
   },
   {
@@ -9264,6 +10169,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9540
@@ -9300,6 +10206,7 @@
     "trailer": "https://www.youtube.com/watch?v=-ZHbu3msmes",
     "imdb": "tt0094964"
    },
+   "serie": null,
    "id": "gemeos-morbida-semelhanca-1988"
   },
   {
@@ -9317,6 +10224,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9540
@@ -9353,6 +10261,7 @@
     "trailer": "https://www.youtube.com/watch?v=-ZHbu3msmes",
     "imdb": "tt0094964"
    },
+   "serie": null,
    "id": "gemeos-morbida-semelhanca-1988-2"
   },
   {
@@ -9370,6 +10279,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2453
@@ -9404,6 +10314,7 @@
     "trailer": "https://www.youtube.com/watch?v=D55_Ba3Ktls",
     "imdb": "tt0102005"
    },
+   "serie": null,
    "id": "harley-davidson-and-the-marlboro-man-1991"
   },
   {
@@ -9421,6 +10332,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11827
@@ -9468,6 +10380,7 @@
     "trailer": "https://www.youtube.com/watch?v=-Fvzpl5wTPo",
     "imdb": "tt0082509"
    },
+   "serie": null,
    "id": "heavy-metal-universo-em-fantasia-1981"
   },
   {
@@ -9485,6 +10398,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9064
@@ -9520,6 +10434,7 @@
     "trailer": "https://www.youtube.com/watch?v=WdiWUPOYL-k",
     "imdb": "tt0095294"
    },
+   "serie": null,
    "id": "hellraiser-ii-1988"
   },
   {
@@ -9537,6 +10452,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11569
@@ -9571,6 +10487,7 @@
     "trailer": "https://www.youtube.com/watch?v=xAfuI7vQChw",
     "imdb": "tt0104409"
    },
+   "serie": null,
    "id": "hellraiser-iii-1992"
   },
   {
@@ -9588,6 +10505,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 24634
@@ -9623,6 +10541,7 @@
     "trailer": "https://www.youtube.com/watch?v=p2UlwI-7etc",
     "imdb": "tt0082449"
    },
+   "serie": null,
    "id": "historia-de-fantasmas-1981"
   },
   {
@@ -9640,6 +10559,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1927
@@ -9678,6 +10598,7 @@
     "trailer": "https://www.youtube.com/watch?v=2ErnLuJKQA4",
     "imdb": "tt0286716"
    },
+   "serie": null,
    "id": "hulk-2003"
   },
   {
@@ -9695,6 +10616,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 144938
@@ -9730,6 +10652,7 @@
     "trailer": "",
     "imdb": "tt0113398"
    },
+   "serie": null,
    "id": "infiltrator-em-busca-da-verdade-1995"
   },
   {
@@ -9747,6 +10670,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "tv",
     "id": 47510
@@ -9782,6 +10706,7 @@
     "trailer": "https://www.youtube.com/watch?v=V11uQlOZ210",
     "imdb": "tt0095388"
    },
+   "serie": null,
    "id": "jack-o-estripador-1988"
   },
   {
@@ -9799,6 +10724,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 347114
@@ -9830,6 +10756,7 @@
     "trailer": "",
     "imdb": "tt0401535"
    },
+   "serie": null,
    "id": "jackass-cara-de-pau-volume-2-2004"
   },
   {
@@ -9847,6 +10774,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 347115
@@ -9878,6 +10806,7 @@
     "trailer": "",
     "imdb": "tt10091940"
    },
+   "serie": null,
    "id": "jackass-cara-de-pau-volume-3-2002"
   },
   {
@@ -9895,6 +10824,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9012
@@ -9948,13 +10878,14 @@
     "trailer": "https://www.youtube.com/watch?v=dCp40n0T11Y",
     "imdb": "tt0322802"
    },
+   "serie": null,
    "id": "jackass-o-filme-2002"
   },
   {
    "midia": "VHS",
    "titulo": "João e Maria",
-   "original": "",
-   "ano": null,
+   "original": "Hansel & Gretel",
+   "ano": 1997,
    "distribuidoras": [
     "NewYork Filmes"
    ],
@@ -9965,8 +10896,42 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 117150
+   },
+   "filme": {
+    "sinopse": "Uma emocionante história baseada no conto de fadas original alemão dos irmãos Grimm, onde um menino e sua irmã, na tentativa de resgatar seus amigos que foram levados pela Bruxa má para a floresta proibida, acabam se perdendo no caminho. Eles são ajudados na floresta por animais e uma família de bruxas boas, mas mesmo assim, também são capturados pela bruxa má. Uma história excelente com um final cheio de surpresas.",
+    "direcao": [
+     "Ryszard Słapczyński"
+    ],
+    "roteiro": [
+     "Jacob Grimm",
+     "Leonard Lee",
+     "Roz Phillips",
+     "Roddy Lee",
+     "Wilhelm Grimm"
+    ],
+    "elenco": [
+     "Caz Adams",
+     "Paul Johnstone",
+     "Joanna Moore"
+    ],
+    "generos": [
+     "Família",
+     "Animação",
+     "Aventura"
+    ],
+    "minutos": 49,
+    "paises": [
+     "Austrália"
+    ],
+    "classificacao": "",
+    "trailer": "",
+    "imdb": "tt1460002"
+   },
+   "serie": null,
    "id": "joao-e-maria"
   },
   {
@@ -9984,6 +10949,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 19120
@@ -10023,6 +10989,7 @@
     "trailer": "https://www.youtube.com/watch?v=_BlkrwYJFgI",
     "imdb": "tt0059229"
    },
+   "serie": null,
    "id": "julieta-dos-espiritos-1965"
   },
   {
@@ -10040,6 +11007,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 329
@@ -10075,6 +11043,7 @@
     "trailer": "https://www.youtube.com/watch?v=f9ch9_52pSk",
     "imdb": "tt0107290"
    },
+   "serie": null,
    "id": "jurassic-park-o-parque-dos-dinossauros-1993"
   },
   {
@@ -10092,6 +11061,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 329
@@ -10127,6 +11097,7 @@
     "trailer": "https://www.youtube.com/watch?v=f9ch9_52pSk",
     "imdb": "tt0107290"
    },
+   "serie": null,
    "id": "jurassic-park-o-parque-dos-dinossauros-1993-2"
   },
   {
@@ -10144,6 +11115,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 6609
@@ -10182,6 +11154,7 @@
     "trailer": "",
     "imdb": "tt0074740"
    },
+   "serie": null,
    "id": "keoma-1976"
   },
   {
@@ -10199,6 +11172,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 902
@@ -10240,6 +11214,7 @@
     "trailer": "https://www.youtube.com/watch?v=F-F3Fz6DadE",
     "imdb": "tt0112682"
    },
+   "serie": null,
    "id": "ladrao-de-sonhos-1995"
   },
   {
@@ -10257,6 +11232,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 100051
@@ -10291,6 +11267,7 @@
     "trailer": "https://www.youtube.com/watch?v=DF0syKM-P2o",
     "imdb": "tt0099373"
    },
+   "serie": null,
    "id": "ladroes-de-sepultura-1988"
   },
   {
@@ -10308,6 +11285,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 6520
@@ -10344,6 +11322,7 @@
     "trailer": "https://www.youtube.com/watch?v=zO1_r6slUlk",
     "imdb": "tt0113071"
    },
+   "serie": null,
    "id": "lancelot-o-primeiro-cavaleiro-1995"
   },
   {
@@ -10360,10 +11339,12 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
+   "filmow": "https://filmow.com/lendas-do-alem-tumulo-t108834/",
+   "discogs": "",
    "tmdb": {
     "tipo": "tv",
-    "id": 2391
+    "id": 2391,
+    "temporada": 1
    },
    "filme": {
     "sinopse": "Cada episódio conta uma história individual, apresentada pelo Guardião da Cripta. O guardião aparece no início e no final de cada episódio como uma espécie de alívio cômico, contando a essência da história e fazendo diversas tiradas sarcásticas relacionadas ao tema.",
@@ -10388,6 +11369,32 @@
     "trailer": "https://www.youtube.com/watch?v=LSwkCskbvzQ",
     "imdb": "tt0096708"
    },
+   "serie": {
+    "id": 2391,
+    "temporadas": [
+     1
+    ],
+    "episodios": [
+     {
+      "titulo": "A Obsessão do Carrasco",
+      "original": "The Man Who Was Death",
+      "temporada": 1,
+      "numero": 1
+     },
+     {
+      "titulo": "A Maldição do Natal",
+      "original": "And All Through the House",
+      "temporada": 1,
+      "numero": 2
+     },
+     {
+      "titulo": "A Poção Satânica",
+      "original": "Dig That Cat... He's Real Gone",
+      "temporada": 1,
+      "numero": 3
+     }
+    ]
+   },
    "id": "lendas-do-alem-tumulo-1989"
   },
   {
@@ -10405,6 +11412,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1700
@@ -10439,6 +11447,7 @@
     "trailer": "https://www.youtube.com/watch?v=qM20YWFOGgY",
     "imdb": "tt0100157"
    },
+   "serie": null,
    "id": "louca-obsessao-1990"
   },
   {
@@ -10456,6 +11465,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 106083
@@ -10490,6 +11500,7 @@
     "trailer": "https://www.youtube.com/watch?v=9s4E9nrOFZw",
     "imdb": "tt0095659"
    },
+   "serie": null,
    "id": "loucademia-funeraria-1988"
   },
   {
@@ -10507,6 +11518,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40058
@@ -10540,6 +11552,7 @@
     "trailer": "https://www.youtube.com/watch?v=6lxF5KZIbLo",
     "imdb": "tt0103898"
    },
+   "serie": null,
    "id": "lua-sangrenta-1992"
   },
   {
@@ -10557,6 +11570,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2115
@@ -10591,6 +11605,7 @@
     "trailer": "https://www.youtube.com/watch?v=iiaPL17889A",
     "imdb": "tt0093415"
    },
+   "serie": null,
    "id": "luz-da-fama-1987"
   },
   {
@@ -10608,6 +11623,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 157761
@@ -10644,6 +11660,7 @@
     "trailer": "",
     "imdb": "tt0093446"
    },
+   "serie": null,
    "id": "luzes-distantes-1987"
   },
   {
@@ -10661,6 +11678,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 36271
@@ -10697,6 +11715,7 @@
     "trailer": "",
     "imdb": "tt0116770"
    },
+   "serie": null,
    "id": "lingua-assassina-1996"
   },
   {
@@ -10714,6 +11733,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 68173
@@ -10749,6 +11769,7 @@
     "trailer": "https://www.youtube.com/watch?v=t0XqoeIOeVs",
     "imdb": "tt0064616"
    },
+   "serie": null,
    "id": "macunaima-1969"
   },
   {
@@ -10766,6 +11787,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11177
@@ -10799,6 +11821,7 @@
     "trailer": "https://www.youtube.com/watch?v=hEt-7A3EugY",
     "imdb": "tt0089560"
    },
+   "serie": null,
    "id": "marcas-do-destino-1985"
   },
   {
@@ -10816,6 +11839,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 75
@@ -10851,6 +11875,7 @@
     "trailer": "https://www.youtube.com/watch?v=kTxmxlxg90E",
     "imdb": "tt0116996"
    },
+   "serie": null,
    "id": "marte-ataca-1996"
   },
   {
@@ -10868,6 +11893,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 85160
@@ -10901,6 +11927,7 @@
     "trailer": "https://www.youtube.com/watch?v=uN5YZpCegm4",
     "imdb": "tt0093990"
    },
+   "serie": null,
    "id": "matadouro-1987"
   },
   {
@@ -10918,6 +11945,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 17923
@@ -10952,6 +11980,7 @@
     "trailer": "https://www.youtube.com/watch?v=xJX4_I8jWFw",
     "imdb": "tt0085918"
    },
+   "serie": null,
    "id": "mausoleu-1983"
   },
   {
@@ -10969,6 +11998,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 232474
@@ -11004,6 +12034,7 @@
     "trailer": "",
     "imdb": "tt0233065"
    },
+   "serie": null,
    "id": "mazzaropi-jecao-um-fofoqueiro-no-ceu-1977"
   },
   {
@@ -11021,6 +12052,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 192918
@@ -11054,6 +12086,7 @@
     "trailer": "",
     "imdb": "tt0191209"
    },
+   "serie": null,
    "id": "mazzaropi-o-jeca-macumbeiro-1974"
   },
   {
@@ -11071,6 +12104,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 192915
@@ -11106,6 +12140,7 @@
     "trailer": "",
     "imdb": "tt0191585"
    },
+   "serie": null,
    "id": "mazzaropi-tristeza-do-jeca-1961"
   },
   {
@@ -11123,6 +12158,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 232530
@@ -11158,6 +12194,7 @@
     "trailer": "",
     "imdb": "tt0236817"
    },
+   "serie": null,
    "id": "mazzaropi-uma-pistola-para-djeca-1970"
   },
   {
@@ -11175,6 +12212,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1878
@@ -11213,6 +12251,7 @@
     "trailer": "https://www.youtube.com/watch?v=Rx-EsbhLZLQ",
     "imdb": "tt0120669"
    },
+   "serie": null,
    "id": "medo-e-delirio-1998"
   },
   {
@@ -11230,6 +12269,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 12619
@@ -11265,6 +12305,7 @@
     "trailer": "https://www.youtube.com/watch?v=PGdlArQiXFo",
     "imdb": "tt0175526"
    },
+   "serie": null,
    "id": "medo-em-cherry-falls-1999"
   },
   {
@@ -11281,9 +12322,73 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/meia-noite-a-hora-exata-da-morte-t205351/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "tv",
+    "id": 1386
+   },
+   "filme": {
+    "sinopse": "",
+    "direcao": [],
+    "roteiro": [
+     "George A. Romero"
+    ],
+    "elenco": [
+     "Paul Sparer"
+    ],
+    "generos": [
+     "Drama",
+     "Sci-Fi & Fantasy"
+    ],
+    "minutos": 20,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "",
+    "trailer": "",
+    "imdb": "tt0086814"
+   },
+   "serie": {
+    "id": 1386,
+    "temporadas": [
+     2,
+     3,
+     4
+    ],
+    "episodios": [
+     {
+      "titulo": "",
+      "original": "Baker's Dozen",
+      "temporada": 3,
+      "numero": 9
+     },
+     {
+      "titulo": "",
+      "original": "Let the Games Begin",
+      "temporada": 3,
+      "numero": 21
+     },
+     {
+      "titulo": "",
+      "original": "The Unhappy Medium",
+      "temporada": 2,
+      "numero": 22
+     },
+     {
+      "titulo": "",
+      "original": "Black Widows",
+      "temporada": 3,
+      "numero": 6
+     },
+     {
+      "titulo": "",
+      "original": "Beetles",
+      "temporada": 4,
+      "numero": 1
+     }
+    ]
+   },
    "id": "meia-noite-a-hora-exata-da-morte-1996"
   },
   {
@@ -11301,6 +12406,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 226
@@ -11336,6 +12442,7 @@
     "trailer": "https://www.youtube.com/watch?v=uxWt9rxNzjg",
     "imdb": "tt0171804"
    },
+   "serie": null,
    "id": "meninos-nao-choram-1999"
   },
   {
@@ -11353,6 +12460,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 19
@@ -11388,6 +12496,7 @@
     "trailer": "https://www.youtube.com/watch?v=GrFBId1b8U0",
     "imdb": "tt0017136"
    },
+   "serie": null,
    "id": "metropolis-1927"
   },
   {
@@ -11405,6 +12514,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 21291
@@ -11438,6 +12548,7 @@
     "trailer": "https://www.youtube.com/watch?v=5_kuWCNT258",
     "imdb": "tt0097142"
    },
+   "serie": null,
    "id": "meu-pai-uma-licao-de-vida-1989"
   },
   {
@@ -11454,9 +12565,30 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/mickey-e-seus-amigos-t64826/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 613852
+   },
+   "filme": {
+    "sinopse": "",
+    "direcao": [],
+    "roteiro": [],
+    "elenco": [],
+    "generos": [
+     "Família",
+     "Animação"
+    ],
+    "minutos": null,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "",
+    "trailer": "",
+    "imdb": ""
+   },
+   "serie": null,
    "id": "mickey-e-seus-amigos"
   },
   {
@@ -11474,6 +12606,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 45450
@@ -11510,6 +12643,7 @@
     "trailer": "https://www.youtube.com/watch?v=2CP5822jI4M",
     "imdb": "tt0091229"
    },
+   "serie": null,
    "id": "missao-vinganca-1986"
   },
   {
@@ -11527,6 +12661,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 222940
@@ -11564,6 +12699,7 @@
     "trailer": "",
     "imdb": "tt0113826"
    },
+   "serie": null,
    "id": "misterios-da-mente-1996"
   },
   {
@@ -11581,6 +12717,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 762
@@ -11622,6 +12759,7 @@
     "trailer": "https://www.youtube.com/watch?v=4b52A3sKz-I",
     "imdb": "tt0071853"
    },
+   "serie": null,
    "id": "monty-python-em-busca-do-calice-sagrado-1975"
   },
   {
@@ -11639,6 +12777,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10496
@@ -11674,6 +12813,7 @@
     "trailer": "https://www.youtube.com/watch?v=nlgeu8SxoQI",
     "imdb": "tt0200469"
    },
+   "serie": null,
    "id": "morcegos-1999"
   },
   {
@@ -11691,6 +12831,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 44859
@@ -11725,6 +12866,7 @@
     "trailer": "https://www.youtube.com/watch?v=7sflpMUErRI",
     "imdb": "tt0087746"
    },
+   "serie": null,
    "id": "mortuary-1982"
   },
   {
@@ -11742,6 +12884,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 28494
@@ -11778,6 +12921,7 @@
     "trailer": "",
     "imdb": "tt0119588"
    },
+   "serie": null,
    "id": "museu-de-horrores-1997"
   },
   {
@@ -11795,6 +12939,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 71838
@@ -11830,6 +12975,7 @@
     "trailer": "https://www.youtube.com/watch?v=5D4mdEL5Fts",
     "imdb": "tt0090169"
    },
+   "serie": null,
    "id": "na-rota-do-perigo-1986"
   },
   {
@@ -11847,6 +12993,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 20591
@@ -11880,6 +13027,7 @@
     "trailer": "https://www.youtube.com/watch?v=ZcrgoTApMwQ",
     "imdb": "tt0291833"
    },
+   "serie": null,
    "id": "nascido-do-inferno-2001"
   },
   {
@@ -11897,6 +13045,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 32998
@@ -11936,6 +13085,7 @@
     "trailer": "https://www.youtube.com/watch?v=rGxIJF3qwIs",
     "imdb": "tt0107664"
    },
+   "serie": null,
    "id": "necronomicon-o-livro-proibido-dos-mortos-1993"
   },
   {
@@ -11953,6 +13103,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8738
@@ -11991,6 +13142,7 @@
     "trailer": "https://www.youtube.com/watch?v=YD-RVjtyuCA",
     "imdb": "tt0080736"
    },
+   "serie": null,
    "id": "nimitz-de-volta-ao-inferno-1980"
   },
   {
@@ -12008,6 +13160,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 48291
@@ -12042,6 +13195,7 @@
     "trailer": "https://www.youtube.com/watch?v=UPIKUlcodsQ",
     "imdb": "tt0101675"
    },
+   "serie": null,
    "id": "no-silencio-do-espaco-1991"
   },
   {
@@ -12059,6 +13213,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40088
@@ -12093,6 +13248,7 @@
     "trailer": "https://www.youtube.com/watch?v=Ba-rB9HLDxc",
     "imdb": "tt0097135"
    },
+   "serie": null,
    "id": "noite-de-agonia-1989"
   },
   {
@@ -12110,6 +13266,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 28377
@@ -12144,6 +13301,7 @@
     "trailer": "https://www.youtube.com/watch?v=h-rqhsjuoow",
     "imdb": "tt0082511"
    },
+   "serie": null,
    "id": "noite-infernal-1981"
   },
   {
@@ -12161,6 +13319,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 28377
@@ -12195,6 +13354,7 @@
     "trailer": "https://www.youtube.com/watch?v=h-rqhsjuoow",
     "imdb": "tt0082511"
    },
+   "serie": null,
    "id": "noite-infernal-1981-2"
   },
   {
@@ -12212,6 +13372,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 19426
@@ -12251,6 +13412,7 @@
     "trailer": "https://www.youtube.com/watch?v=nG91owD7UjM",
     "imdb": "tt0050783"
    },
+   "serie": null,
    "id": "noites-de-cabiria-1957"
   },
   {
@@ -12268,6 +13430,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 653
@@ -12302,6 +13465,7 @@
     "trailer": "https://www.youtube.com/watch?v=npxhdRMYHy0",
     "imdb": "tt0013442"
    },
+   "serie": null,
    "id": "nosferatu-1922"
   },
   {
@@ -12319,6 +13483,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 89535
@@ -12353,6 +13518,7 @@
     "trailer": "https://www.youtube.com/watch?v=8H549EH90W4",
     "imdb": "tt0100254"
    },
+   "serie": null,
    "id": "nunca-chame-o-demonio-1989"
   },
   {
@@ -12370,6 +13536,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 946317
@@ -12399,6 +13566,7 @@
     "trailer": "",
     "imdb": "tt0115453"
    },
+   "serie": null,
    "id": "o-abominavel-homem-das-neves-1996"
   },
   {
@@ -12416,6 +13584,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 170885
@@ -12452,6 +13621,7 @@
     "trailer": "",
     "imdb": "tt0090649"
    },
+   "serie": null,
    "id": "o-aniquilador-1986"
   },
   {
@@ -12469,6 +13639,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 78546
@@ -12505,6 +13676,7 @@
     "trailer": "https://www.youtube.com/watch?v=YeYr6YuqvDY",
     "imdb": "tt0071150"
    },
+   "serie": null,
    "id": "o-anticristo-1974"
   },
   {
@@ -12523,6 +13695,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2182
@@ -12561,6 +13734,7 @@
     "trailer": "https://www.youtube.com/watch?v=zvYKOX5XMpI",
     "imdb": "tt0080391"
    },
+   "serie": null,
    "id": "o-ataque-dos-tomates-assassinos-1978"
   },
   {
@@ -12579,6 +13753,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2182
@@ -12617,6 +13792,7 @@
     "trailer": "https://www.youtube.com/watch?v=zvYKOX5XMpI",
     "imdb": "tt0080391"
    },
+   "serie": null,
    "id": "o-ataque-dos-tomates-assassinos-1978-2"
   },
   {
@@ -12634,6 +13810,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 186738
@@ -12668,6 +13845,7 @@
     "trailer": "https://www.youtube.com/watch?v=5d1C2sMbYNo",
     "imdb": "tt0144782"
    },
+   "serie": null,
    "id": "o-bandido-da-luz-vermelha-1968"
   },
   {
@@ -12685,6 +13863,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9431
@@ -12720,6 +13899,7 @@
     "trailer": "https://www.youtube.com/watch?v=WGe7kfi0lZA",
     "imdb": "tt0117826"
    },
+   "serie": null,
    "id": "o-bordel-de-sangue-1996"
   },
   {
@@ -12737,6 +13917,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9495
@@ -12773,6 +13954,7 @@
     "trailer": "https://www.youtube.com/watch?v=Ltzov6nhud0",
     "imdb": "tt0109506"
    },
+   "serie": null,
    "id": "o-corvo-1994"
   },
   {
@@ -12790,6 +13972,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11417
@@ -12825,6 +14008,7 @@
     "trailer": "https://www.youtube.com/watch?v=7Qei7UP4BQU",
     "imdb": "tt0087622"
    },
+   "serie": null,
    "id": "o-elevador-assassino-1983"
   },
   {
@@ -12842,6 +14026,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1091
@@ -12877,6 +14062,7 @@
     "trailer": "https://www.youtube.com/watch?v=GigeANz21rk",
     "imdb": "tt0084787"
    },
+   "serie": null,
    "id": "o-enigma-de-outro-mundo-1982"
   },
   {
@@ -12894,6 +14080,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1396
@@ -12929,6 +14116,7 @@
     "trailer": "https://www.youtube.com/watch?v=S2U9TXmYJ94",
     "imdb": "tt0072443"
    },
+   "serie": null,
    "id": "o-espelho-1975"
   },
   {
@@ -12946,6 +14134,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11586
@@ -12980,6 +14169,7 @@
     "trailer": "https://www.youtube.com/watch?v=h_ZEfvMdS2g",
     "imdb": "tt0076009"
    },
+   "serie": null,
    "id": "o-exorcista-ii-o-herege-1977"
   },
   {
@@ -12997,6 +14187,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 218
@@ -13034,6 +14225,7 @@
     "trailer": "https://www.youtube.com/watch?v=nGrW-OR2uDk",
     "imdb": "tt0088247"
    },
+   "serie": null,
    "id": "o-exterminador-do-futuro-1-1984"
   },
   {
@@ -13051,6 +14243,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 280
@@ -13088,6 +14281,7 @@
     "trailer": "https://www.youtube.com/watch?v=hRrNL9bRPz0",
     "imdb": "tt0103064"
    },
+   "serie": null,
    "id": "o-exterminador-do-futuro-2-o-julgamento-final-1991"
   },
   {
@@ -13105,6 +14299,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 296
@@ -13143,6 +14338,7 @@
     "trailer": "https://www.youtube.com/watch?v=ysQizA7Una8",
     "imdb": "tt0181852"
    },
+   "serie": null,
    "id": "o-exterminador-do-futuro-3-a-rebeliao-das-maquinas-2003"
   },
   {
@@ -13160,6 +14356,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10406
@@ -13193,6 +14390,7 @@
     "trailer": "https://www.youtube.com/watch?v=1xkTN1Z1rTQ",
     "imdb": "tt0104187"
    },
+   "serie": null,
    "id": "o-homem-da-california-1992"
   },
   {
@@ -13210,6 +14408,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 166184
@@ -13243,6 +14442,7 @@
     "trailer": "",
     "imdb": "tt0178585"
    },
+   "serie": null,
    "id": "o-homem-que-virou-suco-1980"
   },
   {
@@ -13259,9 +14459,63 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/o-horror-faz-ronda-na-noite-t33378/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "tv",
+    "id": 2391
+   },
+   "filme": {
+    "sinopse": "Cada episódio conta uma história individual, apresentada pelo Guardião da Cripta. O guardião aparece no início e no final de cada episódio como uma espécie de alívio cômico, contando a essência da história e fazendo diversas tiradas sarcásticas relacionadas ao tema.",
+    "direcao": [],
+    "roteiro": [
+     "William M. Gaines",
+     "Steven Dodd"
+    ],
+    "elenco": [
+     "John Kassir"
+    ],
+    "generos": [
+     "Comédia",
+     "Mistério",
+     "Sci-Fi & Fantasy"
+    ],
+    "minutos": null,
+    "paises": [
+     "Estados Unidos"
+    ],
+    "classificacao": "16",
+    "trailer": "https://www.youtube.com/watch?v=LSwkCskbvzQ",
+    "imdb": "tt0096708"
+   },
+   "serie": {
+    "id": 2391,
+    "temporadas": [
+     3,
+     4,
+     5
+    ],
+    "episodios": [
+     {
+      "titulo": "Dupla Personalidade",
+      "original": "Split Personality",
+      "temporada": 4,
+      "numero": 11
+     },
+     {
+      "titulo": "A Vingança",
+      "original": "People Who Live in Brass Hearses",
+      "temporada": 5,
+      "numero": 5
+     },
+     {
+      "titulo": "A Pérola da Morte",
+      "original": "Dead Wait",
+      "temporada": 3,
+      "numero": 6
+     }
+    ]
+   },
    "id": "o-horror-faz-ronda-na-noite-1994"
   },
   {
@@ -13278,9 +14532,66 @@
    "conservacao": "",
    "local": "",
    "observacoes": "",
-   "filmow": "",
-   "tmdb": null,
-   "filme": null,
+   "filmow": "https://filmow.com/o-horror-nosso-de-cada-dia-t123201/",
+   "discogs": "",
+   "tmdb": {
+    "tipo": "movie",
+    "id": 473544
+   },
+   "filme": {
+    "sinopse": "",
+    "direcao": [
+     "Stephen Hopkins",
+     "Steven E. de Souza",
+     "Tom Hanks"
+    ],
+    "roteiro": [],
+    "elenco": [
+     "Kyle MacLachlan",
+     "Beau Bridges",
+     "Treat Williams",
+     "George DelHoyo",
+     "Tony Goldwyn",
+     "Frances Sternhagen",
+     "Henry Gibson",
+     "Tom Hanks"
+    ],
+    "generos": [
+     "Terror"
+    ],
+    "minutos": 90,
+    "paises": [],
+    "classificacao": "",
+    "trailer": "",
+    "imdb": "tt0096708"
+   },
+   "serie": {
+    "id": 2391,
+    "temporadas": [
+     3,
+     4
+    ],
+    "episodios": [
+     {
+      "titulo": "Vida Pós-Morte",
+      "original": "Abra Cadaver",
+      "temporada": 3,
+      "numero": 4
+     },
+     {
+      "titulo": "A Hora do Abutre",
+      "original": "Carrion Death",
+      "temporada": 3,
+      "numero": 2
+     },
+     {
+      "titulo": "De Núpcias com a Morte",
+      "original": "None But the Lonely Heart",
+      "temporada": 4,
+      "numero": 1
+     }
+    ]
+   },
    "id": "o-horror-nosso-de-cada-dia-1994"
   },
   {
@@ -13298,6 +14609,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40231
@@ -13332,6 +14644,7 @@
     "trailer": "https://www.youtube.com/watch?v=nP_fNc5lzZk",
     "imdb": "tt0076191"
    },
+   "serie": null,
    "id": "o-incrivel-homem-que-derreteu-1977"
   },
   {
@@ -13349,6 +14662,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 30497
@@ -13383,6 +14697,7 @@
     "trailer": "https://www.youtube.com/watch?v=iSxFeBdcqeE",
     "imdb": "tt0072271"
    },
+   "serie": null,
    "id": "o-massacre-da-serra-eletrica-1-1974"
   },
   {
@@ -13400,6 +14715,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 16337
@@ -13434,6 +14750,7 @@
     "trailer": "https://www.youtube.com/watch?v=cJi0AOSoKXA",
     "imdb": "tt0092076"
    },
+   "serie": null,
    "id": "o-massacre-da-serra-eletrica-2-1986"
   },
   {
@@ -13451,6 +14768,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 16337
@@ -13485,6 +14803,7 @@
     "trailer": "https://www.youtube.com/watch?v=cJi0AOSoKXA",
     "imdb": "tt0092076"
    },
+   "serie": null,
    "id": "o-massacre-da-serra-eletrica-2-1986-2"
   },
   {
@@ -13502,6 +14821,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 25018
@@ -13536,6 +14856,7 @@
     "trailer": "https://www.youtube.com/watch?v=bVvIK3Esgsc",
     "imdb": "tt0099994"
    },
+   "serie": null,
    "id": "o-massacre-da-serra-eletrica-3-1990"
   },
   {
@@ -13553,6 +14874,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 16780
@@ -13588,6 +14910,7 @@
     "trailer": "https://www.youtube.com/watch?v=jmyDMs3ec5w",
     "imdb": "tt0110978"
    },
+   "serie": null,
    "id": "o-massacre-da-serra-eletrica-4-1994"
   },
   {
@@ -13605,6 +14928,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9373
@@ -13638,6 +14962,7 @@
     "trailer": "https://www.youtube.com/watch?v=y2NDtxcE2DY",
     "imdb": "tt0324216"
    },
+   "serie": null,
    "id": "o-massacre-da-serra-eletrica-5-2003"
   },
   {
@@ -13655,6 +14980,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 848
@@ -13690,6 +15016,7 @@
     "trailer": "https://www.youtube.com/watch?v=vWVJr7JbJZc",
     "imdb": "tt0082288"
    },
+   "serie": null,
    "id": "o-matador-de-dragoes-1981"
   },
   {
@@ -13707,6 +15034,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 146541
@@ -13743,6 +15071,7 @@
     "trailer": "",
     "imdb": "tt0139467"
    },
+   "serie": null,
    "id": "o-misterio-de-robin-hood-1990"
   },
   {
@@ -13760,6 +15089,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40451
@@ -13795,6 +15125,7 @@
     "trailer": "https://www.youtube.com/watch?v=2tUmqd7O0Tk",
     "imdb": "tt0124014"
    },
+   "serie": null,
    "id": "o-mutilador-1984"
   },
   {
@@ -13812,6 +15143,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 536519
@@ -13843,6 +15175,7 @@
     "trailer": "",
     "imdb": "tt0171855"
    },
+   "serie": null,
    "id": "o-outro-lado-de-lisa-brandon-1990"
   },
   {
@@ -13860,6 +15193,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 25155
@@ -13895,6 +15229,7 @@
     "trailer": "https://www.youtube.com/watch?v=V2qnxSgGaOM",
     "imdb": "tt0094035"
    },
+   "serie": null,
    "id": "o-padrasto-1987"
   },
   {
@@ -13912,6 +15247,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 390540
@@ -13941,6 +15277,7 @@
     "trailer": "",
     "imdb": "tt0121864"
    },
+   "serie": null,
    "id": "o-pior-de-faces-da-morte-1987"
   },
   {
@@ -13958,6 +15295,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 6476
@@ -13992,6 +15330,7 @@
     "trailer": "https://www.youtube.com/watch?v=eb1nIFn_EQE",
     "imdb": "tt0074553"
    },
+   "serie": null,
    "id": "o-proscrito-e-a-dama-1976"
   },
   {
@@ -14009,6 +15348,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 20465
@@ -14042,6 +15382,7 @@
     "trailer": "https://www.youtube.com/watch?v=BMoozoM84jU",
     "imdb": "tt0092576"
    },
+   "serie": null,
    "id": "o-passaro-sangrento-1987"
   },
   {
@@ -14059,6 +15400,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 67617
@@ -14094,6 +15436,7 @@
     "trailer": "",
     "imdb": "tt0114212"
    },
+   "serie": null,
    "id": "o-quatrilho-1995"
   },
   {
@@ -14111,6 +15454,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27607
@@ -14146,6 +15490,7 @@
     "trailer": "https://www.youtube.com/watch?v=VVDxDXq1VEY",
     "imdb": "tt0098068"
    },
+   "serie": null,
    "id": "o-que-ha-para-jantar-1989"
   },
   {
@@ -14163,6 +15508,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27740
@@ -14197,6 +15543,7 @@
     "trailer": "https://www.youtube.com/watch?v=26oeZEIeHGo",
     "imdb": "tt0093855"
    },
+   "serie": null,
    "id": "o-retorno-a-salem-s-lot-1987"
   },
   {
@@ -14214,6 +15561,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 204
@@ -14251,6 +15599,7 @@
     "trailer": "https://www.youtube.com/watch?v=ZYDZ3vNa-MQ",
     "imdb": "tt0046268"
    },
+   "serie": null,
    "id": "o-salario-do-medo-1953"
   },
   {
@@ -14268,6 +15617,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 232
@@ -14304,6 +15654,7 @@
     "trailer": "https://www.youtube.com/watch?v=pmEeokjWkN8",
     "imdb": "tt0086216"
    },
+   "serie": null,
    "id": "o-selvagem-da-motocicleta-1983"
   },
   {
@@ -14321,6 +15672,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 123
@@ -14357,6 +15709,7 @@
     "trailer": "https://www.youtube.com/watch?v=wPe6BNPUmI0",
     "imdb": "tt0077869"
    },
+   "serie": null,
    "id": "o-senhor-dos-aneis-1978"
   },
   {
@@ -14374,6 +15727,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 123
@@ -14410,6 +15764,7 @@
     "trailer": "https://www.youtube.com/watch?v=wPe6BNPUmI0",
     "imdb": "tt0077869"
    },
+   "serie": null,
    "id": "o-senhor-dos-aneis-1978-2"
   },
   {
@@ -14427,6 +15782,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 123
@@ -14463,6 +15819,7 @@
     "trailer": "https://www.youtube.com/watch?v=wPe6BNPUmI0",
     "imdb": "tt0077869"
    },
+   "serie": null,
    "id": "o-senhor-dos-aneis-1978-3"
   },
   {
@@ -14480,6 +15837,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8850
@@ -14516,6 +15874,7 @@
     "trailer": "https://www.youtube.com/watch?v=l0lbmUaooSw",
     "imdb": "tt0111143"
    },
+   "serie": null,
    "id": "o-sombra-1994"
   },
   {
@@ -14533,6 +15892,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 490
@@ -14567,6 +15927,7 @@
     "trailer": "https://www.youtube.com/watch?v=A-rBzHIvoVA",
     "imdb": "tt0050976"
    },
+   "serie": null,
    "id": "o-setimo-selo-1957"
   },
   {
@@ -14584,6 +15945,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 490
@@ -14618,6 +15980,7 @@
     "trailer": "https://www.youtube.com/watch?v=A-rBzHIvoVA",
     "imdb": "tt0050976"
    },
+   "serie": null,
    "id": "o-setimo-selo-1957-2"
   },
   {
@@ -14635,6 +15998,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 47886
@@ -14670,6 +16034,7 @@
     "trailer": "https://www.youtube.com/watch?v=nJbff6-tdIM",
     "imdb": "tt0082748"
    },
+   "serie": null,
    "id": "o-terror-da-serra-eletrica-1982"
   },
   {
@@ -14687,6 +16052,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 129102
@@ -14722,6 +16088,7 @@
     "trailer": "https://www.youtube.com/watch?v=zrh1_1fZB24",
     "imdb": "tt0095775"
    },
+   "serie": null,
    "id": "o-terror-nao-tira-ferias-1988"
   },
   {
@@ -14739,6 +16106,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10171
@@ -14777,6 +16145,7 @@
     "trailer": "https://www.youtube.com/watch?v=L2RsIFx4FIQ",
     "imdb": "tt0102050"
    },
+   "serie": null,
    "id": "o-viajante-1991"
   },
   {
@@ -14794,6 +16163,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 63
@@ -14830,6 +16200,7 @@
     "trailer": "https://www.youtube.com/watch?v=Xwh1xBzsc1Q",
     "imdb": "tt0114746"
    },
+   "serie": null,
    "id": "os-12-macacos-1995"
   },
   {
@@ -14847,6 +16218,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11916
@@ -14881,6 +16253,7 @@
     "trailer": "https://www.youtube.com/watch?v=OiAYi9x7DmQ",
     "imdb": "tt0065134"
    },
+   "serie": null,
    "id": "os-abutres-tem-fome-1970"
   },
   {
@@ -14898,6 +16271,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 51442
@@ -14933,6 +16307,7 @@
     "trailer": "https://www.youtube.com/watch?v=c5WXJN6GEyA",
     "imdb": "tt0094642"
    },
+   "serie": null,
    "id": "os-anfitrioes-1987"
   },
   {
@@ -14950,6 +16325,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27551
@@ -14986,6 +16362,7 @@
     "trailer": "https://www.youtube.com/watch?v=QqLsIQ-6rGU",
     "imdb": "tt0092615"
    },
+   "serie": null,
    "id": "os-barbaros-1987"
   },
   {
@@ -15003,6 +16380,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 27551
@@ -15039,6 +16417,7 @@
     "trailer": "https://www.youtube.com/watch?v=QqLsIQ-6rGU",
     "imdb": "tt0092615"
    },
+   "serie": null,
    "id": "os-barbaros-1987-2"
   },
   {
@@ -15056,6 +16435,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 8393
@@ -15091,6 +16471,7 @@
     "trailer": "https://www.youtube.com/watch?v=HETyBgZtbQo",
     "imdb": "tt0080801"
    },
+   "serie": null,
    "id": "os-deuses-devem-estar-loucos-1980"
   },
   {
@@ -15108,6 +16489,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 47822
@@ -15143,6 +16525,7 @@
     "trailer": "https://www.youtube.com/watch?v=uuX8lPofuME",
     "imdb": "tt0091003"
    },
+   "serie": null,
    "id": "os-eliminadores-1986"
   },
   {
@@ -15160,6 +16543,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29143
@@ -15196,6 +16580,7 @@
     "trailer": "https://www.youtube.com/watch?v=KZEy46kUbzc",
     "imdb": "tt0077530"
    },
+   "serie": null,
    "id": "os-olhos-de-laura-mars-1978"
   },
   {
@@ -15213,6 +16598,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 36896
@@ -15250,6 +16636,7 @@
     "trailer": "https://www.youtube.com/watch?v=wWrpTL0jgek",
     "imdb": "tt0102210"
    },
+   "serie": null,
    "id": "os-tomates-assassinos-atacam-a-franca-1992"
   },
   {
@@ -15267,6 +16654,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 15789
@@ -15309,6 +16697,7 @@
     "trailer": "https://www.youtube.com/watch?v=_IY7_iCuINo",
     "imdb": "tt0113198"
    },
+   "serie": null,
    "id": "pateta-o-filme-1995"
   },
   {
@@ -15326,6 +16715,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11040
@@ -15362,6 +16752,7 @@
     "trailer": "https://www.youtube.com/watch?v=-2DWY63CVlk",
     "imdb": "tt0065988"
    },
+   "serie": null,
    "id": "pequeno-grande-homem-1970"
   },
   {
@@ -15379,6 +16770,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 3116
@@ -15412,6 +16804,7 @@
     "trailer": "https://www.youtube.com/watch?v=o29GST0Lj28",
     "imdb": "tt0064665"
    },
+   "serie": null,
    "id": "perdidos-na-noite-1969"
   },
   {
@@ -15429,6 +16822,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 3116
@@ -15462,6 +16856,7 @@
     "trailer": "https://www.youtube.com/watch?v=o29GST0Lj28",
     "imdb": "tt0064665"
    },
+   "serie": null,
    "id": "perdidos-na-noite-1969-2"
   },
   {
@@ -15479,6 +16874,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "tv",
     "id": 11183
@@ -15508,6 +16904,7 @@
     "trailer": "https://www.youtube.com/watch?v=L0rZLPVSddg",
     "imdb": "tt0115317"
    },
+   "serie": null,
    "id": "poltergeist-o-legado-1995"
   },
   {
@@ -15525,6 +16922,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 39875
@@ -15560,6 +16958,7 @@
     "trailer": "https://www.youtube.com/watch?v=jdzj8iKYEos",
     "imdb": "tt0102690"
    },
+   "serie": null,
    "id": "popcorn-o-pesadelo-esta-de-volta-1991"
   },
   {
@@ -15577,6 +16976,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 39875
@@ -15612,6 +17012,7 @@
     "trailer": "https://www.youtube.com/watch?v=jdzj8iKYEos",
     "imdb": "tt0102690"
    },
+   "serie": null,
    "id": "popcorn-o-pesadelo-esta-de-volta-1991-2"
   },
   {
@@ -15629,6 +17030,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 83363
@@ -15662,6 +17064,7 @@
     "trailer": "https://www.youtube.com/watch?v=bOQiP9rTej8",
     "imdb": "tt0098014"
    },
+   "serie": null,
    "id": "presentes-1989"
   },
   {
@@ -15679,6 +17082,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 231805
@@ -15712,6 +17116,7 @@
     "trailer": "",
     "imdb": "tt0064854"
    },
+   "serie": null,
    "id": "puro-como-um-anjo-meu-pai-me-fez-monge-1969"
   },
   {
@@ -15729,6 +17134,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 13763
@@ -15765,6 +17171,7 @@
     "trailer": "https://www.youtube.com/watch?v=fzp2HP4gaJ0",
     "imdb": "tt0087957"
    },
+   "serie": null,
    "id": "purple-rain-1984"
   },
   {
@@ -15782,6 +17189,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 4232
@@ -15817,6 +17225,7 @@
     "trailer": "https://www.youtube.com/watch?v=U0LETmDvuXc",
     "imdb": "tt0117571"
    },
+   "serie": null,
    "id": "panico-1996"
   },
   {
@@ -15834,6 +17243,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 4233
@@ -15868,6 +17278,7 @@
     "trailer": "https://www.youtube.com/watch?v=C-j2TLBmTBY",
     "imdb": "tt0120082"
    },
+   "serie": null,
    "id": "panico-2-1997"
   },
   {
@@ -15885,6 +17296,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 4234
@@ -15919,6 +17331,7 @@
     "trailer": "https://www.youtube.com/watch?v=Gx24Z9O0MuY",
     "imdb": "tt0134084"
    },
+   "serie": null,
    "id": "panico-3-2000"
   },
   {
@@ -15937,6 +17350,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 79869
@@ -15970,6 +17384,7 @@
     "trailer": "",
     "imdb": "tt0109271"
    },
+   "serie": null,
    "id": "pe-grande-o-encontro-inesquecivel-1995"
   },
   {
@@ -15987,6 +17402,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 64961
@@ -16025,6 +17441,7 @@
     "trailer": "https://www.youtube.com/watch?v=uGKnH0eyJT4",
     "imdb": "tt0066268"
    },
+   "serie": null,
    "id": "quando-as-mulheres-tinham-rabo-1970"
   },
   {
@@ -16042,6 +17459,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 32273
@@ -16077,6 +17495,7 @@
     "trailer": "",
     "imdb": "tt0186730"
    },
+   "serie": null,
    "id": "quando-tudo-comeca-1999"
   },
   {
@@ -16094,6 +17513,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 21332
@@ -16129,6 +17549,7 @@
     "trailer": "https://www.youtube.com/watch?v=gPTu2F450sk",
     "imdb": "tt0091814"
    },
+   "serie": null,
    "id": "quicksilver-o-prazer-de-ganhar-1986"
   },
   {
@@ -16146,6 +17567,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1370
@@ -16183,6 +17605,7 @@
     "trailer": "https://www.youtube.com/watch?v=SMLUwNSVX5Y",
     "imdb": "tt0095956"
    },
+   "serie": null,
    "id": "rambo-3-1988"
   },
   {
@@ -16200,6 +17623,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29556
@@ -16234,6 +17658,7 @@
     "trailer": "https://www.youtube.com/watch?v=O8XcyFS9O_g",
     "imdb": "tt0277986"
    },
+   "serie": null,
    "id": "ratos-2002"
   },
   {
@@ -16251,6 +17676,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 1694
@@ -16288,6 +17714,7 @@
     "trailer": "https://www.youtube.com/watch?v=wLJ8Z3PDEGU",
     "imdb": "tt0089885"
    },
+   "serie": null,
    "id": "re-animator-1985"
   },
   {
@@ -16305,6 +17732,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 203066
@@ -16340,6 +17768,7 @@
     "trailer": "",
     "imdb": "tt0110573"
    },
+   "serie": null,
    "id": "reacao-mortal-1994"
   },
   {
@@ -16357,6 +17786,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 59857
@@ -16390,6 +17820,7 @@
     "trailer": "https://www.youtube.com/watch?v=E7vxSEY7qHE",
     "imdb": "tt0115564"
    },
+   "serie": null,
    "id": "segredos-mortais-1996"
   },
   {
@@ -16407,6 +17838,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 59857
@@ -16440,6 +17872,7 @@
     "trailer": "https://www.youtube.com/watch?v=E7vxSEY7qHE",
     "imdb": "tt0115564"
    },
+   "serie": null,
    "id": "segredos-mortais-1996-2"
   },
   {
@@ -16457,6 +17890,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 326534
@@ -16494,6 +17928,7 @@
     "trailer": "",
     "imdb": "tt0104917"
    },
+   "serie": null,
    "id": "segredos-mortais-1992"
   },
   {
@@ -16511,6 +17946,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 624
@@ -16547,6 +17983,7 @@
     "trailer": "https://www.youtube.com/watch?v=IlfpTppsR0U",
     "imdb": "tt0064276"
    },
+   "serie": null,
    "id": "sem-destino-1969"
   },
   {
@@ -16564,6 +18001,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 80655
@@ -16602,6 +18040,7 @@
     "trailer": "",
     "imdb": "tt0063097"
    },
+   "serie": null,
    "id": "serenata-macabra-1968"
   },
   {
@@ -16619,6 +18058,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29603
@@ -16652,6 +18092,7 @@
     "trailer": "",
     "imdb": "tt0093563"
    },
+   "serie": null,
    "id": "signo-de-escorpiao-1987"
   },
   {
@@ -16669,6 +18110,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 103600
@@ -16705,6 +18147,7 @@
     "trailer": "",
     "imdb": "tt0090970"
    },
+   "serie": null,
    "id": "sonho-fatal-1986"
   },
   {
@@ -16722,6 +18165,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 10307
@@ -16757,6 +18201,7 @@
     "trailer": "https://www.youtube.com/watch?v=y3PKfVK2LDo",
     "imdb": "tt0145531"
    },
+   "serie": null,
    "id": "stigmata-1999"
   },
   {
@@ -16774,6 +18219,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 28070
@@ -16809,6 +18255,7 @@
     "trailer": "https://www.youtube.com/watch?v=8gfwKxX5Lz4",
     "imdb": "tt0094077"
    },
+   "serie": null,
    "id": "surf-nazis-must-die-1987"
   },
   {
@@ -16826,6 +18273,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 29584
@@ -16862,6 +18310,7 @@
     "trailer": "https://www.youtube.com/watch?v=6ptnPIEkosY",
     "imdb": "tt0092042"
    },
+   "serie": null,
    "id": "tai-pan-a-conquista-de-um-imperio-1986"
   },
   {
@@ -16879,6 +18328,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9067
@@ -16914,6 +18364,7 @@
     "trailer": "https://www.youtube.com/watch?v=a9UXppnnTgk",
     "imdb": "tt0114614"
    },
+   "serie": null,
    "id": "tank-girl-1995"
   },
   {
@@ -16931,6 +18382,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 97033
@@ -16970,6 +18422,7 @@
     "trailer": "",
     "imdb": "tt0069352"
    },
+   "serie": null,
    "id": "tedeum-um-pistoleiro-em-apuros-1972"
   },
   {
@@ -16987,6 +18440,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40141
@@ -17023,6 +18477,7 @@
     "trailer": "https://www.youtube.com/watch?v=ZX0IQUlFYiI",
     "imdb": "tt0061074"
    },
+   "serie": null,
    "id": "tempo-de-massacre-1966"
   },
   {
@@ -17040,6 +18495,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 39859
@@ -17074,6 +18530,7 @@
     "trailer": "https://www.youtube.com/watch?v=U7R-nZiuLA4",
     "imdb": "tt0067727"
    },
+   "serie": null,
    "id": "terror-cego-1971"
   },
   {
@@ -17091,6 +18548,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 78260
@@ -17126,6 +18584,7 @@
     "trailer": "",
     "imdb": "tt0109057"
    },
+   "serie": null,
    "id": "terror-em-love-city-1986"
   },
   {
@@ -17143,6 +18602,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 85202
@@ -17176,6 +18636,7 @@
     "trailer": "https://www.youtube.com/watch?v=kSeXLPdaSOg",
     "imdb": "tt0084825"
    },
+   "serie": null,
    "id": "terror-na-noite-1982"
   },
   {
@@ -17193,6 +18654,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 23076
@@ -17229,6 +18691,7 @@
     "trailer": "https://www.youtube.com/watch?v=Oxd15kjfT_c",
     "imdb": "tt0060143"
    },
+   "serie": null,
    "id": "texas-adios-1966"
   },
   {
@@ -17246,6 +18709,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 36685
@@ -17284,6 +18748,7 @@
     "trailer": "https://www.youtube.com/watch?v=4plqh6obZW4",
     "imdb": "tt0073629"
    },
+   "serie": null,
    "id": "the-rocky-horror-picture-show-1975"
   },
   {
@@ -17301,6 +18766,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 40961
@@ -17335,6 +18801,7 @@
     "trailer": "",
     "imdb": "tt0120401"
    },
+   "serie": null,
    "id": "the-ugly-o-maniaco-1997"
   },
   {
@@ -17352,6 +18819,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 109213
@@ -17388,6 +18856,7 @@
     "trailer": "https://www.youtube.com/watch?v=CbIZtrOOv7k",
     "imdb": "tt0092288"
    },
+   "serie": null,
    "id": "the-zero-boys-1986"
   },
   {
@@ -17405,6 +18874,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 109104
@@ -17438,6 +18908,7 @@
     "trailer": "https://www.youtube.com/watch?v=VqdI_6_ahis",
     "imdb": "tt0086434"
    },
+   "serie": null,
    "id": "thunder-um-homem-chamado-trovao-1983"
   },
   {
@@ -17455,6 +18926,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 30049
@@ -17490,6 +18962,7 @@
     "trailer": "https://www.youtube.com/watch?v=u-WTXghUiSE",
     "imdb": "tt0084796"
    },
+   "serie": null,
    "id": "time-walker-o-viajante-do-tempo-1982"
   },
   {
@@ -17507,6 +18980,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 67691
@@ -17542,6 +19016,7 @@
     "trailer": "https://www.youtube.com/watch?v=crnLMYejzdg",
     "imdb": "tt0228183"
    },
+   "serie": null,
    "id": "toltecs-a-maldicao-1985"
   },
   {
@@ -17559,6 +19034,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 146299
@@ -17593,6 +19069,7 @@
     "trailer": "",
     "imdb": "tt0092098"
    },
+   "serie": null,
    "id": "tongs-a-gangue-da-morte-1986"
   },
   {
@@ -17610,6 +19087,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 627
@@ -17644,6 +19122,7 @@
     "trailer": "https://www.youtube.com/watch?v=Ko8blJYbWcQ",
     "imdb": "tt0117951"
    },
+   "serie": null,
    "id": "trainspotting-sem-limites-1996"
   },
   {
@@ -17661,6 +19140,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9964
@@ -17697,6 +19177,7 @@
     "trailer": "https://www.youtube.com/watch?v=7IHwKJOZZ6U",
     "imdb": "tt0092610"
    },
+   "serie": null,
    "id": "trash-nausea-total-1987"
   },
   {
@@ -17714,6 +19195,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 44435
@@ -17751,6 +19233,7 @@
     "trailer": "https://www.youtube.com/watch?v=WKURm_LsFjU",
     "imdb": "tt0104053"
    },
+   "serie": null,
    "id": "trauma-1993"
   },
   {
@@ -17768,6 +19251,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 160201
@@ -17798,6 +19282,7 @@
     "trailer": "",
     "imdb": "tt0111468"
    },
+   "serie": null,
    "id": "tracos-da-morte-2-1994"
   },
   {
@@ -17815,6 +19300,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 578
@@ -17851,6 +19337,7 @@
     "trailer": "https://www.youtube.com/watch?v=sSdznFvDJHg",
     "imdb": "tt0073195"
    },
+   "serie": null,
    "id": "tubarao-1975"
   },
   {
@@ -17868,6 +19355,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 17692
@@ -17903,6 +19391,7 @@
     "trailer": "",
     "imdb": "tt0085750"
    },
+   "serie": null,
    "id": "tubarao-3-1983"
   },
   {
@@ -17920,6 +19409,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 510
@@ -17954,6 +19444,7 @@
     "trailer": "https://www.youtube.com/watch?v=o7wtoBR6Jpo",
     "imdb": "tt0073486"
    },
+   "serie": null,
    "id": "um-estranho-no-ninho-1975"
   },
   {
@@ -17971,6 +19462,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 453
@@ -18005,6 +19497,7 @@
     "trailer": "https://www.youtube.com/watch?v=q8vUMD1f0ss",
     "imdb": "tt0268978"
    },
+   "serie": null,
    "id": "uma-mente-brilhante-2001"
   },
   {
@@ -18022,6 +19515,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 764
@@ -18055,6 +19549,7 @@
     "trailer": "https://www.youtube.com/watch?v=0cQmKgV0cug",
     "imdb": "tt0083907"
    },
+   "serie": null,
    "id": "uma-noite-alucinante-1-a-morte-do-demonio-1981"
   },
   {
@@ -18072,6 +19567,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 765
@@ -18108,6 +19604,7 @@
     "trailer": "https://www.youtube.com/watch?v=s7WNgzilRBw",
     "imdb": "tt0092991"
    },
+   "serie": null,
    "id": "uma-noite-alucinante-2-1987"
   },
   {
@@ -18125,6 +19622,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 765
@@ -18161,6 +19659,7 @@
     "trailer": "https://www.youtube.com/watch?v=s7WNgzilRBw",
     "imdb": "tt0092991"
    },
+   "serie": null,
    "id": "uma-noite-alucinante-2-1987-2"
   },
   {
@@ -18178,6 +19677,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 765
@@ -18214,6 +19714,7 @@
     "trailer": "https://www.youtube.com/watch?v=s7WNgzilRBw",
     "imdb": "tt0092991"
    },
+   "serie": null,
    "id": "uma-noite-alucinante-2-1987-3"
   },
   {
@@ -18231,6 +19732,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 766
@@ -18267,6 +19769,7 @@
     "trailer": "https://www.youtube.com/watch?v=UHZQEtG8xYo",
     "imdb": "tt0106308"
    },
+   "serie": null,
    "id": "uma-noite-alucinante-3-1992"
   },
   {
@@ -18284,6 +19787,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 766
@@ -18320,6 +19824,7 @@
     "trailer": "https://www.youtube.com/watch?v=UHZQEtG8xYo",
     "imdb": "tt0106308"
    },
+   "serie": null,
    "id": "uma-noite-alucinante-3-1992-2"
   },
   {
@@ -18337,6 +19842,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 766
@@ -18373,6 +19879,7 @@
     "trailer": "https://www.youtube.com/watch?v=UHZQEtG8xYo",
     "imdb": "tt0106308"
    },
+   "serie": null,
    "id": "uma-noite-alucinante-3-1992-3"
   },
   {
@@ -18390,6 +19897,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 14367
@@ -18423,6 +19931,7 @@
     "trailer": "https://www.youtube.com/watch?v=uvG9ZAQh5Ko",
     "imdb": "tt0092513"
    },
+   "serie": null,
    "id": "uma-noite-de-aventuras-1987"
   },
   {
@@ -18440,6 +19949,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 793
@@ -18475,6 +19985,7 @@
     "trailer": "https://www.youtube.com/watch?v=R9ZB7OldM6Y",
     "imdb": "tt0090756"
    },
+   "serie": null,
    "id": "veludo-azul-1986"
   },
   {
@@ -18492,6 +20003,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 9872
@@ -18527,6 +20039,7 @@
     "trailer": "https://www.youtube.com/watch?v=kz33wgHjQNE",
     "imdb": "tt0089114"
    },
+   "serie": null,
    "id": "viagem-ao-mundo-dos-sonhos-1985"
   },
   {
@@ -18544,6 +20057,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11542
@@ -18579,6 +20093,7 @@
     "trailer": "https://www.youtube.com/watch?v=0XNVQ4ILPBA",
     "imdb": "tt0080360"
    },
+   "serie": null,
    "id": "viagens-alucinantes-1980"
   },
   {
@@ -18596,6 +20111,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 84474
@@ -18632,6 +20148,7 @@
     "trailer": "https://www.youtube.com/watch?v=I1xmd4oTq8Y",
     "imdb": "tt0091604"
    },
+   "serie": null,
    "id": "vinganca-nua-1985"
   },
   {
@@ -18649,6 +20166,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 7305
@@ -18684,6 +20202,7 @@
     "trailer": "https://www.youtube.com/watch?v=C2lFPEp7dbI",
     "imdb": "tt0106246"
    },
+   "serie": null,
    "id": "vivos-1993"
   },
   {
@@ -18701,6 +20220,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11498
@@ -18736,6 +20256,7 @@
     "trailer": "https://www.youtube.com/watch?v=kq5M5tC7H0Y",
     "imdb": "tt0101669"
    },
+   "serie": null,
    "id": "voltar-a-morrer-1991"
   },
   {
@@ -18753,6 +20274,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 69853
@@ -18785,6 +20307,7 @@
     "trailer": "https://www.youtube.com/watch?v=iUjmn0EBtj0",
     "imdb": "tt0114872"
    },
+   "serie": null,
    "id": "voodoo-1995"
   },
   {
@@ -18802,6 +20325,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "tv",
     "id": 1956
@@ -18832,6 +20356,7 @@
     "trailer": "https://www.youtube.com/watch?v=ofUUg8EUP5E",
     "imdb": "tt0112209"
    },
+   "serie": null,
    "id": "vr-5-uma-realidade-alem-da-imaginacao-1995"
   },
   {
@@ -18849,6 +20374,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11342
@@ -18883,6 +20409,7 @@
     "trailer": "https://www.youtube.com/watch?v=jrXieml4Mb4",
     "imdb": "tt0098622"
    },
+   "serie": null,
    "id": "warlock-o-demonio-1989"
   },
   {
@@ -18900,6 +20427,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 11474
@@ -18935,6 +20463,7 @@
     "trailer": "https://www.youtube.com/watch?v=IAn_PrquNIY",
     "imdb": "tt0080120"
    },
+   "serie": null,
    "id": "warriors-os-selvagens-da-noite-1979"
   },
   {
@@ -18952,6 +20481,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2362
@@ -18987,6 +20517,7 @@
     "trailer": "https://www.youtube.com/watch?v=_vezkZIMm74",
     "imdb": "tt0070909"
    },
+   "serie": null,
    "id": "westworld-onde-ninguem-tem-alma-1973"
   },
   {
@@ -19004,6 +20535,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 447186
@@ -19034,6 +20566,7 @@
     "trailer": "",
     "imdb": "tt0272558"
    },
+   "serie": null,
    "id": "ze-do-caixao-contos-de-horror-1997"
   },
   {
@@ -19051,6 +20584,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 2654
@@ -19085,6 +20619,7 @@
     "trailer": "https://www.youtube.com/watch?v=fHiUSGgt2Ug",
     "imdb": "tt0113409"
    },
+   "serie": null,
    "id": "a-beira-da-loucura-1994"
   },
   {
@@ -19102,6 +20637,7 @@
    "local": "",
    "observacoes": "",
    "filmow": "",
+   "discogs": "",
    "tmdb": {
     "tipo": "movie",
     "id": 18631
@@ -19138,6 +20674,7 @@
     "trailer": "https://www.youtube.com/watch?v=Yi3xsVIGxF0",
     "imdb": "tt0103805"
    },
+   "serie": null,
    "id": "a-sombra-de-um-disfarce-1993"
   }
  ]

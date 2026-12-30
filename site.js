@@ -1,6 +1,6 @@
 import { $, el } from './dom.js';
 // O número muda junto com filtro.js: sem ele, o navegador poderia misturar a versão guardada com a nova.
-import { audioDe, decada, filtrar, generosDe, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js?v=3';
+import { audioDe, decada, episodios, filtrar, generosDe, links, mesmaSerie, mesmaTemporada, nomeDecada, ordenar, outrasCopias, seguro, temporadas } from './filtro.js?v=4';
 import { abrirVisor } from './visor.js';
 import { caminho } from './endereco.js?v=2';
 
@@ -53,10 +53,14 @@ function lista(titulo, linhas) {
     el('dl', {}, cheias.map(([nome, valor]) => el('div', {}, el('dt', {}, nome), el('dd', {}, Array.isArray(valor) ? valor.join(', ') : valor)))));
 }
 
+const outrasFitas = (titulo, fitas, comTitulo = false) => fitas.length > 0 && el('section', { class: 'copias' }, el('h3', {}, titulo), el('div', {}, fitas.map(c =>
+  el('a', { href: `${caminho()}#${c.id}`, 'data-id': c.id }, foto(c, 400), comTitulo && [el('strong', {}, c.titulo), el('br'), temporadas(c), temporadas(c) && el('br')], [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio, c.audio && ordinal(c) && el('br'), ordinal(c) && `${ordinal(c)} exemplar`))));
+
 function preencher(item) {
   const f = item.filme || {}, l = links(item), copias = outrasCopias(itens, item), trailer = seguro(f.trailer);
   const classificacao = f.classificacao === 'L' ? 'Livre' : /^\d+$/.test(f.classificacao || '') ? `${f.classificacao} anos` : f.classificacao;
   const fora = (texto, href) => el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, texto);
+  const sites = [['IMDb', l.imdb], ['Filmow', l.filmow], ['TMDB', l.tmdb], ['Discogs', l.discogs], ['Ver trailer', trailer]].filter(([, href]) => href).map(([nome, href]) => fora(nome, href));
   const arquivo = tamanho => `fotos/${item.id}-${tamanho}.webp`;
   const grande = el('div', { class: 'grande' }, el('button', { class: 'ampliar', type: 'button', 'aria-label': `Ampliar a foto de ${item.titulo}`,
     onclick: () => abrirVisor(arquivo(1000), arquivo(2000), `Foto: ${item.titulo}, ${item.midia}`) }, foto(item, 1000), el('span', { class: 'dica' }, 'Ampliar')));
@@ -68,14 +72,16 @@ function preencher(item) {
       el('header', {}, el('h2', { tabindex: '-1' }, item.titulo), tituloOriginal(item) && el('p', { class: 'original' }, tituloOriginal(item)),
         item.ano && el('p', { class: 'ano' }, String(item.ano))),
       f.sinopse && el('p', { class: 'sinopse' }, f.sinopse),
+      episodios(item).length > 0 && el('section', { class: 'episodios' }, el('h3', {}, 'Episódios desta fita'), el('ul', {}, episodios(item).map(e =>
+        el('li', {}, el('strong', {}, e.titulo), e.original && ` (${e.original})`, el('span', {}, e.posicao))))),
       lista('O filme', [['Direção', f.direcao], ['Roteiro', f.roteiro], ['Elenco', f.elenco], ['Gênero', f.generos],
         ['Duração', f.minutos && `${f.minutos} min`], ['País', f.paises], ['Classificação', classificacao]]),
       lista('A cópia', [['Mídia', item.midia + (item.importada ? ' importada' : '')], ['Distribuidora', item.distribuidoras], ['Áudio', item.audio],
         ['Exemplar', ordinal(item) ? `${ordinal(item)} de ${repetidas(item).length + 1}` : String(item.exemplar)], ['Conservação', item.conservacao], ['Local', item.local], ['Observações', item.observacoes]]),
-      copias.length > 0 && el('section', { class: 'copias' }, el('h3', {}, 'Outras cópias'), el('div', {}, copias.map(c =>
-        el('a', { href: `${caminho()}#${c.id}`, 'data-id': c.id }, foto(c, 400), [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio, c.audio && ordinal(c) && el('br'), ordinal(c) && `${ordinal(c)} exemplar`)))),
-      el('nav', { class: 'links', 'aria-label': 'Este filme em outros sites' },
-        fora('IMDb', l.imdb), fora('Filmow', l.filmow), fora('TMDB', l.tmdb), trailer && fora('Ver trailer', trailer))));
+      outrasFitas('Outras cópias', copias),
+      outrasFitas('Mais episódios da mesma temporada', mesmaTemporada(itens, item), true),
+      outrasFitas('Outras fitas da mesma série', mesmaSerie(itens, item), true),
+      sites.length > 0 && el('nav', { class: 'links', 'aria-label': 'Este filme em outros sites' }, sites)));
 }
 
 // Leva a foto do card até o cartão aberto, e de volta.

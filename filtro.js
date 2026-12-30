@@ -31,16 +31,39 @@ export const ordenar = itens => {
 };
 
 // Fitas de uma série têm episódios diferentes: só são cópias quando o título também é igual.
-const chave = i => i.tmdb ? `${i.tmdb.tipo}${i.tmdb.id}${i.tmdb.tipo === 'tv' ? normalizar(i.titulo) : ''}` : `${normalizar(i.original || i.titulo)} ${i.ano}`;
+const chave = i => i.tmdb ? `${i.tmdb.tipo}${i.tmdb.id}${i.tmdb.tipo === 'tv' || i.serie ? normalizar(i.titulo) : ''}` : `${normalizar(i.original || i.titulo)} ${i.ano}`;
 export const outrasCopias = (itens, item) => itens.filter(i => i.id !== item.id && chave(i) === chave(item));
+
+// Série e temporadas de uma fita. O campo "serie" existe quando ela mistura temporadas ou tem página própria.
+const serieDe = i => i.serie || (i.tmdb?.tipo === 'tv' ? { id: i.tmdb.id, temporadas: i.tmdb.temporada ? [i.tmdb.temporada] : [] } : null);
+export const temporadas = item => {
+  const n = serieDe(item)?.temporadas || [];
+  return n.length ? `${n.map(x => `${x}ª`).join(', ').replace(/, ([^,]*)$/, ' e $1')} temporada${n.length > 1 ? 's' : ''}` : '';
+};
+
+// "1º episódio da 2ª temporada", com o título nacional e o original.
+export const episodios = item => (item.serie?.episodios || []).map(e => ({
+  titulo: e.titulo || e.original, original: e.titulo && e.original !== e.titulo ? e.original : '', posicao: `${e.numero}º ${e.ate ? `e ${e.ate}º episódios` : 'episódio'} da ${e.temporada}ª temporada`
+}));
+
+// Fitas diferentes da mesma série: as que têm alguma temporada em comum e as demais, em ordem de temporada.
+const daSerie = (itens, item) => serieDe(item)
+  ? itens.filter(i => serieDe(i)?.id === serieDe(item).id && chave(i) !== chave(item)) : [];
+const emComum = (i, item) => serieDe(i).temporadas.some(n => serieDe(item).temporadas.includes(n));
+export const mesmaTemporada = (itens, item) => daSerie(itens, item).filter(i => emComum(i, item));
+export const mesmaSerie = (itens, item) => daSerie(itens, item).filter(i => !emComum(i, item))
+  .sort((a, b) => (serieDe(a).temporadas[0] || 99) - (serieDe(b).temporadas[0] || 99));
 
 export const seguro = url => /^https:\/\//.test(url || '') ? url : '';
 
-export function links(item) {
-  const q = encodeURIComponent(item.original || item.titulo);
+// Só links que levam direto à página do filme. O Discogs é para fitas de música, como shows e clipes. Onde ele não tem página, o link fica vazio e o botão não aparece.
+// Fita com episódios de uma série leva à temporada, quando ela é conhecida.
+export const links = item => {
+  const temporada = item.tmdb?.temporada;
   return {
-    imdb: item.filme?.imdb ? `https://www.imdb.com/title/${item.filme.imdb}/` : `https://www.imdb.com/find/?q=${q}`,
-    filmow: seguro(item.filmow) || `https://filmow.com/buscar/?q=${encodeURIComponent(item.titulo)}`,
-    tmdb: item.tmdb ? `https://www.themoviedb.org/${item.tmdb.tipo}/${item.tmdb.id}?language=pt-BR` : `https://www.themoviedb.org/search?query=${q}`
+    imdb: item.filme?.imdb ? `https://www.imdb.com/title/${item.filme.imdb}/${temporada ? `episodes/?season=${temporada}` : ''}` : '',
+    filmow: seguro(item.filmow),
+    discogs: seguro(item.discogs),
+    tmdb: item.tmdb ? `https://www.themoviedb.org/${item.tmdb.tipo}/${item.tmdb.id}${temporada ? `/season/${temporada}` : ''}?language=pt-BR` : ''
   };
-}
+};
