@@ -25,6 +25,23 @@ O site tem oito visuais, cada um com seu endereço.
 | [![Tema Neon](compartilhar-neon.jpg)](https://luidyvcc.github.io/videoteca/neon/)<br>**Neon** | [![Tema Cinema](compartilhar-cinema.jpg)](https://luidyvcc.github.io/videoteca/cinema/)<br>**Cinema** |
 | [![Tema Terror](compartilhar-terror.jpg)](https://luidyvcc.github.io/videoteca/terror/)<br>**Terror** | [![Tema Cemitério](compartilhar-cemiterio.jpg)](https://luidyvcc.github.io/videoteca/cemiterio/)<br>**Cemitério** |
 
+## Telas
+
+Alguns exemplos, no computador e no celular. Cada imagem leva à mesma tela no site.
+
+### No computador
+
+| | |
+|:---:|:---:|
+| [![Página principal no computador, tema Vintage](telas/vintage-web-inicio.webp)](https://luidyvcc.github.io/videoteca/vintage/)<br>Página principal, tema Vintage | [![Fita A Ambulância aberta no computador, tema Locadora](telas/locadora-web-fita.webp)](https://luidyvcc.github.io/videoteca/#a-ambulancia-1990)<br>Fita aberta, tema Locadora |
+| [![Página principal no computador, tema Neon](telas/neon-web-inicio.webp)](https://luidyvcc.github.io/videoteca/neon/)<br>Página principal, tema Neon | [![Fita Metrópolis aberta no computador, tema Cinema](telas/cinema-web-fita.webp)](https://luidyvcc.github.io/videoteca/cinema/#metropolis-1927)<br>Fita aberta, tema Cinema |
+
+### No celular
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| [![Página principal no celular, tema Locadora](telas/locadora-mobile-inicio.webp)](https://luidyvcc.github.io/videoteca/)<br>Locadora | [![Fita Falcão aberta no celular, tema América Vídeo](telas/america-mobile-fita.webp)](https://luidyvcc.github.io/videoteca/america/#falcao-o-campeao-dos-campeoes-1987)<br>América Vídeo | [![Página principal no celular, tema Terror](telas/terror-mobile-inicio.webp)](https://luidyvcc.github.io/videoteca/terror/)<br>Terror | [![Fita A Noite dos Mortos Vivos aberta no celular, tema Cemitério](telas/cemiterio-mobile-fita.webp)](https://luidyvcc.github.io/videoteca/cemiterio/#a-noite-dos-mortos-vivos-1981)<br>Cemitério |
+
 ## Tecnologias
 
 | Parte | Tecnologia |
@@ -76,6 +93,7 @@ No navegador, `site.js` baixa a coleção uma vez e monta a grade. Busca e filtr
 ├── dom.js              funções curtas para criar elementos
 ├── estilo.css          estrutura visual e tema Locadora
 ├── temas.css           cores, letras e enfeites dos outros temas
+├── telas/              prints usados neste README
 └── compartilhar*.jpg   imagens que aparecem ao enviar o link
 ```
 
@@ -110,15 +128,28 @@ Cada fita é um item de `colecao.json`. Este exemplo está resumido:
 - **Transições nativas.** A foto se move da grade até a fita aberta com a View Transitions API. Onde ela não existe, ou para quem prefere menos movimento, a troca é direta.
 - **Acessibilidade.** O site funciona pelo teclado e descreve fotos, filtros e botões para leitores de tela.
 
-### Rodar no computador
+## Rodar no computador
 
-Com o Python instalado, dentro da pasta do repositório:
+### Pré-requisitos
+
+- [Python 3](https://www.python.org/downloads/), só para abrir um servidor local. Qualquer outro servidor de arquivos estáticos também serve.
+- [Git](https://git-scm.com/downloads), para baixar o repositório. Sem ele, use **Code → Download ZIP** no GitHub.
+- Um navegador atual.
+- Cerca de 550 MB livres, por causa das fotos.
+
+Não há nada para instalar com `npm` ou `pip`, nem chave do TMDB para configurar: as fichas já estão em `colecao.json`.
+
+### Passo a passo
 
 ```sh
+git clone https://github.com/luidyvcc/videoteca.git
+cd videoteca
 python -m http.server 8000
 ```
 
-Depois, abra <http://localhost:8000>. Abrir o `index.html` direto não funciona, porque o navegador bloqueia a leitura da coleção.
+Depois, abra <http://localhost:8000>. No macOS e no Linux, o comando pode ser `python3`. Para encerrar, aperte Ctrl+C.
+
+Abrir o `index.html` direto não funciona, porque o navegador bloqueia os módulos e a leitura da coleção.
 
 ## Créditos
 
