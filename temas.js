@@ -1,6 +1,6 @@
 // Seletor de temas. As cores e letras de cada tema ficam em temas.css.
 import { $, el } from './dom.js';
-import { caminho } from './endereco.js?v=2';
+import { caminho, fitaDoEndereco } from './endereco.js?v=3';
 
 const TEMAS = [
   { id: 'locadora', nome: 'Locadora', barra: '#FFCE1F', cores: ['#2038A6', '#FFCE1F', '#D4202A'],
@@ -53,7 +53,7 @@ function escolher(tema) {
   // Em navegação privada o navegador pode recusar guardar; o tema muda mesmo assim.
   try { localStorage.setItem('tema', tema.id); } catch { /* segue sem guardar */ }
   // O endereço acompanha o tema e mantém os filtros e o filme aberto.
-  const mudar = () => { usar(tema); history.replaceState(history.state, '', caminho() + location.search + location.hash); };
+  const mudar = () => { usar(tema); history.replaceState(history.state, '', caminho(fitaDoEndereco()) + location.search); };
   if (document.startViewTransition) document.startViewTransition(mudar);
   else mudar();
 }

@@ -2,7 +2,7 @@ import { $, el } from './dom.js';
 // O número muda junto com filtro.js: sem ele, o navegador poderia misturar a versão guardada com a nova.
 import { audioDe, decada, episodios, filtrar, generosDe, links, mesmaSerie, mesmaTemporada, nomeDecada, ordenar, outrasCopias, seguro, temporadas } from './filtro.js?v=4';
 import { abrirVisor } from './visor.js';
-import { caminho } from './endereco.js?v=2';
+import { caminho, fitaDoEndereco } from './endereco.js?v=3';
 
 // Um filme identificado sem título original cadastrado tem o mesmo título nos dois.
 const tituloOriginal = item => item.original || (item.filme ? item.titulo : '');
@@ -40,7 +40,7 @@ const bolinha = ano => el('span', { class: 'bolinha', role: 'img', 'aria-label':
 
 function criarCard(item) {
   const ordem = ordinal(item);
-  return el('article', { class: 'card' }, el('a', { href: `${caminho()}#${item.id}`, 'data-id': item.id },
+  return el('article', { class: 'card' }, el('a', { href: caminho(item.id), 'data-id': item.id },
     el('span', { class: 'foto' }, foto(item, 400, { loading: 'lazy', decoding: 'async' }), variasMidias && el('span', { class: 'selo' }, item.midia),
       ordem && el('span', { class: 'exemplar' }, `${ordem} exemplar`), audioDe(item) && faixa(audioDe(item)), item.ano && bolinha(item.ano)),
     el('h2', {}, item.titulo),
@@ -54,7 +54,7 @@ function lista(titulo, linhas) {
 }
 
 const outrasFitas = (titulo, fitas, comTitulo = false) => fitas.length > 0 && el('section', { class: 'copias' }, el('h3', {}, titulo), el('div', {}, fitas.map(c =>
-  el('a', { href: `${caminho()}#${c.id}`, 'data-id': c.id }, foto(c, 400), comTitulo && [el('strong', {}, c.titulo), el('br'), temporadas(c), temporadas(c) && el('br')], [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio, c.audio && ordinal(c) && el('br'), ordinal(c) && `${ordinal(c)} exemplar`))));
+  el('a', { href: caminho(c.id), 'data-id': c.id }, foto(c, 400), comTitulo && [el('strong', {}, c.titulo), el('br'), temporadas(c), temporadas(c) && el('br')], [c.midia, ...c.distribuidoras].join(', '), el('br'), c.audio, c.audio && ordinal(c) && el('br'), ordinal(c) && `${ordinal(c)} exemplar`))));
 
 function preencher(item) {
   const f = item.filme || {}, l = links(item), copias = outrasCopias(itens, item), trailer = seguro(f.trailer);
@@ -129,11 +129,10 @@ function mostrar(id) {
   document.title = item ? `${item.titulo} | ${NOME}` : NOME;
 }
 
-const daPagina = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; } };
 // O endereço guarda o tema, os filtros e o filme aberto: quem recebe o link vê a mesma tela.
 function endereco(id) {
   const usados = new URLSearchParams(Object.entries(valores()).filter(([, v]) => v)).toString();
-  return caminho() + (usados && `?${usados}`) + (id ? `#${id}` : '');
+  return caminho(id) + (usados && `?${usados}`);
 }
 const enderecar = () => history.replaceState(history.state, '', endereco(atual));
 // Espera a pessoa parar de digitar: o Safari recusa muitas trocas de endereço seguidas.
@@ -152,7 +151,7 @@ function lerFiltros() {
 // Os links dos cartões e do nome do site seguem o tema em uso.
 function atualizarLinks() {
   $('h1 a').href = caminho();
-  document.querySelectorAll('a[data-id]').forEach(a => { a.href = `${caminho()}#${a.dataset.id}`; });
+  document.querySelectorAll('a[data-id]').forEach(a => { a.href = caminho(a.dataset.id); });
 }
 
 function abrir(id) {
@@ -280,13 +279,13 @@ try {
     abrir(a.dataset.id);
   });
   addEventListener('popstate', () => {
-    const id = daPagina();
+    const id = fitaDoEndereco();
     if (lerFiltros()) aplicar();
     mostrar(id || null);
     enderecar();
   });
   addEventListener('keydown', e => { if (e.key === 'Escape') fechar(); });
-  if (daPagina()) mostrar(daPagina());
+  if (fitaDoEndereco()) mostrar(fitaDoEndereco());
 } catch (erro) {
   console.error(erro);
   $('#contagem').textContent = 'Não foi possível carregar a coleção. Confira a internet e recarregue a página.';

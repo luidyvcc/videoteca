@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quando Tudo Começa | Videoteca Luidy</title>
+<meta name="description" content="VHS, Legendado.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Videoteca Luidy">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Quando Tudo Começa (1999)">
+<meta property="og:description" content="VHS, Legendado.">
+<meta property="og:image" content="https://luidyvcc.github.io/videoteca/links/cemiterio/quando-tudo-comeca-1999.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="504">
+<meta property="og:image:alt" content="Foto da fita Quando Tudo Começa, VHS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFCE1F">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="tema-inicial.js?v=6"></script>
+<link rel="stylesheet" href="estilo.css?v=14">
+<link rel="stylesheet" href="temas.css?v=14">
+</head>
+<body>
+<header class="topo">
+  <h1><a href="./">Videoteca Luidy</a></h1>
+  <p class="sobre">Acervo pessoal de mídia física</p>
+  <div class="botoes">
+    <div class="tema"></div>
+    <button id="abrir-filtro" type="button" aria-label="Filtrar" aria-haspopup="dialog" aria-expanded="false" data-n=""><span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18l-7 8.500V20l-4-2v-4.500z"/></svg></span></button>
+  </div>
+</header>
+<dialog id="filtro" tabindex="-1" aria-label="Filtrar a coleção"><form role="search">
+  <header><h2>Filtrar</h2><button id="fechar-filtro" type="button" aria-label="Fechar">×</button></header>
+  <label class="campo"><span>Título nacional ou original</span><input id="busca" type="search" autocomplete="off" placeholder="Buscar filme"></label>
+  <label class="campo"><span>Gênero</span><select id="genero"><option value="">Todos os gêneros</option></select></label>
+  <label class="campo"><span>Ano do filme</span><select id="ano"><option value="">Todos os anos</option></select></label>
+  <label class="campo"><span>Distribuidora</span><select id="distribuidora"><option value="">Todas as distribuidoras</option></select></label>
+  <fieldset><legend>Áudio</legend><div id="audios"></div></fieldset>
+  <div class="acoes"><button id="zerar" type="button" disabled>Limpar</button><button id="ver">Ver fitas</button></div>
+</form></dialog>
+<main>
+  <div class="linha"><p id="contagem" role="status">Carregando a coleção…</p><div id="usados"></div></div>
+  <div id="grade"></div>
+  <div id="vazio" hidden><p>Nenhum filme corresponde a esses filtros.</p><button id="limpar" type="button">Limpar filtros</button></div>
+  <noscript><p>Este catálogo precisa de JavaScript para funcionar.</p></noscript>
+</main>
+<footer>
+  <img src="tmdb.svg" alt="TMDB" width="120" height="16">
+  <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+</footer>
+<script type="module" src="temas.js?v=9"></script>
+<script type="module" src="site.js?v=15"></script>
+</body>
+</html>

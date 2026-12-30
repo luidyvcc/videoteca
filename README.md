@@ -12,7 +12,7 @@ Catálogo online do meu acervo pessoal de mídia física: mais de 370 fitas VHS,
 - **Filtrar** por gênero, ano ou década, distribuidora e áudio, combinando os filtros.
 - **Abrir uma fita** para ver a foto ampliada, os dados da cópia e, quando o filme está identificado, sinopse, direção e elenco.
 - **Seguir para outros sites**, com links para IMDb, Filmow, TMDB e trailer, ou Discogs, no caso de shows e clipes.
-- **Compartilhar** o que está na tela: o link guarda o tema, os filtros e a fita aberta. Por exemplo, [as fitas de terror da América Vídeo](https://luidyvcc.github.io/videoteca/america/?genero=Terror&distribuidora=Am%C3%A9rica+V%C3%ADdeo).
+- **Compartilhar** o que está na tela: o link guarda o tema, os filtros e a fita aberta. No WhatsApp e nas redes sociais, o link de uma fita mostra a foto dela, com uma etiqueta nas cores do tema. Por exemplo, [À Beira da Loucura no tema Cinema](https://luidyvcc.github.io/videoteca/cinema/a-beira-da-loucura-1994/) ou [as fitas de terror da América Vídeo](https://luidyvcc.github.io/videoteca/america/?genero=Terror&distribuidora=Am%C3%A9rica+V%C3%ADdeo).
 
 ## Temas
 
@@ -80,21 +80,22 @@ No navegador, `site.js` baixa a coleção uma vez e monta a grade. Busca e filtr
 
 ```text
 ├── index.html          página principal, no tema Locadora
-├── america/, neon/…    uma página por tema, geradas a partir de index.html
+├── america/, neon/…    uma página por tema e, dentro, uma por fita, geradas a partir de index.html
 ├── colecao.json        todas as fitas e as fichas dos filmes
 ├── fotos/              fotos em WebP: <id>-400, <id>-1000 e <id>-2000
+├── links/              imagem do link de cada fita, em cada tema
 ├── fontes/             fontes em WOFF2, servidas pelo próprio site
 ├── site.js             grade, filtros, fita aberta e endereço
 ├── filtro.js           regras de busca, filtro e ordem, sem acesso à página
 ├── visor.js            foto em tela cheia, com zoom
 ├── temas.js            seletor de temas
 ├── tema-inicial.js     aplica o tema antes de a página aparecer
-├── endereco.js         endereço de cada tema
+├── endereco.js         endereço de cada tema e de cada fita
 ├── dom.js              funções curtas para criar elementos
 ├── estilo.css          estrutura visual e tema Locadora
 ├── temas.css           cores, letras e enfeites dos outros temas
 ├── telas/              prints usados neste README
-└── compartilhar*.jpg   imagens que aparecem ao enviar o link
+└── compartilhar*.jpg   imagem do link da página principal e de cada tema
 ```
 
 ### Formato dos dados
@@ -123,8 +124,8 @@ Cada fita é um item de `colecao.json`. Este exemplo está resumido:
 ### Algumas escolhas
 
 - **Temas por variáveis CSS.** Todos usam o mesmo HTML; `temas.css` troca principalmente cores, letras e medidas.
-- **Uma página por tema.** WhatsApp e Facebook leem só o HTML fixo, então cada tema precisa do próprio endereço para mostrar a sua imagem no link. O endereço sem tema abre o último que a pessoa usou.
-- **Estado no endereço.** Filtros vão na consulta (`?genero=Terror`) e a fita aberta vai depois do `#`.
+- **Uma página por tema e por fita.** WhatsApp e Facebook leem só o HTML fixo e ignoram o que vem depois do `#`. Por isso cada tema e cada fita têm o próprio endereço, com a sua imagem. As páginas e as imagens são geradas em Python, com Pillow, e só o que mudou é refeito. O endereço sem tema abre o último que a pessoa usou.
+- **Estado no endereço.** Filtros vão na consulta (`?genero=Terror`) e a fita aberta vai no caminho (`/neon/akira-1988/`). Os links antigos, com `#`, continuam abrindo.
 - **Transições nativas.** A foto se move da grade até a fita aberta com a View Transitions API. Onde ela não existe, ou para quem prefere menos movimento, a troca é direta.
 - **Acessibilidade.** O site funciona pelo teclado e descreve fotos, filtros e botões para leitores de tela.
 
