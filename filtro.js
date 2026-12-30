@@ -16,11 +16,12 @@ const DE_SERIE = { 'Sci-Fi & Fantasy': ['Ficção científica', 'Fantasia'], 'Ac
 export const generosDe = item => [...new Set((item.filme?.generos || []).flatMap(g => DE_SERIE[g] || [g]))];
 export const audioDe = item => item.importada ? 'Importado' : item.audio;
 
-export function filtrar(itens, { busca = '', genero = '', ano = '', audio = '' }) {
+export function filtrar(itens, { busca = '', genero = '', ano = '', distribuidora = '', audio = '' }) {
   const palavras = normalizar(busca).split(' ');
   return itens.filter(item => {
     const texto = normalizar(`${item.titulo} ${item.original}`);
-    return (!genero || generosDe(item).includes(genero)) && (!audio || audioDe(item) === audio) && noAno(item, ano) && palavras.every(p => texto.includes(p));
+    return (!genero || generosDe(item).includes(genero)) && (!distribuidora || item.distribuidoras.includes(distribuidora)) &&
+      (!audio || audioDe(item) === audio) && noAno(item, ano) && palavras.every(p => texto.includes(p));
   });
 }
 

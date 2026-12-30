@@ -1,6 +1,6 @@
 import { $, el } from './dom.js';
 // O número muda junto com filtro.js: sem ele, o navegador poderia misturar a versão guardada com a nova.
-import { audioDe, decada, filtrar, generosDe, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js?v=2';
+import { audioDe, decada, filtrar, generosDe, links, nomeDecada, ordenar, outrasCopias, seguro } from './filtro.js?v=3';
 import { abrirVisor } from './visor.js';
 import { caminho } from './endereco.js';
 
@@ -9,7 +9,7 @@ const tituloOriginal = item => item.original || (item.filme ? item.titulo : '');
 
 const grade = $('#grade'), painel = el('section', { class: 'aberto', 'aria-label': 'Detalhes do filme', hidden: true });
 const gaveta = $('#filtro'), botaoFiltro = $('#abrir-filtro');
-const filtros = { busca: $('#busca'), genero: $('#genero'), ano: $('#ano'), audio: {
+const filtros = { busca: $('#busca'), genero: $('#genero'), ano: $('#ano'), distribuidora: $('#distribuidora'), audio: {
   get value() { return $('[name=audio]:checked', gaveta)?.value || ''; },
   set value(v) { gaveta.querySelectorAll('[name=audio]').forEach(r => { r.checked = r.value === v; }); }
 } };
@@ -162,7 +162,7 @@ function fechar() {
 }
 
 const valores = () => Object.fromEntries(Object.entries(filtros).map(([nome, f]) => [nome, f.value.trim()]));
-const nomeDoFiltro = { busca: v => `“${v}”`, genero: v => v, ano: v => v === 'sem' ? 'Sem ano' : v[0] === 'd' ? nomeDecada(Number(v.slice(1))) : v, audio: v => v };
+const nomeDoFiltro = { busca: v => `“${v}”`, genero: v => v, ano: v => v === 'sem' ? 'Sem ano' : v[0] === 'd' ? nomeDecada(Number(v.slice(1))) : v, distribuidora: v => v, audio: v => v };
 // Cada filtro ligado vira um botão ao lado da contagem; tocar nele desliga o filtro.
 function mostrarUsados() {
   const v = valores(), usados = Object.keys(v).filter(k => v[k]);
@@ -210,7 +210,9 @@ function montarFiltros() {
   const semAno = itens.filter(i => !i.ano).length;
   if (semAno) filtros.ano.append(opcao('sem', `Sem ano (${semAno})`));
   const contar = lista => itens.flatMap(lista).reduce((m, x) => m.set(x, (m.get(x) || 0) + 1), new Map());
-  [...contar(generosDe)].sort((a, b) => a[0].localeCompare(b[0], 'pt-BR')).forEach(([g, n]) => filtros.genero.append(opcao(g, `${g} (${n})`)));
+  const listar = (campo, nomes) => [...contar(nomes)].sort((a, b) => a[0].localeCompare(b[0], 'pt-BR')).forEach(([x, n]) => campo.append(opcao(x, `${x} (${n})`)));
+  listar(filtros.genero, generosDe);
+  listar(filtros.distribuidora, i => i.distribuidoras);
   const audios = contar(i => audioDe(i) || []);
   $('#audios').append(...['', ...Object.keys(CORES_AUDIO).filter(a => audios.has(a))].map(a => el('label', {},
     el('input', { type: 'radio', name: 'audio', value: a, checked: !a }), el('span', {}, a || 'Todos', a && el('small', {}, String(audios.get(a)))))));
