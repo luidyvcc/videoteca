@@ -20678,7 +20678,6 @@
    "id": "a-sombra-de-um-disfarce-1993"
   },
   {
-   "id": "uma-noite-no-inferno-1991",
    "midia": "VHS",
    "titulo": "Uma Noite no Inferno",
    "original": "Happy Hell Night",
@@ -20687,7 +20686,7 @@
     "AV Hits"
    ],
    "importada": false,
-   "audio": "",
+   "audio": "Legendado",
    "exemplar": 1,
    "conservacao": "",
    "local": "",
@@ -20733,10 +20732,10 @@
     "trailer": "https://www.youtube.com/watch?v=JulOTCmfzAQ",
     "imdb": "tt0236283"
    },
-   "serie": null
+   "serie": null,
+   "id": "uma-noite-no-inferno-1991"
   },
   {
-   "id": "mar-aberto-2003",
    "midia": "VHS",
    "titulo": "Mar Aberto",
    "original": "Open Water",
@@ -20783,10 +20782,10 @@
     "trailer": "https://www.youtube.com/watch?v=Z9q1qJi1nMs",
     "imdb": "tt0374102"
    },
-   "serie": null
+   "serie": null,
+   "id": "mar-aberto-2003"
   },
   {
-   "id": "cujo-1983",
    "midia": "VHS",
    "titulo": "Cujo",
    "original": "Cujo",
@@ -20795,7 +20794,7 @@
     "Mundial Filmes"
    ],
    "importada": false,
-   "audio": "",
+   "audio": "Legendado",
    "exemplar": 1,
    "conservacao": "",
    "local": "",
@@ -20837,7 +20836,8 @@
     "trailer": "https://www.youtube.com/watch?v=5BmCj5jlj8k",
     "imdb": "tt0085382"
    },
-   "serie": null
+   "serie": null,
+   "id": "cujo-1983"
   }
  ]
 }
